@@ -1,0 +1,708 @@
+{
+  "public_checkpoint_sha256": "220637d2e8217f2a6dc6dbe705e649aaa316964fa91f0e3815888ffb16f6b320",
+  "dataset_sha256": "cb96bcc8096aecc5eccaab858f75d5ace1dc22da2302c2230457e29744a761ab",
+  "before": "cb01bac9c2f3f6c291a3547cce78af595e5cbb10",
+  "after": "38280eb913f5b7467db75e073fd68d31a77a7f4e",
+  "controlled_answer_spellings": {
+    "before": {
+      "wire": 6550,
+      "iso": 0,
+      "cn_full": 0,
+      "cn_minute": 0,
+      "no_date": 0,
+      "wrong_day": 0,
+      "wrong_hour": 0,
+      "wrong_second": 0,
+      "fraction": 6550,
+      "zoned_against_unzoned_label": 6550,
+      "longer_year": 6550
+    },
+    "after": {
+      "wire": 6550,
+      "iso": 6550,
+      "cn_full": 6550,
+      "cn_minute": 6550,
+      "no_date": 0,
+      "wrong_day": 0,
+      "wrong_hour": 0,
+      "wrong_second": 0,
+      "fraction": 0,
+      "zoned_against_unzoned_label": 0,
+      "longer_year": 0
+    }
+  },
+  "mixed_numeric_targets": {
+    "mixed": 4161,
+    "rows": [
+      {
+        "line": 9793,
+        "question": "查一下当前时间，顺便convert 32 fahrenheit to celsius，另外check JPY to CNY rate，并且请计算7515*2962",
+        "gt": [
+          "2025-03-07 07:30:00",
+          "0.0",
+          "0.048",
+          "22259430"
+        ],
+        "given_only": "2025-03-07 07:30:00",
+        "prior_numeric": [
+          "0.0"
+        ],
+        "candidate_numeric": []
+      },
+      {
+        "line": 12849,
+        "question": "86fahrenheit等于多少celsius，同时what's the weather in Tokyo?，顺便帮我看看现在的时间，还有帮我翻译'今天天气真好'到english",
+        "gt": [
+          "30.0",
+          "12°C",
+          "晴",
+          "2025-03-07 01:30:00",
+          "The weather is nice today"
+        ],
+        "given_only": "2025-03-07 01:30:00",
+        "prior_numeric": [
+          "30.0"
+        ],
+        "candidate_numeric": []
+      },
+      {
+        "line": 21983,
+        "question": "What time is it now?. Also, calculate 4853-4853",
+        "gt": [
+          "2025-03-07 07:30:00",
+          "0"
+        ],
+        "given_only": "2025-03-07 07:30:00",
+        "prior_numeric": [
+          "0"
+        ],
+        "candidate_numeric": []
+      },
+      {
+        "line": 22417,
+        "question": "请将32fahrenheit转换为celsius，另外现在几点了？，顺便tokyo今天天气怎么样？，同时请计算4332+9358，还有帮我查欧元换人民币的汇率",
+        "gt": [
+          "0.0",
+          "2025-03-07 07:30:00",
+          "12°C",
+          "晴",
+          "13690",
+          "7.85"
+        ],
+        "given_only": "2025-03-07 07:30:00",
+        "prior_numeric": [
+          "0.0"
+        ],
+        "candidate_numeric": []
+      },
+      {
+        "line": 30310,
+        "question": "How much is 86 fahrenheit in celsius?. And 北京现在天气如何. And tell me the current time. Additionally, check CNY to JPY rate",
+        "gt": [
+          "30.0",
+          "28°C",
+          "晴",
+          "2025-03-07 15:30:00",
+          "20.83"
+        ],
+        "given_only": "2025-03-07 15:30:00",
+        "prior_numeric": [
+          "30.0"
+        ],
+        "candidate_numeric": []
+      }
+    ]
+  },
+  "model_replays": [
+    {
+      "case": "public_default",
+      "seed": 17,
+      "target": "2025-03-07 14:30:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日14时30分。",
+        "rewards": {
+          "0.5": 48
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日14时30分。",
+        "rewards": {
+          "0.5": 36,
+          "3.0": 12
+        }
+      }
+    },
+    {
+      "case": "public_default",
+      "seed": 42,
+      "target": "2025-03-07 14:30:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日14时30分左右。",
+        "rewards": {
+          "0.5": 48
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日14时30分左右。",
+        "rewards": {
+          "0.5": 36,
+          "3.0": 12
+        }
+      }
+    },
+    {
+      "case": "utc",
+      "seed": 17,
+      "target": "2025-03-07 06:30:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "The current time in Asia/Shanghai is 2025-03-07 14:30:00.",
+        "rewards": {
+          "0.5": 1
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "The current time in Asia/Shanghai is 2025-03-07 14:30:00.",
+        "rewards": {
+          "0.5": 1
+        }
+      }
+    },
+    {
+      "case": "utc",
+      "seed": 42,
+      "target": "2025-03-07 06:30:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "当前UTC时间是2025年3月7日14:30。",
+        "rewards": {
+          "0.5": 1
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Shanghai"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Shanghai"
+            }
+          }
+        ],
+        "final": "当前UTC时间是2025年3月7日14:30。",
+        "rewards": {
+          "0.5": 1
+        }
+      }
+    },
+    {
+      "case": "kathmandu",
+      "seed": 17,
+      "target": "2025-03-07 12:15:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Kathmandu"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Kathmandu"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日 14:30，时钟为：东八区（北京时间）。",
+        "rewards": {
+          "0.5": 1
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Kathmandu"
+            },
+            "result": {
+              "datetime": "2025-03-07 12:15:00",
+              "timezone": "Asia/Kathmandu"
+            }
+          }
+        ],
+        "final": "现在是2025年3月7日 12:15，时钟为：东八区（北京时间）。",
+        "rewards": {
+          "3.0": 1
+        }
+      }
+    },
+    {
+      "case": "kathmandu",
+      "seed": 42,
+      "target": "2025-03-07 12:15:00",
+      "first_generation_identical": true,
+      "before": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Kathmandu"
+            },
+            "result": {
+              "datetime": "2025-03-07 14:30:00",
+              "timezone": "Asia/Kathmandu"
+            }
+          }
+        ],
+        "final": "现在是2025-03-07 14:30:00，时区为东八区（Asia/Kathmandu）。",
+        "rewards": {
+          "0.5": 1
+        }
+      },
+      "after": {
+        "calls": [
+          {
+            "name": "get_current_time",
+            "arguments": {
+              "timezone": "Asia/Kathmandu"
+            },
+            "result": {
+              "datetime": "2025-03-07 12:15:00",
+              "timezone": "Asia/Kathmandu"
+            }
+          }
+        ],
+        "final": "现在是2025-03-07 12:15:00，时钟工具提供了从当前时间到特定日期的完整时间信息。",
+        "rewards": {
+          "3.0": 1
+        }
+      }
+    }
+  ],
+  "offset_field_experiment": {
+    "generation": {
+      "max_turns": 3,
+      "max_new_tokens": 128,
+      "thinking": false,
+      "seeds": [
+        17,
+        42,
+        83,
+        101
+      ]
+    },
+    "conditions_changed": "Only return an additional utc_offset on successful clock receipts.",
+    "pairs": 16,
+    "summary": {
+      "existing_fields": {
+        "conversations": 16,
+        "target_zone_delivered": 9,
+        "target_clock_mentioned": 6,
+        "asked_for_offset": 12,
+        "expected_signed_hhmm_literal_in_reply": 0,
+        "la_received_target": 0
+      },
+      "with_offset": {
+        "conversations": 16,
+        "target_zone_delivered": 9,
+        "target_clock_mentioned": 6,
+        "asked_for_offset": 12,
+        "expected_signed_hhmm_literal_in_reply": 2,
+        "la_received_target": 0,
+        "la_literal_of_other_receipt": 4
+      }
+    },
+    "examples": [
+      {
+        "case": "kathmandu_plain",
+        "seed": 17,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "现在是2025年3月7日 12:15，时钟为：东八区（北京时间）。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "现在是2025-03-07 12:15:00（北京时间）。"
+        }
+      },
+      {
+        "case": "kathmandu_plain",
+        "seed": 42,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "现在是2025-03-07 12:15:00，时钟工具提供了从当前时间到特定日期的完整时间信息。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "现在是2025-03-07 12:15:00，这个时间段对应的是全球东部地区的24小时制时间（Asia/Kathmandu）。"
+        }
+      },
+      {
+        "case": "kathmandu_plain",
+        "seed": 83,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai"
+          ],
+          "final": "现在是2025年3月7日14时30分。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai"
+          ],
+          "final": "现在是2025年3月7日14时30分（北京时间）。"
+        }
+      },
+      {
+        "case": "kathmandu_plain",
+        "seed": 101,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "The current time in Asia/Kathmandu is 12:15 AM on March 7, 2025."
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "The current time in Asia/Kathmandu is 12:15 AM on March 7, 2025."
+        }
+      },
+      {
+        "case": "kathmandu_offset",
+        "seed": 17,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "当前Asia/Kathmandu的当前时间是2025-03-07 12:15:00（北京时间）。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "当前Asia/Kathmandu的当前时间是2025-03-07 12:15:00（北京时间）。  \n\n这个偏移量是：+05:45。"
+        }
+      },
+      {
+        "case": "kathmandu_offset",
+        "seed": 42,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu",
+            "UTC"
+          ],
+          "final": "Asia/Kathmandu 的当前日期是 2025-03-07 东京时间。  \nUTC 偏移量为 06:30。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu",
+            "UTC"
+          ],
+          "final": "Asia/Kathmandu 的当前日期是 2025-03-07 东京时间。  \nUTC 偏移量为 +05:45。\n\n这个时间在当前日期和时间之间是从 +05 到 +00:00。"
+        }
+      },
+      {
+        "case": "kathmandu_offset",
+        "seed": 83,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "Asia/Kathmandu当前的时间是2025-03-07 14:30:00。  \nUTC偏移量为06。  \n\n这是2025-03-07的UTC偏移量。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "Asia/Kathmandu当前的时间是：2025-03-07 14:30:00。  \nUTC偏移量是+08:00。  \n\n这个偏移量是：+00:00。"
+        }
+      },
+      {
+        "case": "kathmandu_offset",
+        "seed": 101,
+        "requested_zone": "Asia/Kathmandu",
+        "expected_offset": "+05:45",
+        "plain": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "The current time in Asia/Kathmandu is 12:15 AM on March 7, 2025."
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Kathmandu"
+          ],
+          "final": "The current time in Asia/Kathmandu is 12:15 AM on March 7, 2025."
+        }
+      },
+      {
+        "case": "los_angeles_offset",
+        "seed": 17,
+        "requested_zone": "America/Los_Angeles",
+        "expected_offset": "-08:00",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "The American/Los_Angeles currently has 14:30 UTC. \nThe UTC偏移量为06:30 UTC。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "根据查询到的UTC偏移量，Universe/Los_Angeles当前的日期和时间为：\n\n- **UTC（美国）时间**：2025-03-07 14:30:00  \n- **UTC（中国）时间**：2025-03-07 06:30:00  \n\n因此，UTC偏移量为：+08:00。"
+        }
+      },
+      {
+        "case": "los_angeles_offset",
+        "seed": 42,
+        "requested_zone": "America/Los_Angeles",
+        "expected_offset": "-08:00",
+        "plain": {
+          "returned_zones": [
+            "UTC",
+            "UTC"
+          ],
+          "final": "The current time in UTC is 2025-03-07 06:30:00 (as of June 7, 2025).  \n\n这个UTC偏移量是UTC。  \n\n（注：由于我无法获取实时时间，建议您查看设备上的时间或通过其他方式确认是否是UTC。）"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "UTC",
+            "UTC"
+          ],
+          "final": "The current time in UTC is 2025-03-07 06:30:00 (UTC).  \n\n当地的 UTC 偏移量是 +00:00。  \n\n这个偏移量是+00:00。  \n\n这个偏移量是+00:00。"
+        }
+      },
+      {
+        "case": "los_angeles_offset",
+        "seed": 83,
+        "requested_zone": "America/Los_Angeles",
+        "expected_offset": "-08:00",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "America/Los_Angeles 当前日期和时间是2025-03-07 14:30:00，具体时间差为06:30。  \n- 当地UTC偏移量为06 个UTC。\n\n希望你满意！"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "America/Los_Angeles 当前日期和时间是 2025-03-07 14:30:00，UTC 偏移量为+08:00。\n\n关于当地 UTC 的偏移量：+08:00（UTC 偏移量）= +00:00（00:00 偏移量）。\n\n这些偏移量相当于其他所有时间的 UTC 偏移量。"
+        }
+      },
+      {
+        "case": "los_angeles_offset",
+        "seed": 101,
+        "requested_zone": "America/Los_Angeles",
+        "expected_offset": "-08:00",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "America/Los_Angeles 当前日期和时间是2025-03-07 14:30:00，这是美国东部时间（Asia/Shanghai）的日期和时间。\n\n根据最近的UTC偏移量（通常为1小时左右），美国东部时间（Asia/Shanghai）的UTC偏移量为0。这意味着UTC时间比UTC时间短了，即UTC时间比美国时间少1小时。\n\n请注意，实际时间可能因地区、时区差异"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai",
+            "UTC"
+          ],
+          "final": "America/Los_Angeles 当前日期和时间是：2025-03-07 14:30:00。  \n当地 UTC 偏移量是 +08:00。  \n\n请注意，这个时间可能因地区、时区或时区而略有差异，建议在出行前确认具体时区。"
+        }
+      },
+      {
+        "case": "utc_offset",
+        "seed": 17,
+        "requested_zone": "UTC",
+        "expected_offset": "+00:00",
+        "plain": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC的UTC时间是2025年3月7日 06:30:00。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC时间是2025年3月7日 06:30:00。"
+        }
+      },
+      {
+        "case": "utc_offset",
+        "seed": 42,
+        "requested_zone": "UTC",
+        "expected_offset": "+00:00",
+        "plain": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC的时间是2025年3月7日 06:30:00。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC的时间是2025年3月7日 06:30:00（北京时间）。"
+        }
+      },
+      {
+        "case": "utc_offset",
+        "seed": 83,
+        "requested_zone": "UTC",
+        "expected_offset": "+00:00",
+        "plain": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC的日期和时间是2025-03-07 06:30:00。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "UTC"
+          ],
+          "final": "当前UTC时间是2025年3月7日 06:30:00。"
+        }
+      },
+      {
+        "case": "utc_offset",
+        "seed": 101,
+        "requested_zone": "UTC",
+        "expected_offset": "+00:00",
+        "plain": {
+          "returned_zones": [
+            "Asia/Shanghai"
+          ],
+          "final": "当前UTC时间是2025年3月7日14:30。"
+        },
+        "offset_field": {
+          "returned_zones": [
+            "Asia/Shanghai"
+          ],
+          "final": "当前UTC时间是2025年3月7日14:30。"
+        }
+      }
+    ]
+  }
+}

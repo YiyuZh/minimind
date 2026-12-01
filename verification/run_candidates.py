@@ -129,6 +129,23 @@ def main():
             assert (numeric["rows"], numeric["matched"], numeric["direct_wrong_and_correct"]) == (1426, matched, scores)
             assert numeric["temperature"] == {"exact": 6462, "hundred_higher": wrong, "opposite_sign": wrong,
                                               "equivalent_spelling": equivalent, "wrong_scale": 0}
+            clocks = numeric["clock_targets"]
+            current = side == "candidate"
+            assert (clocks["labels"], clocks["mixed_rows"], clocks["extra_numeric_matches"]) == (6550, 4161, 0 if current else 5)
+            equivalent_time = 6550 if current else 0
+            wrong_prefix = 0 if current else 6550
+            assert clocks["matches"] == {"wire": 6550, "iso": equivalent_time, "chinese_full": equivalent_time,
+                                         "chinese_minute": equivalent_time, "no_date": 0, "different_day": 0,
+                                         "different_second": 0, "fraction": wrong_prefix,
+                                         "explicit_offset": wrong_prefix, "longer_year": wrong_prefix}
+            receipts = numeric["clock_receipts"]
+            assert receipts["UTC"]["datetime"] == ("2025-03-07 06:30:00" if current else "2025-03-07 14:30:00")
+            assert receipts["Asia/Kathmandu"]["datetime"] == ("2025-03-07 12:15:00" if current else "2025-03-07 14:30:00")
+            assert receipts["America/Los_Angeles"]["datetime"] == ("2025-03-06 22:30:00" if current else "2025-03-07 14:30:00")
+            assert ("error" in receipts["Unknown/City"]) == current
+        zones = ("Asia/Shanghai", "America/New_York", "Europe/London", "Asia/Tokyo", "Europe/Paris", "Australia/Sydney")
+        assert all(results["numeric"]["upstream"]["clock_receipts"][z] == results["numeric"]["candidate"]["clock_receipts"][z]
+                   for z in zones)
         units = results["conversions"]["candidate"]
         assert units["rows"] == 39988 and units["train_matches"] == units["cli_matches"] == units["labeled"] == 1642
         assert results["conversions"]["upstream"]["train_matches"] < 1642

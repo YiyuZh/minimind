@@ -115,10 +115,13 @@ def conversions(cache):
 
 def numeric_answers(cache):
     from collections import Counter
-    from trainer.train_agent import calculate_rewards, validate_gt_in_text
+    from datetime import datetime, timedelta
+    from trainer.train_agent import calculate_rewards, execute_tool, validate_gt_in_text
 
     rows = matched = optional_time_rows = 0
     temperature_targets = Counter()
+    clock_targets = Counter()
+    mixed_clock_rows = other_numeric_matches = 0
     with dataset_path(cache).open(encoding="utf-8") as source:
         for line in source:
             row = json.loads(line)
@@ -129,6 +132,12 @@ def numeric_answers(cache):
             optional_time_rows += any(t["function"]["name"] == "get_current_time" and
                                       not t["function"]["parameters"].get("required") for t in tools)
             temperature_targets.update(t for t in targets if re.fullmatch(r"[-+]?\d+(?:\.\d+)?°C", t))
+            clocks = [t for t in targets if re.fullmatch(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d", t)]
+            clock_targets.update(clocks)
+            other_numbers = {t for t in targets if re.fullmatch(r"[-+]?\d+(?:\.\d+)?", t)}
+            if clocks and other_numbers:
+                mixed_clock_rows += 1
+                other_numeric_matches += bool(validate_gt_in_text(" ".join(clocks), targets) & other_numbers)
             if len(set(targets)) < 2 or not all(re.fullmatch(r"[-+]?\d+(?:\.\d+)?", t) for t in targets):
                 continue
             rows += 1
@@ -144,8 +153,24 @@ def numeric_answers(cache):
     temperatures = {name: sum(count for target, count in temperature_targets.items()
                               if validate_gt_in_text(format_answer(target[:-2]), [target]))
                     for name, format_answer in probes.items()}
+    time_matches = Counter()
+    for target, count in clock_targets.items():
+        dt = datetime.fromisoformat(target)
+        localized = f"{dt.year}年{dt.month}月{dt.day}日{dt.hour}时{dt.minute}分"
+        variants = {"wire": target, "iso": dt.isoformat(), "chinese_full": f"{localized}{dt.second}秒",
+                    "chinese_minute": localized, "no_date": dt.strftime("%H:%M:%S"),
+                    "different_day": str(dt + timedelta(days=1)), "different_second": str(dt + timedelta(seconds=1)),
+                    "fraction": target + ".1", "explicit_offset": target + "+09:00", "longer_year": "1" + target}
+        for label, answer in variants.items():
+            time_matches[label] += count * bool(validate_gt_in_text(answer, [target]))
+    zones = ["Asia/Shanghai", "America/New_York", "Europe/London", "Asia/Tokyo", "Europe/Paris",
+             "Australia/Sydney", "UTC", "Asia/Kathmandu", "America/Los_Angeles", "Unknown/City"]
+    clock_receipts = {zone: execute_tool("get_current_time", {"timezone": zone}, {"get_current_time"}) for zone in zones}
     return {"rows": rows, "matched": matched, "direct_wrong_and_correct": scores.tolist(),
-            "temperature": temperatures, "optional_time_rows": optional_time_rows}
+            "temperature": temperatures, "optional_time_rows": optional_time_rows,
+            "clock_targets": {"labels": sum(clock_targets.values()), "matches": time_matches,
+                              "mixed_rows": mixed_clock_rows, "extra_numeric_matches": other_numeric_matches},
+            "clock_receipts": clock_receipts}
 
 
 def sdk_calls():
