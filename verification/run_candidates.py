@@ -69,7 +69,7 @@ def main():
             result["cases"][branch] = {"sha": sha, "baseline": run_suite(baseline, short + "-before", test, True),
                                        "candidate": run_suite(candidate, short + "-after", test, False)}
             (RESULTS / "summary.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
-        grouped_branch = "fix/tool-use-consistency"
+        grouped_branch = "submit/tool-use-consistency"
         git("fetch", "--no-tags", "--depth=6", "origin", f"+refs/heads/{grouped_branch}:refs/remotes/origin/{grouped_branch}")
         grouped_sha = git("rev-parse", "refs/remotes/origin/" + grouped_branch)
         grouped = work / "tool-use-consistency"
@@ -104,6 +104,8 @@ def main():
         assert not issue["upstream"]["finite"] and issue["candidate"]["loss"] == 0.0
         assert issue["upstream"]["supervised_targets"] == issue["candidate"]["supervised_targets"] == 0
         assert all(issue[k]["supervised_targets"] > 0 and issue[k]["finite"] for k in ("with_pr_888", "combined"))
+        assert issue["with_pr_888"]["supervised_targets"] == issue["combined"]["supervised_targets"]
+        assert abs(issue["with_pr_888"]["loss"] - issue["combined"]["loss"]) < 1e-5
     all_ok = result["grouped_tool_pr"]["suite"]["expected"] and all(
         case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
     return 0 if all_ok else 1

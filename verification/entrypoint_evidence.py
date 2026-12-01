@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import math
+import random
 import re
 from pathlib import Path
 import tempfile
@@ -154,6 +155,7 @@ def issue_887():
         path = Path(tmp) / "sample.jsonl"
         path.write_text(json.dumps(case, ensure_ascii=False) + "\n", encoding="utf-8")
         ds = SFTDataset(str(path), tokenizer, max_length=48)
+        random.seed(7)  # Use the same existing empty-think preprocessing choice in all four checkouts.
         ids, labels = ds[0]
     model = MiniMindForCausalLM(MiniMindConfig(hidden_size=32, num_hidden_layers=1, vocab_size=len(tokenizer),
                 num_attention_heads=2, num_key_value_heads=1, intermediate_size=64, max_position_embeddings=128))
