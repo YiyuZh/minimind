@@ -1,6 +1,7 @@
 """Exercise the real CLI against offline native and Transformers checkpoints."""
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import subprocess
@@ -39,9 +40,11 @@ def main():
     tok.save_pretrained(hf)
     result = {"baseline_exit":old.returncode}
     native_args = ["--weight","pretrain_ci","--save_dir",str(native),"--hidden_size","64","--num_hidden_layers","1"]
+    instruction = work/"instruction.txt"
+    instruction.write_text("Use the records. Answer {abstain} when information is missing.", encoding="utf-8")
     for name, cli, prompt_format in (("native",native_args,"plain"),
                                      ("native_chat",[*native_args,"--retrieval_prompt","chat"],"chat"),
-                                     ("transformers",["--load_from",str(hf)],"chat")):
+                                     ("transformers",["--load_from",str(hf),"--retrieval_instruction",str(instruction)],"chat")):
         p = run(tree,cli)
         assert p.returncode == 0, p.stdout
         data = json.loads(report.read_text(encoding="utf-8"))
@@ -51,6 +54,16 @@ def main():
         assert data["settings"]["cases_sha256"] == hashlib.sha256(cases.read_bytes()).hexdigest()
         assert data["settings"]["prompt_format"] == prompt_format
         assert all(record["output_tokens"]<=2 for c in data["cases"] for record in c["runs"].values())
+        assert all(s["candidate_preferences"][mode]["scored_pairs"]==1 for mode in ("ranked","reversed"))
+        assert len(data["candidate_scores"])==1
+        for mode in ("ranked","reversed"):
+            for world in data["candidate_scores"][0][mode]:
+                assert len(world["scores"])==2
+                assert all(v["tokens_including_eos"]==2 and math.isfinite(v["log_probability"]) for v in world["scores"])
+        if name=="transformers":
+            assert data["settings"]["instruction"]==instruction.read_text(encoding="utf-8")
+            raw_prompt=data["cases"][0]["runs"]["ranked"]["prompt"]
+            assert "<|im_start|>system" in raw_prompt and "Use the records. Answer 资料不足" in raw_prompt
         result[name] = {"exit":p.returncode,"summary":s,"prompt_format":prompt_format,
                         "first_input_tokens":data["cases"][0]["runs"]["ranked"]["input_tokens"]}
         report.unlink()
