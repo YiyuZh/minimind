@@ -1,0 +1,62 @@
+"""Exercise the real CLI against offline native and Transformers checkpoints."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+
+def main():
+    baseline, tree, work = map(Path, sys.argv[1:])
+    sys.path.insert(0, str(tree))
+    import datasets  # Windows loads pyarrow before torch.
+    import torch
+    from transformers import AutoTokenizer, GPT2Config, GPT2LMHeadModel
+    from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
+
+    torch.set_num_threads(1)
+    torch.manual_seed(42)
+    cases = tree / "dataset" / "retrieval_eval_example.jsonl"
+    report = work / "retrieval-cli-example.json"
+    base_args = ["eval_llm.py","--retrieval_eval",str(cases),str(report),"--retrieval_k","2",
+                 "--max_new_tokens","2","--device","cpu"]
+    def run(cwd, extra):
+        return subprocess.run([sys.executable,*base_args,*extra],cwd=cwd,
+                              env=dict(os.environ,PYTHONPATH=str(cwd),OMP_NUM_THREADS="1",MKL_NUM_THREADS="1"),
+                              text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+
+    old = run(baseline, [])
+    assert old.returncode == 2 and "unrecognized arguments: --retrieval_eval" in old.stdout and not report.exists(), old.stdout
+    tok = AutoTokenizer.from_pretrained(str(tree/"model"),local_files_only=True)
+    native = work/"tiny-native"
+    native.mkdir()
+    model = MiniMindForCausalLM(MiniMindConfig(hidden_size=64,num_hidden_layers=1))
+    torch.save(model.state_dict(),native/"pretrain_ci_64.pth")
+    hf = work/"tiny-hf"
+    GPT2LMHeadModel(GPT2Config(vocab_size=len(tok),n_positions=512,n_layer=1,n_head=2,n_embd=32,
+                               bos_token_id=tok.bos_token_id,eos_token_id=tok.eos_token_id,pad_token_id=tok.pad_token_id)).save_pretrained(hf)
+    tok.save_pretrained(hf)
+    result = {"baseline_exit":old.returncode}
+    native_args = ["--weight","pretrain_ci","--save_dir",str(native),"--hidden_size","64","--num_hidden_layers","1"]
+    for name, cli, prompt_format in (("native",native_args,"plain"),
+                                     ("native_chat",[*native_args,"--retrieval_prompt","chat"],"chat"),
+                                     ("transformers",["--load_from",str(hf)],"chat")):
+        p = run(tree,cli)
+        assert p.returncode == 0, p.stdout
+        data = json.loads(report.read_text(encoding="utf-8"))
+        s = data["summary"]
+        assert s["retrieval"] == {"cases":5,"cases_with_sources":4,"found_sources":4,"annotated_sources":5,"complete_cases":3}
+        assert s["generation"]["calls"] == 11 and len(data["cases"]) == 5
+        assert data["settings"]["cases_sha256"] == hashlib.sha256(cases.read_bytes()).hexdigest()
+        assert data["settings"]["prompt_format"] == prompt_format
+        assert all(record["output_tokens"]<=2 for c in data["cases"] for record in c["runs"].values())
+        result[name] = {"exit":p.returncode,"summary":s,"prompt_format":prompt_format,
+                        "first_input_tokens":data["cases"][0]["runs"]["ranked"]["input_tokens"]}
+        report.unlink()
+    assert result["native_chat"]["first_input_tokens"] > result["native"]["first_input_tokens"]
+    print(json.dumps(result))
+
+
+if __name__=="__main__":
+    main()

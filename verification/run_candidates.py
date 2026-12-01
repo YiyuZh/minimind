@@ -83,10 +83,18 @@ def main():
         data = work / "agent-target-consistency"
         git("worktree", "add", "--detach", str(data), data_sha)
         result["data_pr"] = {"sha": data_sha, "suite": run_suite(data, "data-targets", "test_*.py", False)}
+        git("fetch", "--no-tags", "--depth=4", "origin", "refs/heads/submit/retrieval-evaluation")
+        retrieval_sha = git("rev-parse", "FETCH_HEAD")
+        retrieval = work / "retrieval-evaluation"
+        git("worktree", "add", "--detach", str(retrieval), retrieval_sha)
+        cli_check = subprocess.run([sys.executable, str(HERE / "retrieval_cli.py"), str(work / "unit-conversion-before"),
+                                    str(retrieval), str(work)], text=True, stdout=subprocess.PIPE, check=True)
+        result["retrieval_pr"] = {"sha": retrieval_sha, "cli": json.loads(cli_check.stdout.strip().splitlines()[-1]),
+                                  "suite": run_suite(retrieval, "retrieval-evaluation", "test_*.py", False)}
         combined = work / "combined-contributions"
         git("worktree", "add", "--detach", str(combined), BASE)
         heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"],
-                 data_sha, result["cases"]["submit/pretrain-document-boundaries"]["sha"]]
+                 data_sha, result["cases"]["submit/pretrain-document-boundaries"]["sha"], retrieval_sha]
         for head in heads:
             patch = subprocess.check_output(["git", "diff", "--binary", BASE, head])
             subprocess.run(["git", "apply", "--3way", "--index", "-"], cwd=combined, input=patch, check=True)
@@ -168,7 +176,7 @@ def main():
         assert all(issue[k]["supervised_targets"] > 0 and issue[k]["finite"] for k in ("with_pr_888", "combined"))
         assert issue["with_pr_888"]["supervised_targets"] == issue["combined"]["supervised_targets"]
         assert abs(issue["with_pr_888"]["loss"] - issue["combined"]["loss"]) < 1e-5
-    all_ok = result["data_pr"]["suite"]["expected"] and result["grouped_tool_pr"]["suite"]["expected"] and result["combined"]["suite"]["expected"] and all(
+    all_ok = result["retrieval_pr"]["suite"]["expected"] and result["data_pr"]["suite"]["expected"] and result["grouped_tool_pr"]["suite"]["expected"] and result["combined"]["suite"]["expected"] and all(
         case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
     return 0 if all_ok else 1
 
