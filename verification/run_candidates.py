@@ -20,6 +20,7 @@ CASES = {
     "fix/empty-sft-loss": "test_empty_causal_loss.py",
     "submit/chat-token-usage": "test_chat_token_usage.py",
     "submit/pretrain-document-boundaries": "test_pretrain_document_boundaries.py",
+    "submit/distillation-supervised-logits": "test_distillation_positions.py",
 }
 
 
@@ -91,10 +92,16 @@ def main():
                                     str(retrieval), str(work)], text=True, stdout=subprocess.PIPE, check=True)
         result["retrieval_pr"] = {"sha": retrieval_sha, "cli": json.loads(cli_check.stdout.strip().splitlines()[-1]),
                                   "suite": run_suite(retrieval, "retrieval-evaluation", "test_*.py", False)}
+        position_cli = subprocess.run([sys.executable, str(HERE / "distillation_positions_cli.py"),
+                                       str(work / "distillation-supervised-logits-before"),
+                                       str(work / "distillation-supervised-logits"), str(work)],
+                                      text=True, stdout=subprocess.PIPE, check=True)
+        result["distillation_cli"] = json.loads(position_cli.stdout.strip().splitlines()[-1])
         combined = work / "combined-contributions"
         git("worktree", "add", "--detach", str(combined), BASE)
         heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"],
-                 data_sha, result["cases"]["submit/pretrain-document-boundaries"]["sha"], retrieval_sha]
+                 data_sha, result["cases"]["submit/pretrain-document-boundaries"]["sha"], retrieval_sha,
+                 result["cases"]["submit/distillation-supervised-logits"]["sha"]]
         for head in heads:
             patch = subprocess.check_output(["git", "diff", "--binary", BASE, head])
             subprocess.run(["git", "apply", "--3way", "--index", "-"], cwd=combined, input=patch, check=True)
