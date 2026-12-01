@@ -1,0 +1,229 @@
+{
+  "upstream": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+  "candidate": "2d2c963c9b41c14f9a9d2173ba15800b9af7213e",
+  "corpus": "jingyaogong/minimind_dataset/pretrain_t2t_mini.jsonl",
+  "selection": {
+    "revision": "913a714cf00e7a36f6e71a807dadce034eafdf84",
+    "windows": [
+      {
+        "start": 0,
+        "end": 524287,
+        "rows": 672,
+        "sha256": "f1e22ff25f7ce3c6e6291c6ee1b8d8e4a504bad4c2bde3cb9381aecceb105a76"
+      },
+      {
+        "start": 177217052,
+        "end": 177741339,
+        "rows": 1279,
+        "sha256": "f5dfc894fb08a53754cfbf9b34e5edccd23a4a333867d9afca49faab827b3e3e"
+      },
+      {
+        "start": 354434105,
+        "end": 354958392,
+        "rows": 1479,
+        "sha256": "d710963a8f9a7513e749cf1cfcdb4272af396548bf03098fd695a4d8cd7f9bec"
+      },
+      {
+        "start": 531651157,
+        "end": 532175444,
+        "rows": 438,
+        "sha256": "deaaff7dffbb614e44ecf7710b747666e0c9821c048dacc6b7bd6df4874725d9"
+      },
+      {
+        "start": 708868210,
+        "end": 709392497,
+        "rows": 512,
+        "sha256": "299651b359e09fdbd95d44e4a1e6d15aa91470c615d28058d9cd22984edbd417"
+      },
+      {
+        "start": 886085262,
+        "end": 886609549,
+        "rows": 177,
+        "sha256": "c762c92414fc7d6124f557c9c3af741efe71c3e8b54e82c1689ffe7cabdbb35d"
+      },
+      {
+        "start": 1063302315,
+        "end": 1063826602,
+        "rows": 685,
+        "sha256": "79bff9bc42cce31ae109fff485938689f793b26b9b18b62ab4219e5ed7e6ccc6"
+      },
+      {
+        "start": 1240519368,
+        "end": 1241043655,
+        "rows": 419,
+        "sha256": "ebe4aaf36cc159bf5f441a71292841a27378a8223009c18c74b40c82184b500f"
+      }
+    ]
+  },
+  "tokenizer_counts": {
+    "340": {
+      "rows": 5661,
+      "synthetic_end_targets": 928,
+      "naturally_full": 5,
+      "document_token_count": 1159430,
+      "discarded_content_tokens": 134321
+    },
+    "512": {
+      "rows": 5661,
+      "synthetic_end_targets": 225,
+      "naturally_full": 2,
+      "document_token_count": 1159430,
+      "discarded_content_tokens": 47054
+    },
+    "768": {
+      "rows": 5661,
+      "synthetic_end_targets": 68,
+      "naturally_full": 0,
+      "document_token_count": 1159430,
+      "discarded_content_tokens": 19404
+    },
+    "1024": {
+      "rows": 5661,
+      "synthetic_end_targets": 33,
+      "naturally_full": 0,
+      "document_token_count": 1159430,
+      "discarded_content_tokens": 6853
+    }
+  },
+  "native_data": {
+    "red": {
+      "340": {
+        "truncated": 928,
+        "mismatched_inputs": 928,
+        "mismatched_targets": 928,
+        "cut_targets_are_eos": 928,
+        "cut_targets_are_next_token": 0,
+        "natural": 4733
+      },
+      "768": {
+        "natural": 5593,
+        "mismatched_inputs": 68,
+        "mismatched_targets": 68,
+        "truncated": 68,
+        "cut_targets_are_eos": 68,
+        "cut_targets_are_next_token": 0
+      }
+    },
+    "fixed": {
+      "340": {
+        "truncated": 928,
+        "mismatched_inputs": 0,
+        "mismatched_targets": 0,
+        "cut_targets_are_eos": 0,
+        "cut_targets_are_next_token": 928,
+        "natural": 4733
+      },
+      "768": {
+        "natural": 5593,
+        "mismatched_inputs": 0,
+        "mismatched_targets": 0,
+        "truncated": 68,
+        "cut_targets_are_eos": 0,
+        "cut_targets_are_next_token": 68
+      }
+    }
+  },
+  "short_training_runs": {
+    "red": {
+      "variant": "red",
+      "weight_sha256": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+      "max_length": 340,
+      "learning_rate": 1e-05,
+      "updates": 48,
+      "batch": 4,
+      "training_docs_per_category": 96,
+      "held_out_per_category": 48,
+      "train_keys_sha256": "1b3a99249b11f97de400ff9d4464c9e787239b246216dc014ea599382d73c49b",
+      "held_out_keys_sha256": "7cce47e02d6b574c1791ead4c7dd33726d535af4b0cfe8b368bd6c4d9142e997",
+      "seeds": {
+        "17": {
+          "cut": {
+            "next_token_nll": 1.498426160258532,
+            "eos_probability": 0.00013722047631886105,
+            "top1_fraction": 0.6875
+          },
+          "natural": {
+            "next_token_nll": 0.596135683862182,
+            "eos_probability": 0.724896915742041,
+            "top1_fraction": 0.8958333333333334
+          }
+        },
+        "42": {
+          "cut": {
+            "next_token_nll": 1.5800465227591,
+            "eos_probability": 0.0003206971080366099,
+            "top1_fraction": 0.6666666666666666
+          },
+          "natural": {
+            "next_token_nll": 0.6783775156848909,
+            "eos_probability": 0.7075222121784464,
+            "top1_fraction": 0.9166666666666666
+          }
+        }
+      },
+      "initial": {
+        "cut": {
+          "next_token_nll": 1.2270605746789442,
+          "eos_probability": 3.155921479393591e-05,
+          "top1_fraction": 0.7291666666666666
+        },
+        "natural": {
+          "next_token_nll": 0.5493300514111373,
+          "eos_probability": 0.7592009745906884,
+          "top1_fraction": 0.9166666666666666
+        }
+      }
+    },
+    "fixed": {
+      "variant": "fixed",
+      "weight_sha256": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+      "max_length": 340,
+      "learning_rate": 1e-05,
+      "updates": 48,
+      "batch": 4,
+      "training_docs_per_category": 96,
+      "held_out_per_category": 48,
+      "train_keys_sha256": "1b3a99249b11f97de400ff9d4464c9e787239b246216dc014ea599382d73c49b",
+      "held_out_keys_sha256": "7cce47e02d6b574c1791ead4c7dd33726d535af4b0cfe8b368bd6c4d9142e997",
+      "seeds": {
+        "17": {
+          "cut": {
+            "next_token_nll": 1.5039086737451726,
+            "eos_probability": 1.5172883621538137e-05,
+            "top1_fraction": 0.6875
+          },
+          "natural": {
+            "next_token_nll": 0.7191086091188481,
+            "eos_probability": 0.6911422431294341,
+            "top1_fraction": 0.8958333333333334
+          }
+        },
+        "42": {
+          "cut": {
+            "next_token_nll": 1.5999621704577294,
+            "eos_probability": 5.5708439251691385e-05,
+            "top1_fraction": 0.6666666666666666
+          },
+          "natural": {
+            "next_token_nll": 0.8123587976830701,
+            "eos_probability": 0.6733304567994006,
+            "top1_fraction": 0.8541666666666666
+          }
+        }
+      },
+      "initial": {
+        "cut": {
+          "next_token_nll": 1.2270605746789442,
+          "eos_probability": 3.155921479393591e-05,
+          "top1_fraction": 0.7291666666666666
+        },
+        "natural": {
+          "next_token_nll": 0.5493300514111373,
+          "eos_probability": 0.7592009745906884,
+          "top1_fraction": 0.9166666666666666
+        }
+      }
+    }
+  },
+  "experiment": "Eight fixed 512 KiB ranges with incomplete edge records dropped. Native dataset comparisons use all 5,661 complete rows. Continued-pretraining runs start from the SHA-verified official checkpoint. Within this sample, unique text hashes define disjoint train (96 cut and 96 natural) and evaluation documents (48 cut and 48 natural). Each branch and seed sees the same 48 batches of four. Natural controls contain more than 64 content tokens. Only the next token after a cut or at a real document ending is scored during evaluation."
+}

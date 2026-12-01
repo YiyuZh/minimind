@@ -19,6 +19,7 @@ CASES = {
     "fix/eval-offered-tools": "test_eval_offered_tools.py",
     "fix/empty-sft-loss": "test_empty_causal_loss.py",
     "submit/chat-token-usage": "test_chat_token_usage.py",
+    "submit/pretrain-document-boundaries": "test_pretrain_document_boundaries.py",
 }
 
 
@@ -84,7 +85,8 @@ def main():
         result["data_pr"] = {"sha": data_sha, "suite": run_suite(data, "data-targets", "test_*.py", False)}
         combined = work / "combined-contributions"
         git("worktree", "add", "--detach", str(combined), BASE)
-        heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"], data_sha]
+        heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"],
+                 data_sha, result["cases"]["submit/pretrain-document-boundaries"]["sha"]]
         for head in heads:
             patch = subprocess.check_output(["git", "diff", "--binary", BASE, head])
             subprocess.run(["git", "apply", "--3way", "--index", "-"], cwd=combined, input=patch, check=True)

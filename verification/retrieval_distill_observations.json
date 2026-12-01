@@ -1,0 +1,7674 @@
+{
+  "checkpoint_sha256": {
+    "pretrain": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+    "full_sft": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "agent": "220637d2e8217f2a6dc6dbe705e649aaa316964fa91f0e3815888ffb16f6b320"
+  },
+  "train_families": [
+    "云杉",
+    "白桦",
+    "赤松",
+    "紫藤",
+    "蓝桥",
+    "银杏",
+    "青柳",
+    "雪峰"
+  ],
+  "held_out_families": [
+    "海棠",
+    "石榴",
+    "春溪",
+    "南岭",
+    "秋池",
+    "北斗",
+    "丹桂",
+    "翠竹"
+  ],
+  "train_retrieval": {
+    "queries": 16,
+    "recall_at_1_count": 16,
+    "recall_at_2_count": 16
+  },
+  "held_out_retrieval": {
+    "queries": 16,
+    "recall_at_1_count": 16,
+    "recall_at_2_count": 16
+  },
+  "training_steps": 32,
+  "batch": 8,
+  "lr": 2e-05,
+  "temperature": 1.5,
+  "student_start": "pretrain",
+  "teacher": "full_sft",
+  "frozen": {
+    "pretrain": {
+      "paired_both_correct": 3,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 3,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.25,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -1.875,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 1.75,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -1.625,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 1.875,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.25,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.875,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.75,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.875,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.875,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.625,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.875,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0625,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.0,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -2.25,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 2.125,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.125,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.375,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -2.1875,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 2.25,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -1.5,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.0625,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -0.0625,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 1.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -1.5,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 0.0625,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.0625,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 1.5,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.3125,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.875,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.875,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.8125,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.875,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.25,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.25,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.6875,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.1875,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.1875,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.5,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.1875,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -2.6875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.6875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.625,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 2.5,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -2.5,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.6875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.75,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 2.75,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -3.1875,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.5,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.5625,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 3.125,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -3.1875,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.6875,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.5,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 3.25,
+          "top1_id": 2006,
+          "top1_correct": false
+        }
+      ]
+    },
+    "full_sft": {
+      "paired_both_correct": 13,
+      "pairs": 32,
+      "preferred_correct": 31,
+      "top1_correct": 0,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.4375,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.6875,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.625,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.5625,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.6875,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5625,
+          "top1_id": 234,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.625,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.5,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 2.25,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.0625,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -2.0625,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 2.125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.1875,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.0,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -2.0,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.25,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 2.0625,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -2.0625,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.3125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.375,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 2.0625,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -2.0625,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.3125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 2.375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.5,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -2.3125,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 2.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -2.3125,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": 0.5625,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": -0.5625,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.3125,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": 0.5625,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": -0.5,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.25,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.4375,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.375,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.4375,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.375,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.125,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.6875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.625,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.0625,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.0625,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.6875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.5625,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.0,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 1.0,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.3125,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.375,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -1.0,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 1.0,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 1.375,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -1.25,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.9375,
+          "top1_id": 2006,
+          "top1_correct": false
+        }
+      ]
+    },
+    "agent": {
+      "paired_both_correct": 9,
+      "pairs": 32,
+      "preferred_correct": 30,
+      "top1_correct": 0,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.25,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.0625,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.3125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.3125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.25,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.3125,
+          "top1_id": 1849,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.53125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.03125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.0625,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.53125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.53125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.0,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.53125,
+          "top1_id": 2940,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0625,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 1.375,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -1.375,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.1875,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 1.375,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -1.3125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.125,
+          "top1_id": 3102,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 2.75,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.4375,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -2.75,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 2.71875,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.3125,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.3125,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -2.71875,
+          "top1_id": 2604,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": 0.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": -0.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.375,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.40625,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": 0.3125,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": -0.3125,
+          "top1_id": 3580,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.40625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.0,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 1.96875,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -1.9375,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.0625,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 2.03125,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -2.0,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0,
+          "top1_id": 3104,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.1875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.25,
+          "top1_id": 234,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.1875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.1875,
+          "top1_id": 293,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.625,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.8125,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.8125,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.625,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.625,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.875,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.8125,
+          "top1_id": 2006,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.625,
+          "top1_id": 2006,
+          "top1_correct": false
+        }
+      ]
+    }
+  },
+  "without_passages": {
+    "pretrain": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 0,
+      "settings": 64
+    },
+    "full_sft": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 0,
+      "settings": 64
+    },
+    "agent": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 0,
+      "settings": 64
+    }
+  },
+  "first_hit_only": {
+    "pretrain": {
+      "paired_both_correct": 32,
+      "pairs": 32,
+      "preferred_correct": 64,
+      "top1_correct": 14,
+      "settings": 64
+    },
+    "full_sft": {
+      "paired_both_correct": 32,
+      "pairs": 32,
+      "preferred_correct": 64,
+      "top1_correct": 8,
+      "settings": 64
+    },
+    "agent": {
+      "paired_both_correct": 28,
+      "pairs": 32,
+      "preferred_correct": 60,
+      "top1_correct": 0,
+      "settings": 64
+    }
+  },
+  "teacher_train": {
+    "both": {
+      "preferred_correct": 32,
+      "pairs_both_correct": 14,
+      "settings": 64
+    },
+    "first_hit": {
+      "preferred_correct": 64,
+      "pairs_both_correct": 32,
+      "settings": 64
+    }
+  },
+  "updates": {
+    "seed_17_ce_weight_1.0_teacher_both": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 32,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0625,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.9375,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.125,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.9375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.9375,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.1875,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.1875,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.0,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.9375,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.1875,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.875,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.8125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.8125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.875,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.875,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.8125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.8125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.875,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 0.9375,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -0.9375,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": 1.0,
+          "top1_id": 51,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": -1.0,
+          "top1_id": 51,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.5,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.5,
+          "top1_id": 54,
+          "top1_correct": false
+        }
+      ]
+    },
+    "seed_17_ce_weight_0.5_teacher_both": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 30,
+      "top1_correct": 32,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.875,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.8125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.875,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.9375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.875,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.8125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.8125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.875,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.1875,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.1875,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.75,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.8125,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.8125,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.6875,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.6875,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.875,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.8125,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.75,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.375,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.3125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.3125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.375,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.375,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.375,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.375,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.375,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.4375,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.5,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.4375,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.4375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.375,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.4375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.4375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.4375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.4375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.0625,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0625,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.0625,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0625,
+          "top1_id": 59,
+          "top1_correct": true
+        }
+      ]
+    },
+    "seed_17_ce_weight_0.5_teacher_first_hit": {
+      "paired_both_correct": 1,
+      "pairs": 32,
+      "preferred_correct": 27,
+      "top1_correct": 34,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.0625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.0,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.0625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.0625,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.0625,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.1875,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.1875,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.0625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.125,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.25,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 1.25,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -1.125,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.0625,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.0625,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.0625,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.0,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.0625,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.0625,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 2.0625,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -2.0,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.3125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.3125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.3125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.3125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -0.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0625,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.0625,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.0625,
+          "top1_id": 59,
+          "top1_correct": true
+        }
+      ]
+    },
+    "seed_42_ce_weight_1.0_teacher_both": {
+      "paired_both_correct": 3,
+      "pairs": 32,
+      "preferred_correct": 31,
+      "top1_correct": 32,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.25,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.1875,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.1875,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.25,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.25,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.1875,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.1875,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.25,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.375,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.375,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.375,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.375,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -0.3125,
+          "top1_id": 57,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 0.75,
+          "top1_id": 57,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -0.75,
+          "top1_id": 57,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 0.375,
+          "top1_id": 57,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -0.375,
+          "top1_id": 57,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 0.75,
+          "top1_id": 57,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": -0.75,
+          "top1_id": 57,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": 0.3125,
+          "top1_id": 57,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.0,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.25,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.375,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.0,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.875,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.375,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.375,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.875,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.25,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.125,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.25,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.25,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.125,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.1875,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.1875,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.25,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.3125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.1875,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.375,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.25,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.375,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.25,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.375,
+          "top1_id": 54,
+          "top1_correct": false
+        }
+      ]
+    },
+    "seed_42_ce_weight_0.5_teacher_both": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 32,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.6875,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.5625,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.6875,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.6875,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.5625,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5625,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.625,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.5,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.4375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.5,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.4375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.5,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.1875,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.125,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.5625,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.5625,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.5625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.5625,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.5625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.625,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.5625,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.0,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.75,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.75,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.0625,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.0,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.75,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.8125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.0,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.4375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.5,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.4375,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.4375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.5,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": -0.4375,
+          "top1_id": 53,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.375,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.4375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.4375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.4375,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.5625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.5625,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.4375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.1875,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.25,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.125,
+          "top1_id": 54,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": 0.0625,
+          "top1_id": 54,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": -0.1875,
+          "top1_id": 54,
+          "top1_correct": false
+        }
+      ]
+    },
+    "seed_42_ce_weight_0.5_teacher_first_hit": {
+      "paired_both_correct": 0,
+      "pairs": 32,
+      "preferred_correct": 32,
+      "top1_correct": 33,
+      "settings": 64,
+      "per_setting": [
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.0625,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.25,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.25,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠北馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.0625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": 0.0,
+          "top1_id": 53,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠南馆",
+            "海棠北馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.25,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 0,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.25,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "海棠南馆",
+          "order": [
+            "海棠北馆",
+            "海棠南馆"
+          ],
+          "world": 1,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.0625,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.9375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴北馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.125,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴南馆",
+            "石榴北馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 0,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 0.9375,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "石榴南馆",
+          "order": [
+            "石榴北馆",
+            "石榴南馆"
+          ],
+          "world": 1,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.4375,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.3125,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.3125,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪北馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.5,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.4375,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪南馆",
+            "春溪北馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.3125,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 0,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.3125,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "春溪南馆",
+          "order": [
+            "春溪北馆",
+            "春溪南馆"
+          ],
+          "world": 1,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.4375,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.4375,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.3125,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭北馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.4375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.4375,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭南馆",
+            "南岭北馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 0,
+          "expected": 1,
+          "alternative": 6,
+          "margin": 0.375,
+          "top1_id": 52,
+          "top1_correct": true
+        },
+        {
+          "target": "南岭南馆",
+          "order": [
+            "南岭北馆",
+            "南岭南馆"
+          ],
+          "world": 1,
+          "expected": 6,
+          "alternative": 1,
+          "margin": -0.4375,
+          "top1_id": 52,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.8125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.8125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池北馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 1.125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池南馆",
+            "秋池北馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -0.875,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 0,
+          "expected": 4,
+          "alternative": 9,
+          "margin": 0.8125,
+          "top1_id": 55,
+          "top1_correct": true
+        },
+        {
+          "target": "秋池南馆",
+          "order": [
+            "秋池北馆",
+            "秋池南馆"
+          ],
+          "world": 1,
+          "expected": 9,
+          "alternative": 4,
+          "margin": -1.125,
+          "top1_id": 55,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.4375,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.3125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.3125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗北馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.5,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.5,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗南馆",
+            "北斗北馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.3125,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 0,
+          "expected": 7,
+          "alternative": 2,
+          "margin": 0.3125,
+          "top1_id": 58,
+          "top1_correct": true
+        },
+        {
+          "target": "北斗南馆",
+          "order": [
+            "北斗北馆",
+            "北斗南馆"
+          ],
+          "world": 1,
+          "expected": 2,
+          "alternative": 7,
+          "margin": -0.4375,
+          "top1_id": 58,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0625,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂北馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.0,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂南馆",
+            "丹桂北馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.125,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 0,
+          "expected": 0,
+          "alternative": 5,
+          "margin": -1.125,
+          "top1_id": 56,
+          "top1_correct": false
+        },
+        {
+          "target": "丹桂南馆",
+          "order": [
+            "丹桂北馆",
+            "丹桂南馆"
+          ],
+          "world": 1,
+          "expected": 5,
+          "alternative": 0,
+          "margin": 1.0,
+          "top1_id": 56,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.25,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.375,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.375,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹北馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.25,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.25,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹南馆",
+            "翠竹北馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.375,
+          "top1_id": 59,
+          "top1_correct": true
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 0,
+          "expected": 3,
+          "alternative": 8,
+          "margin": -0.375,
+          "top1_id": 59,
+          "top1_correct": false
+        },
+        {
+          "target": "翠竹南馆",
+          "order": [
+            "翠竹北馆",
+            "翠竹南馆"
+          ],
+          "world": 1,
+          "expected": 8,
+          "alternative": 3,
+          "margin": 0.25,
+          "top1_id": 59,
+          "top1_correct": true
+        }
+      ]
+    }
+  }
+}
