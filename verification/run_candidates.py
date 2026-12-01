@@ -102,8 +102,12 @@ def main():
         assert results["rewards"]["upstream"]["weather_twice"] > results["rewards"]["upstream"]["weather_once"]
         assert results["rewards"]["candidate"]["weather_twice"] == results["rewards"]["candidate"]["weather_once"]
         assert results["rewards"]["candidate"]["math_good"] > results["rewards"]["candidate"]["math_recovered"] > results["rewards"]["candidate"]["math_bad"]
-        assert results["numeric"]["upstream"] == {"rows": 1426, "matched": 0, "direct_wrong_and_correct": [0.5, 0.5]}
-        assert results["numeric"]["candidate"] == {"rows": 1426, "matched": 1421, "direct_wrong_and_correct": [0.0, 2.5]}
+        for side, matched, scores, wrong, equivalent in (("upstream", 0, [0.5, 0.5], 6462, 0),
+                                                        ("candidate", 1421, [0.0, 2.5], 0, 6462)):
+            numeric = results["numeric"][side]
+            assert (numeric["rows"], numeric["matched"], numeric["direct_wrong_and_correct"]) == (1426, matched, scores)
+            assert numeric["temperature"] == {"exact": 6462, "hundred_higher": wrong, "opposite_sign": wrong,
+                                              "equivalent_spelling": equivalent, "wrong_scale": 0}
         units = results["conversions"]["candidate"]
         assert units["rows"] == 39988 and units["train_matches"] == units["cli_matches"] == units["labeled"] == 1642
         assert results["conversions"]["upstream"]["train_matches"] < 1642

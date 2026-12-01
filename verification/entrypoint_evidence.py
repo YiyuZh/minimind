@@ -81,18 +81,32 @@ def conversions(cache):
 
 
 def numeric_answers(cache):
+    from collections import Counter
     from trainer.train_agent import calculate_rewards, validate_gt_in_text
 
     rows = matched = 0
+    temperature_targets = Counter()
     with dataset_path(cache).open(encoding="utf-8") as source:
         for line in source:
             targets = json.loads(line)["gt"]
+            temperature_targets.update(t for t in targets if re.fullmatch(r"[-+]?\d+(?:\.\d+)?°C", t))
             if len(set(targets)) < 2 or not all(re.fullmatch(r"[-+]?\d+(?:\.\d+)?", t) for t in targets):
                 continue
             rows += 1
             matched += validate_gt_in_text(",".join(targets), targets) == set(targets)
     scores = calculate_rewards(["2+2?"] * 2, ["答案是 12。", "答案是 4。"], [["4"], ["4"]], [[], []], 1, device="cpu")
-    return {"rows": rows, "matched": matched, "direct_wrong_and_correct": scores.tolist()}
+    probes = {
+        "exact": lambda number: f"{number}°C",
+        "hundred_higher": lambda number: f"{int(number) + 100}°C",
+        "opposite_sign": lambda number: f"-{number}°C",
+        "equivalent_spelling": lambda number: f"{number}.0 摄氏度",
+        "wrong_scale": lambda number: f"{number}°F",
+    }
+    temperatures = {name: sum(count for target, count in temperature_targets.items()
+                              if validate_gt_in_text(format_answer(target[:-2]), [target]))
+                    for name, format_answer in probes.items()}
+    return {"rows": rows, "matched": matched, "direct_wrong_and_correct": scores.tolist(),
+            "temperature": temperatures}
 
 
 def sdk_calls():
