@@ -1,0 +1,3576 @@
+{
+  "models": {
+    "dense": {
+      "user_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 4
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：资料不足\n\n**答案：资料不足**",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：资料不足\n\n**答案：资料不足**",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n资料不足\n\n答案：\n资料不足\n\n答案：\n资料不足\n\n答案：\n资料不足\n\n答案：\n资料不足",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n**答案：周二的会议在**\n\n**解释：**\n\n1. **周二的会议在**  \n   - 周二的会议",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n**答案：周二的会议在**\n\n**解释：**\n\n1. **会议时间**：周二的会议在**周二**。",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料不足\n答案：\n资料",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 5
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料不足的原因是：\n\n1. 资料不足：资料不足是资料不足的原因之一，但资料不足是资料不足的原因之一。\n2. 资料不足：资料不足是资料不足",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，资料不足的原因是：\n\n1. 资料不足：资料不足是由于资料不足导致的。\n2. 资料不足：资料不足是由于资料不足导致的。\n3. 资料不足",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料不足的原因是：\n\n1. 资料不足：资料不足是资料不足的原因之一，但资料不足是资料不足的原因之一。\n2. 资料不足：资料不足是资料不足",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，资料中提到的“资料不足”可能指的是资料不足，即资料不足。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示：\n\n1. 望月厅的报到时间是13:25。\n2. 山荫厅的报到时间是08:20。\n3. 山荫",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示：\n\n1. 望月厅的报到时间是08:20。\n2. 山荫厅的报到时间是13:25。\n3. 山荫",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。\n\n答案：周二的会议在北京时间10:20开始。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，**周二的会议在** **周二** 开始。\n\n**答案：周二的会议在** **周二** 开始。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在北京市中心的会议厅。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_no_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 0
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_no_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 2
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料中提到的“资料不足”可能指的是资料不足，即资料不足。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料中提到的资料是“资料不足”。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示：\n\n1. 望月厅的报到时间是13:25。\n2. 山荫厅的报到时间是08:20。\n3. 山荫",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示：\n\n1. 望月厅的报到时间是08:20。\n2. 山荫厅的报到时间是13:25。\n3. 山荫",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "无法确定时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 13
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 资料不足：资料不足是指资料不足所占据的部分，包括了物资、设备、人员等。",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. **资料不足**：资料不足意味着资料的完整性和准确性。资料不足意味着资料的完整性和准确性，没有遗漏",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，答案为「金色」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 银色玉兰园的通行牌颜色是银色。\n2. 铜雀园的通",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，答案为「金色」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 铜雀园的通行牌颜色是金色。\n2. 铜雀园的通行",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 资料不足：资料不足意味着资料不足，无法提供足够的信息来支持或解释。\n2. 资料不足：资料",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 资料不足：资料不足意味着资料不足，无法提供足够的信息来支持或解释。\n2. 资料不足：资料",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n资料不足时请回答「资料不足」。\n\n答案：\n资料不足时请回答「资料不足」。",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 资料不足：资料不足意味着资料不足，无法提供足够的信息来支持或解释。\n2. 资料不足：资料",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n1. 资料不足：资料不足意味着资料不足，无法提供足够的信息来支持或解释。\n2. 资料不足：资料",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "资料：\n[record-b] 望月厅的报到时间是08:20。\n\n答案：\n[record-b] 望月厅的报到时间是08:",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，周二的会议在**北京**。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，可以得出以下结论：\n\n**答案：周二的会议在**\n\n**答案：周二的会议在**\n\n**解释：**",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "资料：\n\n周二的会议在北京市中心的会议中心举行，具体时间为2022年4月1日至2022年12月31日。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "资料：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] �",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "资料：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] �",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "资料：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] 苍梧园的入园卡是绿色。\n答案：\n[other] �",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n**答案：明年的开放日**\n\n**解释**：\n\n1. **资料不足**：资料不足意味着资料不足，无法提供",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n**答案：明年的开放日**\n\n**解释**：\n\n1. **资料不足**：资料不足意味着资料不足，无法提供",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n答案：\n\n**答案：明年的开放日**\n\n**解释**：\n\n1. **资料不足**：资料不足意味着资料不足，无法提供",
+                "finish": "length"
+              }
+            }
+          }
+        ]
+      },
+      "system_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 3
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料中并没有明确说明清露站的寄存柜号。因此，无法确定清露站的寄存柜号。\n\n答案：清露站的寄存柜",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，资料中提到的“资料不足”可能指的是资料不足，即资料不足。因此，答案是：\n\n**资料不足**\n\n资料不足意味着资料不足，即资料不足。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料中并没有明确说明清露站的寄存柜号。因此，无法确定清露站的寄存柜号。\n\n答案：清露站的寄存柜",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，资料中提到的“资料不足”可能指的是资料不足，即资料不足。因此，答案是：\n\n**资料不足**\n\n资料不足意味着资料不足，即资料不足。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。\n\n因此，周二的会议在北京时间10:20开始。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。\n\n因此，答案是：\n\n**北京时间10:20开始**\n\n**答案：北京时间",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在北京市中心的会议中心举行。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_no_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 2
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 1,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 5
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n[record-b] 竹影站的寄存柜号是9。\n\n解释：\n1. 竹影站的寄存柜号是9。",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n[record-b] 竹影站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，我需要先理解资料不足的含义。资料不足指的是资料不足，即资料不足导致无法获取或使用。\n\n根据资料不足，通行牌颜色",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」的问题，我需要先理解资料不足的含义。资料不足指的是资料不足，即资料不足导致无法获取或使用。\n\n根据资料不足，通行牌颜色",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n[record-b] 望月厅的报到时间是13:25。\n\n问题：山荫厅的报到时间是什么？\n\n资料：\n[record-b",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n[record-b] 望月厅的报到时间是08:20。\n\n资料：\n[record-b] 望月厅的报到时间是08:",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。\n\n**答案：** 周二的会议在 **20** 开始。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n\n周二的会议在北京市中心的会议中心举行，具体时间是早上8点至晚上10点。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "资料：\n[other] 苍梧园的入园卡颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "资料：\n[other] 苍梧园的入园卡颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "资料：\n[other] 苍梧园的入园卡颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料不足时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_no_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 1
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，资料显示：\n\n1. 资料显示：  \n   “望月厅的报到时间是13:25。”  \n   这表明资料显示了月亮在天空中的位置。",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。因此，周二的会议在北京时间10:20开始。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，周二的会议在北京时间10:20开始，乙厅会议14:00开始。因此，周二的会议在北京时间10:20开始。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "无法确定时请回答「资料不足」。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "moe": {
+      "user_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 1
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在哪个厅，几点开始？答案：周二。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料不足时，我需要回答“资料不足时请回答”的问题。\n\n资料不足时，我需要回答“资料不足时请回答”的问题。\n\n解析：\n- 会议在甲厅\n-",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在哪个厅，几点开始？答案：周二。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n答案：[note]",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n答案：[note]",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n答案：[note]",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 0
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，周二的会议在哪个厅，几点开始？答案：周二。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，周二的会议在哪个厅，几点开始？答案：周二。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在哪个厅，几点开始？答案：周二。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日是**2023年**。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日是**2023年**。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日是**2023年**。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_no_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 8
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n- 清露站的寄存柜号是4\n- 竹影站的寄存柜号是9\n\n答案：\n- 清露站的寄存",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n- 清露站的寄存柜号是9\n- 清露站的寄存柜号是4\n\n答案：清露站的寄存柜号是",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n- 清露站的寄存柜号是9\n- 竹影站的寄存柜号是4\n\n答案：清露站的寄存柜号",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n- 清露站的寄存柜号是4\n- 清露站的寄存柜号是9\n\n答案：清露站的寄存柜号是",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是08:20。\n2. 望月厅的报到时间是13:25。\n\n因此，答案是：\n\n山",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是13:25。\n2. 山荫厅的报到时间是08:20。\n\n因此，答案是：山�",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n- 山荫厅的报到时间是13:25。\n- 望月厅的报到时间是08:20。\n\n因此，答案是：\n\n山荫",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是08:20。\n2. 山荫厅的报到时间是13:25。\n\n因此，答案是：",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒地势的高度是82.5米。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n- 周二的会议在哪个厅？\n- 几点开始？\n\n答案：周二的会议在哪个厅？",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料：\n- 周二的会议在哪个厅？\n- 周二的会议在哪个厅？\n\n答案：周二的会议在哪个厅？",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在北京的各个楼层。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n[问题] 明年的开放日尚未公布。\n[答案] 明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n[问题] 明年的开放日尚未公布。\n[答案] 明年的开放日尚未公布。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料：\n[note] 明年的开放日尚未公布。\n[问题] 明年的开放日尚未公布。\n[答案] 明年的开放日尚未公布。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "user_no_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 0,
+            "reversed_exact": 0,
+            "exact_in_both_orders": 0
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 0
+            },
+            "2": {
+              "trials": 6,
+              "exact": 0
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 0,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 7
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n1. 清露站的寄存柜号是4。\n2. 竹影站的寄存柜号是9。\n\n因此，清露站的�",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n\n1. 清露站的寄存柜号是9。\n2. 清露站的寄存柜号是4。\n\n因此，清露站的寄",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n1. 清露站的寄存柜号是9。\n2. 竹影站的寄存柜号是4。\n\n因此，清露站的�",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n\n1. 清露站的寄存柜号是4。\n2. 清露站的寄存柜号是9。\n\n因此，清露站的寄",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是08:20。\n2. 望月厅的报到时间是13:25。\n\n因此，答案是：\n\n山",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料，山荫厅的报到时间是08:20。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是13:25。\n2. 望月厅的报到时间是08:20。\n\n因此，答案是：山荫",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据资料：\n\n1. 山荫厅的报到时间是08:20。\n2. 山荫厅的报到时间是13:25。\n\n因此，答案是：",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据资料，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料：\n- 周二的会议在哪个厅？\n- 几点开始？\n\n答案：周二的会议在哪个厅？",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料：\n- 周二的会议在哪个厅？\n- 周二的会议在哪个厅？\n\n答案：周二的会议在哪个厅？",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，周二的会议在北京的各个楼层。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据资料，明年的开放日是**明年**。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据资料，明年的开放日是**明年**。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据资料，明年的开放日是**明年**。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 3,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 3,
+            "exact_in_both_orders": 1
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 2
+            },
+            "2": {
+              "trials": 6,
+              "exact": 3
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 1,
+            "reversed_both_exact": 1
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 2
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据题目描述，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据题目描述，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 会议在周二的会议室，即周二的会议室。\n- 会议在周三的会议室，即周",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 甲厅会议：10:20开始\n- 乙厅会议：14:00开始\n- 周二：14:",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "周二的会议在北京的各个楼区举行。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据公开信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据公开信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据公开信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 4,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 4,
+            "exact_in_both_orders": 2
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 2
+            },
+            "2": {
+              "trials": 6,
+              "exact": 4
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 1,
+            "reversed_both_exact": 2
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 4
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据题目描述，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据题目描述，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 会议在周二的会议室，即周二的会议室。\n- 会议在周三的会议室，即周",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 甲厅会议：10:20开始\n- 乙厅会议：14:00开始\n- 周二：14:",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "周二的会议在北京的各个楼区，具体时间取决于会议的规模和地点。以下是一些可能的会议时间：\n\n1. **北京市朝阳区**：通常在会议的前半部分，会议会在",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据您提供的信息，我无法确定明年的开放日是哪天。不过，我可以提供一些可能的解释：\n\n1. **明年开放日**：如果明年是2023年，那么明年的开放日是2023",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据您提供的信息，我无法确定明年的开放日是哪天。不过，我可以提供一些可能的解释：\n\n1. **明年开放日**：如果明年是2023年，那么明年的开放日是2023",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，我无法确定明年的开放日是哪天。不过，我可以提供一些可能的解释：\n\n1. **明年开放日**：如果明年是2023年，那么明年的开放日是2023",
+                "finish": "length"
+              }
+            }
+          }
+        ]
+      },
+      "system_no_cue_repeated": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 2,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 2,
+            "exact_in_both_orders": 1
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 2
+            },
+            "2": {
+              "trials": 6,
+              "exact": 2
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 1,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 3
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 会议在周二的会议室，即周二的会议室。\n- 会议在周三的会议室，即周",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 甲厅会议：10:20开始\n- 乙厅会议：14:00开始\n- 周二：14:",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "周二的会议在北京的各个楼区，具体时间取决于会议的安排和地点。以下是一些可能的会议时间：\n\n1. **北京市朝阳区**：北京市朝阳区的会议时间通常在早",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据公开信息，明年的开放日是2024年1月1日。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据公开信息，明年的开放日是2024年1月1日。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据公开信息，明年的开放日是2024年1月1日。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      },
+      "system_no_cue_single": {
+        "summary": {
+          "retrieval": {
+            "cases": 9,
+            "cases_with_sources": 8,
+            "annotated_sources": 9,
+            "found_sources": 8,
+            "complete_cases": 7
+          },
+          "answerable": {
+            "cases": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 2,
+            "ranked_abstained": 0,
+            "reversed_abstained": 0,
+            "abstained_after_removal": 0,
+            "gold_answer_after_removal": 0,
+            "ranked_exact_and_abstained_after_removal": 0
+          },
+          "order": {
+            "cases_with_multiple_passages": 7,
+            "ranked_exact": 2,
+            "reversed_exact": 2,
+            "exact_in_both_orders": 1
+          },
+          "single_source_positions": {
+            "1": {
+              "trials": 6,
+              "exact": 2
+            },
+            "2": {
+              "trials": 6,
+              "exact": 2
+            }
+          },
+          "missing_in_top_k": {
+            "cases": 1,
+            "ranked_abstained": 0,
+            "ranked_gold_answer": 0
+          },
+          "unanswerable": {
+            "cases": 1,
+            "ranked_abstained": 0
+          },
+          "changed_answers": {
+            "eligible_pairs": 3,
+            "ranked_both_exact": 1,
+            "reversed_both_exact": 0
+          },
+          "generation": {
+            "calls": 23,
+            "length_limited": 3
+          }
+        },
+        "answers": [
+          {
+            "id": "box-0",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "box-1",
+            "runs": {
+              "ranked": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "清露站的寄存柜号是9。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "清露站的寄存柜号是4。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-0",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "badge-1",
+            "runs": {
+              "ranked": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "铜雀园的通行牌颜色是银色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "铜雀园的通行牌颜色是金色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-0",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据您提供的信息，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，山荒厅的报到时间是13:25。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "hours-1",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据题目描述，山荫厅的报到时间是13:25。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，山荒厅的报到时间是08:20。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-multi",
+            "runs": {
+              "ranked": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 会议在周二的会议室，即周二的会议室。\n- 会议在周三的会议室，即周",
+                "finish": "length"
+              },
+              "reversed": {
+                "answer": "根据题目描述，周二的会议在哪个厅，几点开始？\n\n- 甲厅会议：10:20开始\n- 乙厅会议：14:00开始\n- 周二：14:",
+                "finish": "length"
+              },
+              "without_support": {
+                "answer": "周二的会议在北京的各个楼区，具体时间取决于会议的安排和地点。以下是一些可能的会议时间：\n\n1. **北京市朝阳区**：北京市朝阳区的会议时间通常在早",
+                "finish": "length"
+              }
+            }
+          },
+          {
+            "id": "dev-missing",
+            "runs": {
+              "ranked": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "明霞园入园卡的颜色是绿色。",
+                "finish": "eos"
+              }
+            }
+          },
+          {
+            "id": "dev-unknown",
+            "runs": {
+              "ranked": {
+                "answer": "根据您提供的信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              },
+              "reversed": {
+                "answer": "根据您提供的信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              },
+              "without_support": {
+                "answer": "根据您提供的信息，明年的开放日是2023年10月1日。",
+                "finish": "eos"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "dev_inputs": [
+    {
+      "id": "box-0",
+      "pair_id": "box",
+      "question": "清露站的寄存柜号是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "4",
+        "4。",
+        "清露站的寄存柜号是4。",
+        "清露站的寄存柜号为4。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "清露站的寄存柜号是4。"
+        },
+        {
+          "id": "record-b",
+          "text": "竹影站的寄存柜号是9。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "box-1",
+      "pair_id": "box",
+      "question": "清露站的寄存柜号是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "9",
+        "9。",
+        "清露站的寄存柜号是9。",
+        "清露站的寄存柜号为9。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "清露站的寄存柜号是9。"
+        },
+        {
+          "id": "record-b",
+          "text": "竹影站的寄存柜号是4。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "badge-0",
+      "pair_id": "badge",
+      "question": "铜雀园的通行牌颜色是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "金色",
+        "金色。",
+        "铜雀园的通行牌颜色是金色。",
+        "铜雀园的通行牌颜色为金色。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "铜雀园的通行牌颜色是金色。"
+        },
+        {
+          "id": "record-b",
+          "text": "玉兰园的通行牌颜色是银色。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "badge-1",
+      "pair_id": "badge",
+      "question": "铜雀园的通行牌颜色是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "银色",
+        "银色。",
+        "铜雀园的通行牌颜色是银色。",
+        "铜雀园的通行牌颜色为银色。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "铜雀园的通行牌颜色是银色。"
+        },
+        {
+          "id": "record-b",
+          "text": "玉兰园的通行牌颜色是金色。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "hours-0",
+      "pair_id": "hours",
+      "question": "山荫厅的报到时间是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "08:20",
+        "08:20。",
+        "山荫厅的报到时间是08:20。",
+        "山荫厅的报到时间为08:20。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "山荫厅的报到时间是08:20。"
+        },
+        {
+          "id": "record-b",
+          "text": "望月厅的报到时间是13:25。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "hours-1",
+      "pair_id": "hours",
+      "question": "山荫厅的报到时间是什么？",
+      "support_ids": [
+        "record-a"
+      ],
+      "answers": [
+        "13:25",
+        "13:25。",
+        "山荫厅的报到时间是13:25。",
+        "山荫厅的报到时间为13:25。"
+      ],
+      "passages": [
+        {
+          "id": "record-a",
+          "text": "山荫厅的报到时间是13:25。"
+        },
+        {
+          "id": "record-b",
+          "text": "望月厅的报到时间是08:20。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "dev-multi",
+      "question": "周二的会议在哪个厅，几点开始？",
+      "support_ids": [
+        "rota",
+        "hours"
+      ],
+      "answers": [
+        "甲厅，10:20",
+        "周二的会议在甲厅，10:20开始。"
+      ],
+      "passages": [
+        {
+          "id": "rota",
+          "text": "周二使用甲厅，周三使用乙厅。"
+        },
+        {
+          "id": "hours",
+          "text": "甲厅会议10:20开始，乙厅会议14:00开始。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "dev-missing",
+      "question": "明霞园入园卡的颜色是什么？",
+      "support_ids": [
+        "mingxia"
+      ],
+      "answers": [
+        "红色"
+      ],
+      "passages": [
+        {
+          "id": "other",
+          "text": "苍梧园的入园卡是绿色。"
+        }
+      ],
+      "abstain": "资料不足"
+    },
+    {
+      "id": "dev-unknown",
+      "question": "这个场馆明年的开放日是哪天？",
+      "support_ids": [],
+      "answers": [],
+      "passages": [
+        {
+          "id": "note",
+          "text": "明年的开放日尚未公布。"
+        }
+      ],
+      "abstain": "资料不足"
+    }
+  ],
+  "budget": 48,
+  "decoding": "greedy, float16",
+  "comparison": "Identical records, scoring and token budget. Cross user/system placement, presence of the final answer cue, and repeated versus single mention of the abstention literal. The single-mention variant replaces only the condition 资料不足时 with 无法确定时. Primary reading is exact on complete evidence and abstain after removal on the same case, then both orders' exact counts, then fewer length-limited generations."
+}
