@@ -1,0 +1,210 @@
+"""Public, deterministic entry-point checks. PYTHONPATH selects the source checkout."""
+import argparse
+import contextlib
+import hashlib
+import io
+import json
+import math
+import re
+from pathlib import Path
+import tempfile
+from urllib.request import urlopen
+
+DATA_SHA = "cb96bcc8096aecc5eccaab858f75d5ace1dc22da2302c2230457e29744a761ab"
+DATA_URLS = [
+    "https://huggingface.co/datasets/jingyaogong/minimind_dataset/resolve/913a714cf00e7a36f6e71a807dadce034eafdf84/agent_rl.jsonl?download=true",
+    "https://www.modelscope.cn/datasets/gongjy/minimind_dataset/resolve/master/agent_rl.jsonl?download=true",
+]
+PAIR = re.compile(r"(?<![\d.])([-+]?\d+(?:\.\d+)?)\s*(celsius|fahrenheit)\s*"
+                  r"(?:in|to|换算成|转换为|转换成|换算为|等于多少|转成|转为|是多少)\s*(celsius|fahrenheit)", re.I)
+
+
+def dataset_path(cache):
+    path = cache / "agent_rl.jsonl"
+    if not path.exists():
+        errors = []
+        for url in DATA_URLS:
+            try:
+                with urlopen(url, timeout=45) as response:
+                    data = response.read()
+                if hashlib.sha256(data).hexdigest() != DATA_SHA:
+                    raise ValueError("downloaded dataset hash mismatch")
+                path.write_bytes(data)
+                break
+            except (OSError, ValueError) as error:
+                errors.append(str(error))
+        else:
+            raise RuntimeError(errors)
+    if hashlib.sha256(path.read_bytes()).hexdigest() != DATA_SHA:
+        raise ValueError("dataset cache hash mismatch")
+    return path
+
+
+def conversions(cache):
+    from scripts import eval_toolcall
+    from trainer import train_agent
+    from decimal import Decimal, InvalidOperation
+
+    stats = dict(rows=0, labeled=0, train_matches=0, cli_matches=0)
+    with dataset_path(cache).open(encoding="utf-8") as data:
+        for line in data:
+            row = json.loads(line)
+            stats["rows"] += 1
+            user = next((msg["content"] for msg in reversed(row["conversations"]) if msg["role"] == "user"), "")
+            matches = [(Decimal(value), a.lower(), b.lower()) for value, a, b in PAIR.findall(user)
+                       if a.lower() != b.lower()]
+            if len(matches) != 1 or not row["gt"]:
+                continue
+            value, a, b = matches[0]
+            expected = value * 9 / 5 + 32 if a == "celsius" else (value - 32) * 5 / 9
+            targets = []
+            for key in row["gt"]:
+                try:
+                    targets.append(Decimal(str(key)))
+                except InvalidOperation:
+                    pass
+            if not any(abs(n - expected) <= Decimal("0.00005") for n in targets):
+                continue
+            tools = next((msg["tools"] for msg in row["conversations"] if msg.get("tools")), [])
+            if isinstance(tools, str):
+                tools = json.loads(tools)
+            if "unit_converter" not in {tool["function"]["name"] for tool in tools}:
+                continue
+            stats["labeled"] += 1
+            args = dict(value=float(value), from_unit=a, to_unit=b)
+            train = train_agent.execute_tool("unit_converter", args)["result"]
+            cli = eval_toolcall.execute_tool("unit_converter", args)["result"]
+            stats["train_matches"] += abs(Decimal(str(train)) - expected) <= Decimal("0.00005")
+            stats["cli_matches"] += abs(Decimal(str(cli)) - expected) <= Decimal("0.005")
+    return stats
+
+
+def sdk_calls():
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    from threading import Thread
+    from types import SimpleNamespace
+    from openai import OpenAI
+    from scripts import eval_toolcall
+
+    results = {}
+    for stream in (False, True):
+        requests = []
+        tool_calls = [
+            {"id": "weather", "type": "function", "function": {"name": "get_current_weather", "arguments": '{"location":"Tokyo"}'}},
+            {"id": "math", "type": "function", "function": {"name": "calculate_math", "arguments": '{"expression":"2+2"}'}},
+        ]
+
+        class Endpoint(BaseHTTPRequestHandler):
+            def log_message(self, *args):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                requests.append(body)
+                initial = len(requests) == 1
+                message = {"role": "assistant", "content": None, "tool_calls": tool_calls} if initial else {"role": "assistant", "content": "done"}
+                choice = {"index": 0, "finish_reason": "tool_calls" if initial else "stop"}
+                data = {"id": "example", "created": 1, "model": "minimind"}
+                if body["stream"]:
+                    if initial:
+                        message["tool_calls"] = [dict(c, index=i) for i, c in enumerate(tool_calls)]
+                    data.update(object="chat.completion.chunk", choices=[dict(choice, delta=message)])
+                    payload = ("data: " + json.dumps(data) + "\n\ndata: [DONE]\n\n").encode()
+                    mime = "text/event-stream"
+                else:
+                    data.update(object="chat.completion", choices=[dict(choice, message=message)])
+                    payload, mime = json.dumps(data).encode(), "application/json"
+                self.send_response(200)
+                self.send_header("Content-Type", mime)
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+
+        with ThreadingHTTPServer(("127.0.0.1", 0), Endpoint) as server:
+            thread = Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+            args = SimpleNamespace(backend="api", stream=int(stream), api_model="minimind", top_p=1.0, temperature=0.0)
+            try:
+                with OpenAI(api_key="local-example", base_url=f"http://127.0.0.1:{server.server_port}/v1", max_retries=0) as client, contextlib.redirect_stdout(io.StringIO()):
+                    eval_toolcall.run_case("2+2", eval_toolcall.get_tools(["calculate_math"]), args, client=client)
+            finally:
+                server.shutdown()
+                thread.join()
+        assert len(requests) == 2
+        observed = {m["tool_call_id"]: json.loads(m["content"]) for m in requests[-1]["messages"] if m["role"] == "tool"}
+        assert observed["math"] == {"result": "4"}
+        results["stream" if stream else "nonstream"] = observed
+    return results
+
+
+def issue_887():
+    from dataset.lm_dataset import SFTDataset
+    from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
+    from transformers import AutoTokenizer
+    import torch
+
+    torch.manual_seed(7)
+    tokenizer = AutoTokenizer.from_pretrained(str(Path.cwd() / "model"))
+    case = {"conversations": [
+        {"role": "system", "content": "", "tools": json.dumps([{"type": "function", "function": {
+            "name": "read_temperature", "description": "a long weather tool description " * 50,
+            "parameters": {"type": "object", "properties": {}}}}])},
+        {"role": "user", "content": "天气如何？"}, {"role": "assistant", "content": "西安今天大风。"}]}
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "sample.jsonl"
+        path.write_text(json.dumps(case, ensure_ascii=False) + "\n", encoding="utf-8")
+        ds = SFTDataset(str(path), tokenizer, max_length=48)
+        ids, labels = ds[0]
+    model = MiniMindForCausalLM(MiniMindConfig(hidden_size=32, num_hidden_layers=1, vocab_size=len(tokenizer),
+                num_attention_heads=2, num_key_value_heads=1, intermediate_size=64, max_position_embeddings=128))
+    loss = model(ids[None], labels=labels[None]).loss
+    loss.backward()
+    return {"supervised_targets": int(labels[1:].ne(-100).sum()), "finite": math.isfinite(loss.item()),
+            "loss": loss.item() if math.isfinite(loss.item()) else "NaN",
+            "finite_gradients": all(p.grad.isfinite().all().item() for p in model.parameters() if p.grad is not None)}
+
+
+def training_scores():
+    import inspect
+    from types import SimpleNamespace
+    from trainer import train_agent as a
+    from transformers import AutoTokenizer
+    import torch
+
+    tokenizer = AutoTokenizer.from_pretrained(str(Path.cwd() / "model"))
+    tools = [t for t in a.TOOLS if t["function"]["name"] in {"calculate_math", "get_current_weather"}]
+    def tool(name, **args):
+        return "<tool_call>" + json.dumps({"name": name, "arguments": args}, ensure_ascii=False) + "</tool_call>"
+    weather = tool("get_current_weather", location="西安")
+    good, bad = tool("calculate_math", expression="2+2"), tool("calculate_math", expression="2+")
+    scenarios = {"weather_once": ([weather, "西安16°C，大风。"], ["16°C", "大风"]),
+                 "weather_twice": ([weather, weather, "西安16°C，大风。"], ["16°C", "大风"]),
+                 "math_good": ([good, "答案是4。"], ["4"]), "math_bad": ([bad, "答案是4。"], ["4"]),
+                 "math_recovered": ([bad, good, "答案是4。"], ["4"])}
+    result = {}
+    for name, (texts, gt) in scenarios.items():
+        scripted = iter(texts)
+        def generate(**kwargs):
+            text = next(scripted)
+            ids = torch.tensor([tokenizer(text, add_special_tokens=False).input_ids + [tokenizer.eos_token_id]])
+            return SimpleNamespace(completions=[text], completion_ids=ids, completion_mask=torch.ones_like(ids),
+                                   per_token_logps=torch.zeros_like(ids, dtype=torch.float32))
+        opts = {}
+        if "tool_outcomes_batch" in inspect.signature(a.rollout_batch).parameters:
+            opts["tool_outcomes_batch"] = []
+        messages = [[{"role": "user", "content": "查天气" if name.startswith("weather") else "2+2?"}]]
+        batch = a.rollout_batch(SimpleNamespace(rollout=generate), tokenizer, messages, [tools], 1,
+                                thinking_ratio=0, device="cpu", **opts)
+        value = a.calculate_rewards(["test"], batch[0], [gt], [tools], 1, device="cpu",
+                                    turn_outputs_batch=batch[6], unfinished_batch=batch[7], **opts).item()
+        result[name] = value
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards"])
+    parser.add_argument("cache", type=Path)
+    args = parser.parse_args()
+    routines = {"conversions": lambda: conversions(args.cache), "sdk": sdk_calls, "issue": issue_887, "rewards": training_scores}
+    print(json.dumps(routines[args.kind](), ensure_ascii=False, allow_nan=False))

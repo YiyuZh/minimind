@@ -41,6 +41,15 @@ def run_suite(tree, name, filename, needs_failure):
     return {"exit_code": result.returncode, "tests": int(counts[1]) if counts else 0, "expected": ok, "summary": summary}
 
 
+def entrypoint(tree, kind, cache):
+    env = dict(os.environ, PYTHONPATH=str(tree))
+    completed = subprocess.run([sys.executable, str(HERE / "entrypoint_evidence.py"), kind, str(cache)],
+                               cwd=tree, env=env, text=True, stdout=subprocess.PIPE, check=True)
+    result = json.loads(completed.stdout.strip().splitlines()[-1])
+    print(f"{kind} ({tree.name}): " + json.dumps(result, ensure_ascii=False), flush=True)
+    return result
+
+
 def main():
     result = {"base": BASE, "python": sys.version, "platform": platform.platform(),
               "packages": {k: importlib.metadata.version(k) for k in ["torch", "transformers", "datasets", "openai", "streamlit"]},
@@ -60,7 +69,43 @@ def main():
             result["cases"][branch] = {"sha": sha, "baseline": run_suite(baseline, short + "-before", test, True),
                                        "candidate": run_suite(candidate, short + "-after", test, False)}
             (RESULTS / "summary.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
-    all_ok = all(case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
+        grouped_branch = "fix/tool-use-consistency"
+        git("fetch", "--no-tags", "--depth=6", "origin", f"+refs/heads/{grouped_branch}:refs/remotes/origin/{grouped_branch}")
+        grouped_sha = git("rev-parse", "refs/remotes/origin/" + grouped_branch)
+        grouped = work / "tool-use-consistency"
+        git("worktree", "add", "--detach", str(grouped), grouped_sha)
+        result["grouped_tool_pr"] = {"sha": grouped_sha, "suite": run_suite(grouped, "tool-use-final", "test_*.py", False)}
+        results = {}
+        for kind, short in (("rewards", "agent-reward-fact-count"), ("conversions", "unit-conversion"),
+                            ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss")):
+            final_tree = work / short if kind == "issue" else grouped
+            results[kind] = {part: entrypoint(tree, kind, work) for part, tree in (
+                ("upstream", work / (short + "-before")), ("candidate", final_tree))}
+        # Replay the author's open #888 data-window patch, both in isolation and with the native loss change.
+        pr888 = "a067e2512c1178e6ccca67f3e0a9433c4e2fe18d"
+        git("fetch", "--no-tags", "--depth=2", "https://github.com/jingyaogong/minimind.git", pr888)
+        diff = subprocess.check_output(["git", "diff", pr888 + "^", pr888, "--", "dataset/lm_dataset.py"])
+        for label, name in (("with_pr_888", "empty-sft-loss-before"), ("combined", "empty-sft-loss")):
+            tree = work / name
+            subprocess.run(["git", "apply", "-"], cwd=tree, input=diff, check=True)
+            results["issue"][label] = entrypoint(tree, "issue", work)
+        result["entrypoints"] = results
+        (RESULTS / "summary.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+        assert results["rewards"]["upstream"]["weather_twice"] > results["rewards"]["upstream"]["weather_once"]
+        assert results["rewards"]["candidate"]["weather_twice"] == results["rewards"]["candidate"]["weather_once"]
+        assert results["rewards"]["candidate"]["math_good"] > results["rewards"]["candidate"]["math_recovered"] > results["rewards"]["candidate"]["math_bad"]
+        units = results["conversions"]["candidate"]
+        assert units["rows"] == 39988 and units["train_matches"] == units["cli_matches"] == units["labeled"] == 1642
+        assert results["conversions"]["upstream"]["train_matches"] < 1642
+        for mode in ("stream", "nonstream"):
+            assert "error" in results["sdk"]["candidate"][mode]["weather"]
+            assert "error" not in results["sdk"]["upstream"][mode]["weather"]
+        issue = results["issue"]
+        assert not issue["upstream"]["finite"] and issue["candidate"]["loss"] == 0.0
+        assert issue["upstream"]["supervised_targets"] == issue["candidate"]["supervised_targets"] == 0
+        assert all(issue[k]["supervised_targets"] > 0 and issue[k]["finite"] for k in ("with_pr_888", "combined"))
+    all_ok = result["grouped_tool_pr"]["suite"]["expected"] and all(
+        case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
     return 0 if all_ok else 1
 
 
