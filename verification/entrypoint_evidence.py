@@ -84,11 +84,17 @@ def numeric_answers(cache):
     from collections import Counter
     from trainer.train_agent import calculate_rewards, validate_gt_in_text
 
-    rows = matched = 0
+    rows = matched = optional_time_rows = 0
     temperature_targets = Counter()
     with dataset_path(cache).open(encoding="utf-8") as source:
         for line in source:
-            targets = json.loads(line)["gt"]
+            row = json.loads(line)
+            targets = row["gt"]
+            tools = next((m["tools"] for m in row["conversations"] if m.get("tools")), [])
+            if isinstance(tools, str):
+                tools = json.loads(tools)
+            optional_time_rows += any(t["function"]["name"] == "get_current_time" and
+                                      not t["function"]["parameters"].get("required") for t in tools)
             temperature_targets.update(t for t in targets if re.fullmatch(r"[-+]?\d+(?:\.\d+)?°C", t))
             if len(set(targets)) < 2 or not all(re.fullmatch(r"[-+]?\d+(?:\.\d+)?", t) for t in targets):
                 continue
@@ -106,7 +112,7 @@ def numeric_answers(cache):
                               if validate_gt_in_text(format_answer(target[:-2]), [target]))
                     for name, format_answer in probes.items()}
     return {"rows": rows, "matched": matched, "direct_wrong_and_correct": scores.tolist(),
-            "temperature": temperatures}
+            "temperature": temperatures, "optional_time_rows": optional_time_rows}
 
 
 def sdk_calls():
@@ -238,6 +244,14 @@ def training_scores():
                                     turn_outputs_batch=batch[6], unfinished_batch=batch[7], **opts).item()
         result[name] = ({"executed": dispatch.call_count, "unfinished": batch[7][0], "reward": value}
                         if name in thinking_modes else value)
+    cases = ({}, {"arguments": {}}, {"arguments": '{"timezone":"UTC"}'}, {"arguments": None},
+             {"arguments": []}, {"arguments": "{"}, {"arguments": "null"}, {"arguments": "7"})
+    result["optional_clock_success"] = []
+    for fields in cases:
+        text = "<tool_call>" + json.dumps({"name": "get_current_time", **fields}) + "</tool_call>"
+        parsed = a.parse_tool_calls(text)[0]
+        receipt = a.execute_tool(parsed["name"], parsed["arguments"], {"get_current_time"})
+        result["optional_clock_success"].append("error" not in receipt)
     return result
 
 

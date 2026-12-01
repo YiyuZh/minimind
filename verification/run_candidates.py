@@ -108,9 +108,12 @@ def main():
         assert results["rewards"]["upstream"]["implicit_thought_answer"]["reward"] > 0
         assert results["rewards"]["candidate"]["implicit_thought_answer"] == {"executed": 0, "unfinished": True, "reward": -0.5}
         assert results["rewards"]["candidate"]["visible_after_thought"] == {"executed": 1, "unfinished": False, "reward": 3.0}
+        assert results["rewards"]["upstream"]["optional_clock_success"] == [True] * 8
+        assert results["rewards"]["candidate"]["optional_clock_success"] == [True] * 3 + [False] * 5
         for side, matched, scores, wrong, equivalent in (("upstream", 0, [0.5, 0.5], 6462, 0),
                                                         ("candidate", 1421, [0.0, 2.5], 0, 6462)):
             numeric = results["numeric"][side]
+            assert numeric["optional_time_rows"] == 9804
             assert (numeric["rows"], numeric["matched"], numeric["direct_wrong_and_correct"]) == (1426, matched, scores)
             assert numeric["temperature"] == {"exact": 6462, "hundred_higher": wrong, "opposite_sign": wrong,
                                               "equivalent_spelling": equivalent, "wrong_scale": 0}

@@ -530,5 +530,105 @@
     "pairs": 8,
     "received_second_call_data": 8,
     "retried_in_a_later_turn": 0
+  },
+  "optional_clock": {
+    "before_commit": "18ad04ea0ce3293514003b2f2f3e29d0f3b1faf4",
+    "after_commit": "681d1e2528c979bd93592bf0cc82c0c92cc39a9d",
+    "controlled_cases": [
+      {
+        "case": "omitted",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": true,
+        "candidate_cli_succeeded": true
+      },
+      {
+        "case": "empty_object",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": true,
+        "candidate_cli_succeeded": true
+      },
+      {
+        "case": "object_string",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": true,
+        "candidate_cli_succeeded": true
+      },
+      {
+        "case": "null",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": false,
+        "candidate_cli_succeeded": false
+      },
+      {
+        "case": "array",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": false,
+        "candidate_cli_succeeded": false
+      },
+      {
+        "case": "bad_json",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": false,
+        "candidate_cli_succeeded": false
+      },
+      {
+        "case": "json_null",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": false,
+        "candidate_cli_succeeded": false
+      },
+      {
+        "case": "json_number",
+        "previous_trainer_succeeded": true,
+        "trainer_succeeded": false,
+        "candidate_cli_succeeded": false
+      }
+    ],
+    "ordinary_model_calls": [
+      {
+        "prompt": "default",
+        "seed": 17,
+        "arguments": [
+          {
+            "timezone": "Asia/Shanghai"
+          }
+        ],
+        "received_time": true,
+        "unfinished": false
+      },
+      {
+        "prompt": "default",
+        "seed": 42,
+        "arguments": [
+          {
+            "timezone": "Asia/Shanghai"
+          }
+        ],
+        "received_time": true,
+        "unfinished": false
+      },
+      {
+        "prompt": "utc",
+        "seed": 17,
+        "arguments": [
+          {
+            "timezone": "Asia/Shanghai"
+          }
+        ],
+        "received_time": true,
+        "unfinished": false
+      },
+      {
+        "prompt": "utc",
+        "seed": 42,
+        "arguments": [
+          {
+            "timezone": "UTC"
+          }
+        ],
+        "received_time": true,
+        "unfinished": false
+      }
+    ]
   }
 }
