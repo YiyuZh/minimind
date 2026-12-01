@@ -97,7 +97,7 @@ def parse_tool_call_from_text(content):
     return tool_calls if tool_calls else None
 
 
-def execute_tool(call, arguments=None):
+def execute_tool(call, arguments=None, valid_names=None):
     name = call.get("name", "") if isinstance(call, dict) else call
     try:
         raw_args = call.get("arguments", {}) if isinstance(call, dict) else arguments
@@ -107,6 +107,8 @@ def execute_tool(call, arguments=None):
     fn = MOCK_RESULTS.get(name)
     if not fn:
         return {"error": f"未知工具: {name}"}
+    if valid_names is not None and name not in valid_names:
+        return {"error": f"当前样本未提供工具: {name}"}
     try:
         return fn(args)
     except Exception as e:
@@ -176,6 +178,7 @@ def chat_api(client, messages, tools, args, stream=True):
 
 
 def run_case(prompt, tools, args, model=None, tokenizer=None, client=None):
+    valid_names = {tool["function"]["name"] for tool in tools or []}
     messages = [{"role": "user", "content": prompt}]
     while True:
         if args.backend == 'local':
@@ -195,7 +198,7 @@ def run_case(prompt, tools, args, model=None, tokenizer=None, client=None):
             name = tc["name"]
             arguments = tc["arguments"]
             print(f'📞 [Tool Calling]: {name} | args={arguments}')
-            result = execute_tool(tc if args.backend == 'local' else name, arguments)
+            result = execute_tool(tc if args.backend == 'local' else name, arguments, valid_names=valid_names)
             print(f'✅ [Tool Called]: {json.dumps(result, ensure_ascii=False)}')
             messages.append({"role": "tool", "content": json.dumps(result, ensure_ascii=False)} if args.backend == 'local' else {"role": "tool", "content": json.dumps(result, ensure_ascii=False), "tool_call_id": tc["id"]})
 
