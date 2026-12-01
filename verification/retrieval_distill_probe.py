@@ -17,14 +17,14 @@ def bigrams(text):
     return {text[i:i+2] for i in range(len(text)-1)}
 
 
-def build_cases(families):
+def build_cases(families, rotation=0):
     names = [family + suffix for family in families for suffix in ("北馆", "南馆")]
     passages = {name: name + "的取件柜编号是" + str(i % 10) + "。" for i, name in enumerate(names)}
     terms = {name: bigrams(doc) for name, doc in passages.items()}
     freq = Counter(term for ts in terms.values() for term in ts)
     cases, top1, top2 = [], 0, 0
     for i, family in enumerate(families):
-        digits = ((3*i + 2) % 10, (3*i + 7) % 10)
+        digits = ((3*i + 2 + 3*rotation) % 10, (3*i + 7 + 3*rotation) % 10)
         for suffix in ("北馆", "南馆"):
             target = family + suffix
             question = target + "的取件柜编号是多少？"
@@ -50,6 +50,7 @@ def build_cases(families):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("root", type=Path)
+    parser.add_argument("--rotate-training-values", action="store_true")
     args = parser.parse_args()
     tree = args.root / "trees" / "baseline"
     sys.path.insert(0, str(tree))
@@ -63,6 +64,10 @@ def main():
     torch.set_num_threads(2)
     tok = AutoTokenizer.from_pretrained(str(tree / "model"), local_files_only=True)
     train, train_rank = build_cases(TRAIN)
+    round_size = len(train)
+    if args.rotate_training_values:
+        for epoch in range(1, 4):
+            train.extend(build_cases(TRAIN, epoch)[0])
     test, test_rank = build_cases(HOLDOUT)
     assert {r["target"] for r in train}.isdisjoint(r["target"] for r in test)
     ids = {n:tok.encode(str(n), add_special_tokens=False) for n in range(10)}
@@ -123,8 +128,10 @@ def main():
     report = {"checkpoint_sha256":expected_sha, "train_families":TRAIN, "held_out_families":HOLDOUT,
               "train_retrieval":train_rank, "held_out_retrieval":test_rank, "training_steps":32, "batch":8,
               "lr":0.00002, "temperature":1.5, "student_start":"pretrain", "teacher":"full_sft",
+              "rotate_training_values":args.rotate_training_values, "distinct_training_prompts":len({r["prompt"] for r in train}),
               "frozen":{}, "without_passages":{}, "first_hit_only":{}, "teacher_train":{}, "updates":{}}
-    dest = args.root / "results" / "retrieval-distill-scoped-teacher.json"
+    file_name = "retrieval-distill-rotated-values.json" if args.rotate_training_values else "retrieval-distill-scoped-teacher.json"
+    dest = args.root / "results" / file_name
     def save():
         dest.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     for name in expected_sha:
@@ -155,7 +162,8 @@ def main():
             model = load_model("pretrain").train()
             opt = torch.optim.AdamW(model.parameters(), lr=report["lr"])
             for epoch in range(4):
-                perm = list(range(len(train)))
+                base = epoch * round_size if args.rotate_training_values else 0
+                perm = list(range(base, base + round_size))
                 rng.shuffle(perm)
                 for offset in range(0,len(perm),8):
                     indexes = perm[offset:offset+8]

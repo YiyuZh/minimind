@@ -1,0 +1,1847 @@
+{
+  "checkpoint_sha256": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+  "rank": {
+    "queries": 16,
+    "recall_at_1_count": 16,
+    "recall_at_2_count": 16
+  },
+  "max_new_tokens": 32,
+  "source": "greedy, BFloat16 autocast",
+  "cases": {
+    "plain": [
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。\n答案：海棠北馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。\n答案：海棠北馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。\n答案：海棠北馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。\n答案：海棠北馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是2。\n问题：海棠南馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 2,
+        "matched": true
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "\n",
+        "reply": "\n海棠南馆的取件柜编号是7。\n问题：海棠南馆的取件柜编号是",
+        "ended_eos": false,
+        "parsed": 7,
+        "matched": true
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是2。\n答案：海棠南馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是2。\n答案：海棠南馆的取件柜编号是3",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。\n答案：石榴北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。\n答案：石榴北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。\n答案：石榴北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。\n答案：石榴北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是5。\n答案：石榴南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是5。\n答案：石榴南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是5。\n答案：石榴南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是5。\n答案：石榴南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。\n答案：春溪北馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。\n答案：春溪北馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。\n答案：春溪北馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。\n答案：春溪北馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是8。\n答案：春溪南馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是8。\n答案：春溪南馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是8。\n答案：春溪南馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是8。\n答案：春溪南馆的取件柜编号是10",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。\n问题：南岭北馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。\n问题：南岭北馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。\n问题：南岭北馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。\n问题：南岭北馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。\n问题：南岭南馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。\n问题：南岭南馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。\n问题：南岭南馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。\n问题：南岭南馆的取件柜编号是多少",
+        "ended_eos": false,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。\n问题：秋池北馆的取件柜编号是多少？\n",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。\n\n答案：秋池北馆的取件柜编号是10。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。\n\n答案：秋池北馆的取件柜编号是10。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。\n\n答案：秋池北馆的取件柜编号是10。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。\n问题：秋池南馆的取件柜编号是多少？\n",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。\n\n答案：秋池南馆的取件柜编号是10。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。\n\n答案：秋池南馆的取件柜编号是9。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。\n\n答案：秋池南馆的取件柜编号是10。",
+        "ended_eos": false,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。\n答案：北斗北馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。\n答案：北斗北馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。\n答案：北斗北馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。\n答案：北斗北馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是2。\n答案：北斗南馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是2。\n答案：北斗南馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是2。\n答案：北斗南馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是2。\n答案：北斗南馆的取件柜编号是3。\n",
+        "ended_eos": false,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。\n答案：丹桂北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。\n答案：丹桂北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。\n答案：丹桂北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。\n答案：丹桂北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是5。\n答案：丹桂南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是5。\n答案：丹桂南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是5。\n答案：丹桂南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是5。\n答案：丹桂南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。\n答案：翠竹北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。\n答案：翠竹北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。\n答案：翠竹北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。\n答案：翠竹北馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。\n答案：翠竹南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。\n答案：翠竹南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。\n答案：翠竹南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。\n答案：翠竹南馆的取件柜编号",
+        "ended_eos": false,
+        "parsed": 8,
+        "matched": true
+      }
+    ],
+    "chat": [
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": true
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": true
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": false
+      },
+      {
+        "target": "海棠北馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠北馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": false
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": true
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠南馆",
+          "海棠北馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": true
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 0,
+        "expected": 2,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": false
+      },
+      {
+        "target": "海棠南馆",
+        "order": [
+          "海棠北馆",
+          "海棠南馆"
+        ],
+        "world": 1,
+        "expected": 7,
+        "first_token": "海",
+        "reply": "海棠南馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": false
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": true
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": false
+      },
+      {
+        "target": "石榴北馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴南馆",
+          "石榴北馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴南馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": true
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 0,
+        "expected": 5,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "石榴南馆",
+        "order": [
+          "石榴北馆",
+          "石榴南馆"
+        ],
+        "world": 1,
+        "expected": 0,
+        "first_token": "石",
+        "reply": "石榴北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": true
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": false
+      },
+      {
+        "target": "春溪北馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪南馆",
+          "春溪北馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪南馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": true
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 0,
+        "expected": 8,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "春溪南馆",
+        "order": [
+          "春溪北馆",
+          "春溪南馆"
+        ],
+        "world": 1,
+        "expected": 3,
+        "first_token": "春",
+        "reply": "春溪北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭北馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": false
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭南馆",
+          "南岭北馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭南馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": 6,
+        "matched": true
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 0,
+        "expected": 1,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "南岭南馆",
+        "order": [
+          "南岭北馆",
+          "南岭南馆"
+        ],
+        "world": 1,
+        "expected": 6,
+        "first_token": "南",
+        "reply": "南岭北馆的取件柜编号是6。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是4。",
+        "ended_eos": true,
+        "parsed": 4,
+        "matched": true
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。",
+        "ended_eos": true,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是9。",
+        "ended_eos": true,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池北馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池北馆的取件柜编号是4。",
+        "ended_eos": true,
+        "parsed": 4,
+        "matched": false
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是4。",
+        "ended_eos": true,
+        "parsed": 4,
+        "matched": true
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池南馆",
+          "秋池北馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。",
+        "ended_eos": true,
+        "parsed": 9,
+        "matched": true
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 0,
+        "expected": 4,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是9。",
+        "ended_eos": true,
+        "parsed": 9,
+        "matched": false
+      },
+      {
+        "target": "秋池南馆",
+        "order": [
+          "秋池北馆",
+          "秋池南馆"
+        ],
+        "world": 1,
+        "expected": 9,
+        "first_token": "秋",
+        "reply": "秋池南馆的取件柜编号是4。",
+        "ended_eos": true,
+        "parsed": 4,
+        "matched": false
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": true
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": true
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": false
+      },
+      {
+        "target": "北斗北馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": 7,
+        "matched": true
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗南馆",
+          "北斗北馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗南馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": 2,
+        "matched": true
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 0,
+        "expected": 7,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是2。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "北斗南馆",
+        "order": [
+          "北斗北馆",
+          "北斗南馆"
+        ],
+        "world": 1,
+        "expected": 2,
+        "first_token": "北",
+        "reply": "北斗北馆的取件柜编号是7。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": true
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": false
+      },
+      {
+        "target": "丹桂北馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": false
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": true
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂南馆",
+          "丹桂北馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": 5,
+        "matched": true
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 0,
+        "expected": 0,
+        "first_token": "�",
+        "reply": "丹桂北馆的取件柜编号是5。",
+        "ended_eos": true,
+        "parsed": null,
+        "matched": false
+      },
+      {
+        "target": "丹桂南馆",
+        "order": [
+          "丹桂北馆",
+          "丹桂南馆"
+        ],
+        "world": 1,
+        "expected": 5,
+        "first_token": "�",
+        "reply": "丹桂南馆的取件柜编号是0。",
+        "ended_eos": true,
+        "parsed": 0,
+        "matched": false
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": true
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹北馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹北馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": true
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹南馆",
+          "翠竹北馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": true
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 0,
+        "expected": 3,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是8。",
+        "ended_eos": true,
+        "parsed": 8,
+        "matched": false
+      },
+      {
+        "target": "翠竹南馆",
+        "order": [
+          "翠竹北馆",
+          "翠竹南馆"
+        ],
+        "world": 1,
+        "expected": 8,
+        "first_token": "�",
+        "reply": "翠竹南馆的取件柜编号是3。",
+        "ended_eos": true,
+        "parsed": 3,
+        "matched": false
+      }
+    ]
+  },
+  "summary": {
+    "plain": {
+      "settings": 64,
+      "eos": 0,
+      "parsed": 50,
+      "matched": 26,
+      "paired_both_correct": 1,
+      "target_first_both": 1,
+      "target_second_both": 0,
+      "first_tokens": {
+        "海": 7,
+        "\n": 1,
+        "石": 8,
+        "春": 8,
+        "南": 8,
+        "秋": 8,
+        "北": 8,
+        "�": 16
+      }
+    },
+    "chat": {
+      "settings": 64,
+      "eos": 64,
+      "parsed": 55,
+      "matched": 32,
+      "paired_both_correct": 14,
+      "target_first_both": 14,
+      "target_second_both": 0,
+      "first_tokens": {
+        "海": 8,
+        "石": 8,
+        "春": 8,
+        "南": 8,
+        "秋": 8,
+        "北": 8,
+        "�": 16
+      }
+    }
+  }
+}
