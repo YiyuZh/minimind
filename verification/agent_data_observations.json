@@ -1,0 +1,138 @@
+{
+  "base": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+  "data_check_head": "beadeb92af0bf571b5b92a84eea99ce330846450",
+  "tool_head": "cb01bac9c2f3f6c291a3547cce78af595e5cbb10",
+  "weight_sha256": "220637d2e8217f2a6dc6dbe705e649aaa316964fa91f0e3815888ffb16f6b320",
+  "data_sha256": "cb96bcc8096aecc5eccaab858f75d5ace1dc22da2302c2230457e29744a761ab",
+  "public_dataset": {
+    "rows": 39988,
+    "labeled_rows": 20000,
+    "distinct_labeled_inputs": 18711,
+    "inputs_with_different_targets": 102,
+    "rows_in_these_inputs": 568
+  },
+  "largest_group": {
+    "rows": 48,
+    "variants": [
+      {
+        "gt": [
+          "2025-03-07 15:30:00"
+        ],
+        "first_line": 2673,
+        "rows": 10
+      },
+      {
+        "gt": [
+          "2025-03-07 17:30:00"
+        ],
+        "first_line": 3232,
+        "rows": 6
+      },
+      {
+        "gt": [
+          "2025-03-07 14:30:00"
+        ],
+        "first_line": 4308,
+        "rows": 12
+      },
+      {
+        "gt": [
+          "2025-03-07 01:30:00"
+        ],
+        "first_line": 5170,
+        "rows": 10
+      },
+      {
+        "gt": [
+          "2025-03-07 07:30:00"
+        ],
+        "first_line": 5760,
+        "rows": 9
+      },
+      {
+        "gt": [
+          "2025-03-07 06:30:00"
+        ],
+        "first_line": 11959,
+        "rows": 1
+      }
+    ]
+  },
+  "time_only_groups": 101,
+  "time_and_translation_groups": 1,
+  "unique_prompt_token_sequences": {
+    "False": 1,
+    "True": 1
+  },
+  "default_clock_receipt": {
+    "datetime": "2025-03-07 14:30:00",
+    "timezone": "Asia/Shanghai"
+  },
+  "upstream_rewards_on_same_default_call_and_answer": {
+    "0.5": 36,
+    "3.0": 12
+  },
+  "upstream_model_rollouts": [
+    {
+      "seed": 17,
+      "turns": [
+        "查询当前时间\n<tool_call>\n{\"name\": \"get_current_time\", \"arguments\": {\"timezone\": \"Asia/Shanghai\"}}\n</tool_call>",
+        "现在是2025年3月7日14时30分。"
+      ],
+      "unfinished": false,
+      "tool_messages": [
+        {
+          "role": "tool",
+          "content": "{\"datetime\": \"2025-03-07 14:30:00\", \"timezone\": \"Asia/Shanghai\"}"
+        }
+      ],
+      "rewards_on_same_48": {
+        "0.5": 48
+      }
+    },
+    {
+      "seed": 42,
+      "turns": [
+        "<tool_call>\n{\"name\": \"get_current_time\", \"arguments\": {\"timezone\": \"Asia/Shanghai\"}}\n</tool_call>",
+        "现在是2025年3月7日14时30分左右。"
+      ],
+      "unfinished": false,
+      "tool_messages": [
+        {
+          "role": "tool",
+          "content": "{\"datetime\": \"2025-03-07 14:30:00\", \"timezone\": \"Asia/Shanghai\"}"
+        }
+      ],
+      "rewards_on_same_48": {
+        "0.5": 48
+      }
+    }
+  ],
+  "same_model_rollouts_on_tool_head": true,
+  "long_tool_observation": {
+    "upstream": {
+      "controlled_generated_call_tokens": 560,
+      "trainer_default_max_gen_len": 768,
+      "complete_result_chars": 2142,
+      "delivered_chars": 2048,
+      "delivered_valid_json": false,
+      "equals_leading_characters": true,
+      "received_by_next_model_input": true,
+      "last_answer": "Received."
+    },
+    "candidate": {
+      "controlled_generated_call_tokens": 560,
+      "trainer_default_max_gen_len": 768,
+      "complete_result_chars": 2142,
+      "delivered_chars": 48,
+      "delivered_valid_json": true,
+      "delivered_error": "工具回执共 2142 个字符，超过 2048 个字符。请缩小请求范围。",
+      "outcomes": [
+        false
+      ],
+      "equals_leading_characters": false,
+      "received_by_next_model_input": true,
+      "last_answer": "Received."
+    }
+  }
+}

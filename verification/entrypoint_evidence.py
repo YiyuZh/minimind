@@ -41,6 +41,39 @@ def dataset_path(cache):
     return path
 
 
+def target_annotations(cache):
+    from collections import Counter
+    from dataset.check_agent_targets import check_targets
+    from dataset.lm_dataset import AgentRLDataset
+    from trainer import train_agent as agent
+    from transformers import AutoTokenizer
+
+    path = dataset_path(cache)
+    with path.open(encoding="utf-8") as stream:
+        report = check_targets(stream, examples=1)
+    row_number = report["examples"][0]["variants"][0]["first_line"]
+    with path.open(encoding="utf-8") as stream:
+        anchor = json.loads(next(line for n, line in enumerate(stream, 1) if n == row_number))
+    sample = cache / "same-input-clock.jsonl"
+    with path.open(encoding="utf-8") as stream, sample.open("w", encoding="utf-8") as out:
+        for line in stream:
+            if json.loads(line)["conversations"][:-1] == anchor["conversations"][:-1]:
+                out.write(line)
+    tok = AutoTokenizer.from_pretrained("model", local_files_only=True)
+    rows = list(AgentRLDataset(sample, tok))
+    report["different_token_sequences"] = {
+        str(mode): len({tuple(tok.apply_chat_template(row["messages"], tools=row["tools"], tokenize=True,
+                                                      add_generation_prompt=True, open_thinking=mode)) for row in rows})
+        for mode in (False, True)}
+    receipt = agent.execute_tool("get_current_time", {}, {"get_current_time"})
+    call = '<tool_call>{"name":"get_current_time","arguments":{}}</tool_call>'
+    turns = [call, receipt["datetime"]]
+    scores = agent.calculate_rewards(["现在几点了？"] * len(rows), [turns[-1]] * len(rows), [r["gt"] for r in rows],
+                                     [r["tools"] for r in rows], 1, device="cpu", turn_outputs_batch=[turns] * len(rows))
+    report["upstream_rewards_for_default_reply"] = Counter(scores.tolist())
+    return report
+
+
 def conversions(cache):
     from scripts import eval_toolcall
     from trainer import train_agent
@@ -257,9 +290,10 @@ def training_scores():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards", "numeric"])
+    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards", "numeric", "targets"])
     parser.add_argument("cache", type=Path)
     args = parser.parse_args()
     routines = {"conversions": lambda: conversions(args.cache), "sdk": sdk_calls, "issue": issue_887,
-                "rewards": training_scores, "numeric": lambda: numeric_answers(args.cache)}
+                "rewards": training_scores, "numeric": lambda: numeric_answers(args.cache),
+                "targets": lambda: target_annotations(args.cache)}
     print(json.dumps(routines[args.kind](), ensure_ascii=False, allow_nan=False))

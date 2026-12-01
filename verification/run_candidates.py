@@ -76,9 +76,15 @@ def main():
         grouped = work / "tool-use-consistency"
         git("worktree", "add", "--detach", str(grouped), grouped_sha)
         result["grouped_tool_pr"] = {"sha": grouped_sha, "suite": run_suite(grouped, "tool-use-final", "test_*.py", False)}
+        data_ref = "refs/heads/submit/agent-target-consistency"
+        git("fetch", "--no-tags", "--depth=4", "origin", data_ref)
+        data_sha = git("rev-parse", "FETCH_HEAD")
+        data = work / "agent-target-consistency"
+        git("worktree", "add", "--detach", str(data), data_sha)
+        result["data_pr"] = {"sha": data_sha, "suite": run_suite(data, "data-targets", "test_*.py", False)}
         combined = work / "combined-contributions"
         git("worktree", "add", "--detach", str(combined), BASE)
-        heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"]]
+        heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"], data_sha]
         for head in heads:
             patch = subprocess.check_output(["git", "diff", "--binary", BASE, head])
             subprocess.run(["git", "apply", "--3way", "--index", "-"], cwd=combined, input=patch, check=True)
@@ -89,6 +95,12 @@ def main():
             final_tree = work / short if kind == "issue" else grouped
             results[kind] = {part: entrypoint(tree, kind, work) for part, tree in (
                 ("upstream", work / (short + "-before")), ("candidate", final_tree))}
+        results["targets"] = entrypoint(data, "targets", work)
+        targets = results["targets"]
+        assert [targets[k] for k in ("rows", "labeled_rows", "distinct_labeled_inputs", "inputs_with_different_targets",
+                                     "rows_in_these_inputs")] == [39988, 20000, 18711, 102, 568]
+        assert targets["different_token_sequences"] == {"False": 1, "True": 1}
+        assert targets["upstream_rewards_for_default_reply"] == {"3.0": 12, "0.5": 36}
         # Replay the author's open #888 data-window patch, both in isolation and with the native loss change.
         pr888 = "a067e2512c1178e6ccca67f3e0a9433c4e2fe18d"
         git("fetch", "--no-tags", "--depth=2", "https://github.com/jingyaogong/minimind.git", pr888)
@@ -129,7 +141,7 @@ def main():
         assert all(issue[k]["supervised_targets"] > 0 and issue[k]["finite"] for k in ("with_pr_888", "combined"))
         assert issue["with_pr_888"]["supervised_targets"] == issue["combined"]["supervised_targets"]
         assert abs(issue["with_pr_888"]["loss"] - issue["combined"]["loss"]) < 1e-5
-    all_ok = result["grouped_tool_pr"]["suite"]["expected"] and result["combined"]["suite"]["expected"] and all(
+    all_ok = result["data_pr"]["suite"]["expected"] and result["grouped_tool_pr"]["suite"]["expected"] and result["combined"]["suite"]["expected"] and all(
         case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
     return 0 if all_ok else 1
 
