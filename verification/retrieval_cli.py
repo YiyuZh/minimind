@@ -15,6 +15,7 @@ def main():
     import torch
     from transformers import AutoTokenizer, GPT2Config, GPT2LMHeadModel
     from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
+    from model.model_lora import apply_lora, save_lora
 
     torch.set_num_threads(1)
     torch.manual_seed(42)
@@ -34,6 +35,8 @@ def main():
     native.mkdir()
     model = MiniMindForCausalLM(MiniMindConfig(hidden_size=64,num_hidden_layers=1))
     torch.save(model.state_dict(),native/"pretrain_ci_64.pth")
+    apply_lora(model, rank=2)
+    save_lora(model, native/"adapter_ci_64.pth")
     hf = work/"tiny-hf"
     GPT2LMHeadModel(GPT2Config(vocab_size=len(tok),n_positions=512,n_layer=1,n_head=2,n_embd=32,
                                bos_token_id=tok.bos_token_id,eos_token_id=tok.eos_token_id,pad_token_id=tok.pad_token_id)).save_pretrained(hf)
@@ -44,6 +47,7 @@ def main():
     instruction.write_text("Use the records. Answer {abstain} when information is missing.", encoding="utf-8")
     for name, cli, prompt_format in (("native",native_args,"plain"),
                                      ("native_chat",[*native_args,"--retrieval_prompt","chat"],"chat"),
+                                     ("native_lora",[*native_args,"--lora_weight","adapter_ci","--lora_rank","2"],"plain"),
                                      ("transformers",["--load_from",str(hf),"--retrieval_instruction",str(instruction)],"chat")):
         p = run(tree,cli)
         assert p.returncode == 0, p.stdout
