@@ -1,0 +1,43 @@
+{
+  "manifest": {
+    "training_rows": 160,
+    "test_rows": 30,
+    "training_families": [
+      "青桉",
+      "银枫",
+      "白鹭",
+      "雪松",
+      "云荷",
+      "琥珀",
+      "杉溪",
+      "墨竹"
+    ],
+    "holdout_families": [
+      "雁汀",
+      "枫泉",
+      "竹洲",
+      "沙湾"
+    ],
+    "alpha": [
+      1.0,
+      0.5
+    ],
+    "epochs": 1,
+    "batch_size": 5,
+    "max_seq_len": 160,
+    "learning_rate": 2e-05,
+    "temperature": 1.5,
+    "student": "full_sft_768.pth",
+    "teacher": "full_sft_768_moe.pth",
+    "files": {
+      "retrieval-train-order-17.jsonl": "0f5935dc02000dc9ba8c27f58db2f2bbea7c42ab7b2c59bedfe786303a946386",
+      "retrieval-train-order-42.jsonl": "7501a50302c228e577b746a7c49a7163641433c068d9a36d87c9a9be167a0adb",
+      "retrieval-holdout.jsonl": "4a0ffdcc7f6e8f680c05e30f5165dc1be4cccf7caa8818dda8c14e4bd960c27f"
+    }
+  },
+  "official_weight_sha256": {
+    "full_sft_768.pth": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "full_sft_768_moe.pth": "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1",
+    "pretrain_768.pth": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6"
+  }
+}

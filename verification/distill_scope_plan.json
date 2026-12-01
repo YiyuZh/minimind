@@ -1,0 +1,59 @@
+{
+  "upstream": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+  "evaluator": "0352c920a2ba46793ffaa4ab0a0e49d3a16e2682",
+  "holdout_sha256": "450c24e001a8d858af0e1d57b2180d178ed452d55773d9cb95251d4c9ca19c6f",
+  "new_holdout": {
+    "rows": 48,
+    "complete": 40,
+    "counterfactual_pairs": 20,
+    "incomplete_top_two": 4,
+    "intrinsically_unknown": 4
+  },
+  "source_training": "Previous frozen 160 native single-answer examples, 128 answerable and 32 missing",
+  "seeds": [
+    [
+      42,
+      42
+    ],
+    [
+      42,
+      73
+    ],
+    [
+      42,
+      107
+    ],
+    [
+      17,
+      42
+    ]
+  ],
+  "seed_columns": [
+    "input_permutation",
+    "native_seed"
+  ],
+  "arms": {
+    "ce": "Native alpha=1, CE on all original labels",
+    "all": "Native alpha=0.5, mean KL on all supervised positions",
+    "visible": "Same CE, mean KL only on visible gold response tokens, excluding EOS and wrapper",
+    "visible_sum": "Same CE, visible KL sum divided by all supervised positions",
+    "all_scaled": "Same CE, all-position mean KL times the batch visible/all token count ratio"
+  },
+  "frozen_settings": {
+    "epoch": 1,
+    "updates": 32,
+    "batch_size": 5,
+    "lr": 2e-05,
+    "temperature": 1.5,
+    "max_seq_len": 160,
+    "k": 2,
+    "generation_tokens": 48,
+    "prompt": "native chat",
+    "greedy": true
+  },
+  "determinism": "All arms are trained anew with deterministic algorithms and CUBLAS_WORKSPACE_CONFIG=:4096:8. Compare seed 42 full KL to an unmodified native reference under the same settings. The new evaluation data and metrics were frozen before this change to the execution environment.",
+  "primary": "Same-case ranked whole answer with full evidence AND exact abstention after removal, on the 40 new complete cases.",
+  "secondary": "Whole answers, unnecessary abstentions, paired exact generation in both changed worlds, paired canonical likelihood, old 30-row holdout. Inspect both orders and per-field results.",
+  "contrast": "Compare visible and visible_sum with all. Compare visible_sum against all_scaled to distinguish token selection from changing the KL coefficient. Native CE is a reference.",
+  "interpretation": "Report all blocks and tradeoffs. Evaluate transfer before proposing any new default. Training inputs and paired cases are the same within a block; order 17/42 with seed 42 are not independent model seeds."
+}
