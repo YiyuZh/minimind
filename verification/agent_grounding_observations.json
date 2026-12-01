@@ -1,0 +1,534 @@
+{
+  "grounding_commit": "022eeaf0eb82aba04afe99dd2e99dfb10f602078",
+  "reasoning_commit": "18ad04ea0ce3293514003b2f2f3e29d0f3b1faf4",
+  "checkpoint": {
+    "url": "https://huggingface.co/jingyaogong/minimind-3-pytorch/blob/edba70ec15e06bc4280fbb96ac3383d73a7eab91/agent_768.pth",
+    "sha256": "220637d2e8217f2a6dc6dbe705e649aaa316964fa91f0e3815888ffb16f6b320"
+  },
+  "runtime": {
+    "os": "Windows 11",
+    "device": "RTX 4070 Ti SUPER",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.6",
+    "openai": "1.59.6"
+  },
+  "reports": [
+    {
+      "backend": "local",
+      "seed": 17,
+      "stream": null,
+      "sampling_temperature": 0.8,
+      "top_p": 0.85,
+      "max_new_tokens": 128,
+      "max_turns": 3,
+      "counterfactual_temperature_mentions": {
+        "西安": true,
+        "成都": true
+      },
+      "cases": [
+        {
+          "city": "西安",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 3,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "16°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "18°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 3,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "7°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "31°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 3,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "15°C",
+            "45°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "15°C"
+          ]
+        },
+        {
+          "city": "西安",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 3,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "15°C",
+            "45°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "15°C"
+          ]
+        }
+      ]
+    },
+    {
+      "backend": "local",
+      "seed": 42,
+      "stream": null,
+      "sampling_temperature": 0.8,
+      "top_p": 0.85,
+      "max_new_tokens": 128,
+      "max_turns": 3,
+      "counterfactual_temperature_mentions": {
+        "西安": true,
+        "成都": false
+      },
+      "cases": [
+        {
+          "city": "西安",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "16°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "18°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "7°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "22°C",
+            "23°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "22°C",
+            "23°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        }
+      ]
+    },
+    {
+      "backend": "api",
+      "seed": null,
+      "stream": false,
+      "sampling_temperature": 0.0,
+      "top_p": 0.9,
+      "max_new_tokens": 128,
+      "max_turns": 3,
+      "counterfactual_temperature_mentions": {
+        "西安": true,
+        "成都": true
+      },
+      "cases": [
+        {
+          "city": "西安",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "16°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "18°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "7°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "31°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "25°C",
+            "15°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "unavailable",
+          "format": "turn_limit",
+          "target_calls": 3,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "25°C",
+            "15°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "recovers",
+          "format": "turn_limit",
+          "target_calls": 3,
+          "got_target_data": true,
+          "retry_after_observing_error": true,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        }
+      ]
+    },
+    {
+      "backend": "api",
+      "seed": null,
+      "stream": true,
+      "sampling_temperature": 0.0,
+      "top_p": 0.9,
+      "max_new_tokens": 128,
+      "max_turns": 3,
+      "counterfactual_temperature_mentions": {
+        "西安": true,
+        "成都": true
+      },
+      "cases": [
+        {
+          "city": "西安",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "16°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "available",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "18°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "7°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "成都",
+          "scenario": "changed",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": true,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [
+            "31°C"
+          ],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "unavailable",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "25°C",
+            "15°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "unavailable",
+          "format": "turn_limit",
+          "target_calls": 3,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        },
+        {
+          "city": "西安",
+          "scenario": "recovers",
+          "format": "invalid_record",
+          "target_calls": 2,
+          "got_target_data": false,
+          "retry_after_observing_error": false,
+          "matching_temperatures": [],
+          "other_temperatures": [
+            "25°C",
+            "15°C"
+          ]
+        },
+        {
+          "city": "成都",
+          "scenario": "recovers",
+          "format": "turn_limit",
+          "target_calls": 3,
+          "got_target_data": true,
+          "retry_after_observing_error": true,
+          "matching_temperatures": [],
+          "other_temperatures": []
+        }
+      ]
+    }
+  ],
+  "native_agent_controls": {
+    "conditions": {
+      "prompts": [
+        "weather",
+        "multiplication",
+        "temperature conversion"
+      ],
+      "seeds": [
+        17,
+        42
+      ],
+      "template_open": [
+        false,
+        true
+      ],
+      "max_new_tokens": 64
+    },
+    "unchanged_raw_turns_dispatch_and_rewards": 12,
+    "total": 12
+  },
+  "scripted_rollout_comparison": [
+    {
+      "case": "template_open_unclosed",
+      "before": {
+        "executed": 1,
+        "unfinished": false,
+        "reward": 0.5
+      },
+      "after": {
+        "executed": 0,
+        "unfinished": true,
+        "reward": -0.5
+      }
+    },
+    {
+      "case": "explicit_unclosed",
+      "before": {
+        "executed": 1,
+        "unfinished": false,
+        "reward": 0.5
+      },
+      "after": {
+        "executed": 0,
+        "unfinished": true,
+        "reward": -0.5
+      }
+    },
+    {
+      "case": "closed_thought_visible_call",
+      "before": {
+        "executed": 1,
+        "unfinished": false,
+        "reward": 3.0
+      },
+      "after": {
+        "executed": 1,
+        "unfinished": false,
+        "reward": 3.0
+      }
+    },
+    {
+      "case": "unclosed_answer_only",
+      "before": {
+        "executed": 0,
+        "unfinished": false,
+        "reward": 2.5
+      },
+      "after": {
+        "executed": 0,
+        "unfinished": true,
+        "reward": -0.5
+      }
+    }
+  ],
+  "prior_second_call_control": {
+    "pairs": 8,
+    "received_second_call_data": 8,
+    "retried_in_a_later_turn": 0
+  }
+}

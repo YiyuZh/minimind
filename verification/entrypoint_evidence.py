@@ -198,6 +198,7 @@ def issue_887():
 def training_scores():
     import inspect
     from types import SimpleNamespace
+    from unittest.mock import patch
     from trainer import train_agent as a
     from transformers import AutoTokenizer
     import torch
@@ -211,7 +212,13 @@ def training_scores():
     scenarios = {"weather_once": ([weather, "西安16°C，大风。"], ["16°C", "大风"]),
                  "weather_twice": ([weather, weather, "西安16°C，大风。"], ["16°C", "大风"]),
                  "math_good": ([good, "答案是4。"], ["4"]), "math_bad": ([bad, "答案是4。"], ["4"]),
-                 "math_recovered": ([bad, good, "答案是4。"], ["4"])}
+                 "math_recovered": ([bad, good, "答案是4。"], ["4"]),
+                 "implicit_thought_tool": ([good, "done"], ["4"]),
+                 "explicit_thought_tool": (["<think>例如：" + good, "done"], ["4"]),
+                 "implicit_thought_answer": (["答案是 4。"], ["4"]),
+                 "visible_after_thought": ([good + "</think>" + good, "</think>答案是 4。"], ["4"])}
+    thinking_modes = {"implicit_thought_tool": 1, "explicit_thought_tool": 0,
+                      "implicit_thought_answer": 1, "visible_after_thought": 1}
     result = {}
     for name, (texts, gt) in scenarios.items():
         scripted = iter(texts)
@@ -224,11 +231,13 @@ def training_scores():
         if "tool_outcomes_batch" in inspect.signature(a.rollout_batch).parameters:
             opts["tool_outcomes_batch"] = []
         messages = [[{"role": "user", "content": "查天气" if name.startswith("weather") else "2+2?"}]]
-        batch = a.rollout_batch(SimpleNamespace(rollout=generate), tokenizer, messages, [tools], 1,
-                                thinking_ratio=0, device="cpu", **opts)
+        with patch.object(a, "execute_tool", wraps=a.execute_tool) as dispatch:
+            batch = a.rollout_batch(SimpleNamespace(rollout=generate), tokenizer, messages, [tools], 1,
+                                    thinking_ratio=thinking_modes.get(name, 0), device="cpu", **opts)
         value = a.calculate_rewards(["test"], batch[0], [gt], [tools], 1, device="cpu",
                                     turn_outputs_batch=batch[6], unfinished_batch=batch[7], **opts).item()
-        result[name] = value
+        result[name] = ({"executed": dispatch.call_count, "unfinished": batch[7][0], "reward": value}
+                        if name in thinking_modes else value)
     return result
 
 

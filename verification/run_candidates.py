@@ -102,6 +102,12 @@ def main():
         assert results["rewards"]["upstream"]["weather_twice"] > results["rewards"]["upstream"]["weather_once"]
         assert results["rewards"]["candidate"]["weather_twice"] == results["rewards"]["candidate"]["weather_once"]
         assert results["rewards"]["candidate"]["math_good"] > results["rewards"]["candidate"]["math_recovered"] > results["rewards"]["candidate"]["math_bad"]
+        for key in ("implicit_thought_tool", "explicit_thought_tool"):
+            assert results["rewards"]["upstream"][key]["executed"] == 1
+            assert results["rewards"]["candidate"][key] == {"executed": 0, "unfinished": True, "reward": -0.5}
+        assert results["rewards"]["upstream"]["implicit_thought_answer"]["reward"] > 0
+        assert results["rewards"]["candidate"]["implicit_thought_answer"] == {"executed": 0, "unfinished": True, "reward": -0.5}
+        assert results["rewards"]["candidate"]["visible_after_thought"] == {"executed": 1, "unfinished": False, "reward": 3.0}
         for side, matched, scores, wrong, equivalent in (("upstream", 0, [0.5, 0.5], 6462, 0),
                                                         ("candidate", 1421, [0.0, 2.5], 0, 6462)):
             numeric = results["numeric"][side]
