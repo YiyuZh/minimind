@@ -76,6 +76,13 @@ def main():
         grouped = work / "tool-use-consistency"
         git("worktree", "add", "--detach", str(grouped), grouped_sha)
         result["grouped_tool_pr"] = {"sha": grouped_sha, "suite": run_suite(grouped, "tool-use-final", "test_*.py", False)}
+        combined = work / "combined-contributions"
+        git("worktree", "add", "--detach", str(combined), BASE)
+        heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"]]
+        for head in heads:
+            patch = subprocess.check_output(["git", "diff", "--binary", BASE, head])
+            subprocess.run(["git", "apply", "--3way", "--index", "-"], cwd=combined, input=patch, check=True)
+        result["combined"] = {"heads": heads, "suite": run_suite(combined, "combined-contributions", "test_*.py", False)}
         results = {}
         for kind, short in (("rewards", "agent-reward-fact-count"), ("conversions", "unit-conversion"),
                             ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss"), ("numeric", "agent-reward-fact-count")):
@@ -109,7 +116,7 @@ def main():
         assert all(issue[k]["supervised_targets"] > 0 and issue[k]["finite"] for k in ("with_pr_888", "combined"))
         assert issue["with_pr_888"]["supervised_targets"] == issue["combined"]["supervised_targets"]
         assert abs(issue["with_pr_888"]["loss"] - issue["combined"]["loss"]) < 1e-5
-    all_ok = result["grouped_tool_pr"]["suite"]["expected"] and all(
+    all_ok = result["grouped_tool_pr"]["suite"]["expected"] and result["combined"]["suite"]["expected"] and all(
         case["baseline"]["expected"] and case["candidate"]["expected"] for case in result["cases"].values())
     return 0 if all_ok else 1
 
