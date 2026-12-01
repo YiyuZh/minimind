@@ -18,6 +18,7 @@ CASES = {
     "fix/unit-conversion": "test_unit_tools.py",
     "fix/eval-offered-tools": "test_eval_offered_tools.py",
     "fix/empty-sft-loss": "test_empty_causal_loss.py",
+    "submit/chat-token-usage": "test_chat_token_usage.py",
 }
 
 
@@ -77,7 +78,7 @@ def main():
         result["grouped_tool_pr"] = {"sha": grouped_sha, "suite": run_suite(grouped, "tool-use-final", "test_*.py", False)}
         results = {}
         for kind, short in (("rewards", "agent-reward-fact-count"), ("conversions", "unit-conversion"),
-                            ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss")):
+                            ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss"), ("numeric", "agent-reward-fact-count")):
             final_tree = work / short if kind == "issue" else grouped
             results[kind] = {part: entrypoint(tree, kind, work) for part, tree in (
                 ("upstream", work / (short + "-before")), ("candidate", final_tree))}
@@ -94,6 +95,8 @@ def main():
         assert results["rewards"]["upstream"]["weather_twice"] > results["rewards"]["upstream"]["weather_once"]
         assert results["rewards"]["candidate"]["weather_twice"] == results["rewards"]["candidate"]["weather_once"]
         assert results["rewards"]["candidate"]["math_good"] > results["rewards"]["candidate"]["math_recovered"] > results["rewards"]["candidate"]["math_bad"]
+        assert results["numeric"]["upstream"] == {"rows": 1426, "matched": 0, "direct_wrong_and_correct": [0.5, 0.5]}
+        assert results["numeric"]["candidate"] == {"rows": 1426, "matched": 1421, "direct_wrong_and_correct": [0.0, 2.5]}
         units = results["conversions"]["candidate"]
         assert units["rows"] == 39988 and units["train_matches"] == units["cli_matches"] == units["labeled"] == 1642
         assert results["conversions"]["upstream"]["train_matches"] < 1642

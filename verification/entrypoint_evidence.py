@@ -80,6 +80,21 @@ def conversions(cache):
     return stats
 
 
+def numeric_answers(cache):
+    from trainer.train_agent import calculate_rewards, validate_gt_in_text
+
+    rows = matched = 0
+    with dataset_path(cache).open(encoding="utf-8") as source:
+        for line in source:
+            targets = json.loads(line)["gt"]
+            if len(set(targets)) < 2 or not all(re.fullmatch(r"[-+]?\d+(?:\.\d+)?", t) for t in targets):
+                continue
+            rows += 1
+            matched += validate_gt_in_text(",".join(targets), targets) == set(targets)
+    scores = calculate_rewards(["2+2?"] * 2, ["答案是 12。", "答案是 4。"], [["4"], ["4"]], [[], []], 1, device="cpu")
+    return {"rows": rows, "matched": matched, "direct_wrong_and_correct": scores.tolist()}
+
+
 def sdk_calls():
     from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
     from threading import Thread
@@ -205,8 +220,9 @@ def training_scores():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards"])
+    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards", "numeric"])
     parser.add_argument("cache", type=Path)
     args = parser.parse_args()
-    routines = {"conversions": lambda: conversions(args.cache), "sdk": sdk_calls, "issue": issue_887, "rewards": training_scores}
+    routines = {"conversions": lambda: conversions(args.cache), "sdk": sdk_calls, "issue": issue_887,
+                "rewards": training_scores, "numeric": lambda: numeric_answers(args.cache)}
     print(json.dumps(routines[args.kind](), ensure_ascii=False, allow_nan=False))
