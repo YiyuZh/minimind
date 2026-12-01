@@ -113,6 +113,16 @@ def conversions(cache):
     return stats
 
 
+def scoped_fixtures(cache):
+    from fixture_replay import extract, replay
+
+    queries = extract(dataset_path(cache))
+    results = replay(Path.cwd(), queries)
+    unknowns = {entry["tool"]: {surface: "error" in output for surface, output in entry["outputs"].items()}
+                for entry in results["out_of_fixture"]}
+    return {"distinct": len(queries), "counts": results["counts"], "unknown_errors": unknowns}
+
+
 def numeric_answers(cache):
     from collections import Counter
     from datetime import datetime, timedelta
@@ -315,10 +325,10 @@ def training_scores():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards", "numeric", "targets"])
+    parser.add_argument("kind", choices=["conversions", "sdk", "issue", "rewards", "numeric", "targets", "fixtures"])
     parser.add_argument("cache", type=Path)
     args = parser.parse_args()
     routines = {"conversions": lambda: conversions(args.cache), "sdk": sdk_calls, "issue": issue_887,
                 "rewards": training_scores, "numeric": lambda: numeric_answers(args.cache),
-                "targets": lambda: target_annotations(args.cache)}
+                "targets": lambda: target_annotations(args.cache), "fixtures": lambda: scoped_fixtures(args.cache)}
     print(json.dumps(routines[args.kind](), ensure_ascii=False, allow_nan=False))

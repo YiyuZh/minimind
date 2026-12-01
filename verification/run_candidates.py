@@ -91,7 +91,7 @@ def main():
         result["combined"] = {"heads": heads, "suite": run_suite(combined, "combined-contributions", "test_*.py", False)}
         results = {}
         for kind, short in (("rewards", "agent-reward-fact-count"), ("conversions", "unit-conversion"),
-                            ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss"), ("numeric", "agent-reward-fact-count")):
+                            ("fixtures", "unit-conversion"), ("sdk", "eval-offered-tools"), ("issue", "empty-sft-loss"), ("numeric", "agent-reward-fact-count")):
             final_tree = work / short if kind == "issue" else grouped
             results[kind] = {part: entrypoint(tree, kind, work) for part, tree in (
                 ("upstream", work / (short + "-before")), ("candidate", final_tree))}
@@ -146,6 +146,14 @@ def main():
         zones = ("Asia/Shanghai", "America/New_York", "Europe/London", "Asia/Tokyo", "Europe/Paris", "Australia/Sydney")
         assert all(results["numeric"]["upstream"]["clock_receipts"][z] == results["numeric"]["candidate"]["clock_receipts"][z]
                    for z in zones)
+        for side, result_fixtures in results["fixtures"].items():
+            assert result_fixtures["distinct"] == 29
+            fixed = side == "candidate"
+            for tool, total, old_demo in (("weather", 1465, 0), ("exchange", 1515, 0), ("translation", 1180, 187)):
+                for surface in ("trainer", "cli", "web"):
+                    matched = total if fixed or surface == "trainer" else old_demo
+                    assert result_fixtures["counts"][tool][surface] == {"rows": total, "matched": matched}
+                    assert result_fixtures["unknown_errors"][tool][surface] == fixed
         units = results["conversions"]["candidate"]
         assert units["rows"] == 39988 and units["train_matches"] == units["cli_matches"] == units["labeled"] == 1642
         assert results["conversions"]["upstream"]["train_matches"] < 1642

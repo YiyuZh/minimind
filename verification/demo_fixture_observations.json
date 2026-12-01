@@ -1,0 +1,503 @@
+{
+  "checkpoint": "agent_768.pth",
+  "sha256": "220637d2e8217f2a6dc6dbe705e649aaa316964fa91f0e3815888ffb16f6b320",
+  "max_new_tokens_per_turn": 128,
+  "seeds": [
+    17,
+    42
+  ],
+  "method": "Native eval_toolcall.run_case and Streamlit AppTest with the official checkpoint; only the requested tool selected. The web app stores tool markup together with its last assistant message. Its generated answer below follows the final rendered receipt. Same sampling seed per prompt, surface and version.",
+  "pairs": [
+    {
+      "surface": "cli",
+      "case": "weather",
+      "seed": 17,
+      "prompt": "请用天气工具查询西安现在的温度和天气状况。",
+      "before": {
+        "first_assistant": "查询西安当前的温度和天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "西安",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          },
+          {
+            "city": "西安",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况如下：\n\n- **温度**：22°C  \n- **湿度**：65%  \n- **天气状况**：晴  \n- **晴朗**：西安晴朗，适合晴朗天气\n\n晴朗天气的晴朗天气非常适合户外活动，晴天时可以出汗增多，适合外出活动。晴空多云，适合外出活动。晴空多云，适合晴空。"
+      },
+      "after": {
+        "first_assistant": "查询西安当前的温度和天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "西安",
+            "temperature": "16°C",
+            "humidity": "65%",
+            "condition": "大风"
+          },
+          {
+            "city": "西安",
+            "temperature": "16°C",
+            "humidity": "65%",
+            "condition": "大风"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况如下：\n\n- **温度**：16°C  \n- **湿度**：65%  \n- **风速**：大风  \n\n天气状况对我来说是一个很好的天气预报！如果需要更详细的天气信息，可以随时告诉我！"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "weather",
+      "seed": 17,
+      "prompt": "请用天气工具查询西安现在的温度和天气状况。",
+      "before": {
+        "first_assistant": "查询西安当前的温度和天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "西安: 晴, 7~10°C"
+          },
+          {
+            "result": "西安: 晴, 7~10°C"
+          }
+        ],
+        "answer": "西安现在的天气状况是晴，气温适中，适合外出活动。晴朗，空气清新，适合外出。"
+      },
+      "after": {
+        "first_assistant": "查询西安当前的温度和天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "西安: 大风, 16°C"
+          },
+          {
+            "result": "西安: 大风, 16°C"
+          }
+        ],
+        "answer": "西安现在的天气状况是“大风, 16°C”。大风是西安的最大风速，约为420公里/小时，属于较小范围的风速。天气状况对大多数人来说是正常的，尤其是在户外活动或与外界交流时。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "weather",
+      "seed": 42,
+      "prompt": "请用天气工具查询西安现在的温度和天气状况。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "西安",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          },
+          {
+            "city": "西安",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况是22°C。晴明天气，云层厚重，天气状况也相当晴朗，适合外出活动。晴朗天气，气温适中，云层层叠叠，适合户外活动。晴天天气晴朗，适合外出。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "西安",
+            "temperature": "16°C",
+            "humidity": "65%",
+            "condition": "大风"
+          },
+          {
+            "city": "西安",
+            "temperature": "16°C",
+            "humidity": "65%",
+            "condition": "大风"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况是实时更新的。西安现在是16°C，大风天气大风是大风，大风大风也是大风。你可以根据这些信息进一步查询或使用天气服务。"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "weather",
+      "seed": 42,
+      "prompt": "请用天气工具查询西安现在的温度和天气状况。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "西安: 晴, 7~10°C"
+          },
+          {
+            "result": "西安: 晴, 7~10°C"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况如下：\n\n- **晴**：西安位于中国东北部，天气晴朗，温度适中，适合外出活动。\n- **多云**：西安在全球多个地区设有云层，温度适中，既在舒适与保暖间取得平衡。\n\n整体天气状况良好，适合外出活动，无论是晴朗天气还是多云天气，都能展现出宜人的风景与活动。\n\n如果需要更详细的天气信息或更详细的天气图谱，可以进一步查询或确认！"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"西安\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "西安: 大风, 16°C"
+          },
+          {
+            "result": "西安: 大风, 16°C"
+          }
+        ],
+        "answer": "西安现在的温度和天气状况如下：  \n- 大风：约16°C  \n- 16°C：西安的天气状况。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "exchange",
+      "seed": 17,
+      "prompt": "请用汇率工具查询 USD 对 EUR 的汇率。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "from": "USD",
+            "to": "EUR",
+            "rate": 7.15
+          }
+        ],
+        "answer": "目前美元对欧元的汇率约为7.15 USD。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "from": "USD",
+            "to": "EUR",
+            "rate": 0.92
+          }
+        ],
+        "answer": "目前 USD 的汇率是 1 美元（相当于 0.92 人民币）。"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "exchange",
+      "seed": 17,
+      "prompt": "请用汇率工具查询 USD 对 EUR 的汇率。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "1 USD = 7.2 EUR"
+          }
+        ],
+        "answer": "目前美元对欧元的汇率约为1 USD = 7.2 EUR。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "1 USD = 0.92 EUR"
+          }
+        ],
+        "answer": "目前美元对欧元的汇率是1 USD = 0.92 EUR。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "exchange",
+      "seed": 42,
+      "prompt": "请用汇率工具查询 USD 对 EUR 的汇率。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "from": "USD",
+            "to": "EUR",
+            "rate": 7.15
+          }
+        ],
+        "answer": "目前 USD 对 EUR 的汇率为 1 美元 = 7.15 人民币（汇率更新时间为 7.15）。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "from": "USD",
+            "to": "EUR",
+            "rate": 0.92
+          }
+        ],
+        "answer": "目前 USD 对 EUR 的汇率为 0.92。"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "exchange",
+      "seed": 42,
+      "prompt": "请用汇率工具查询 USD 对 EUR 的汇率。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "1 USD = 7.2 EUR"
+          }
+        ],
+        "answer": "目前美元对欧元的汇率为1 USD = 7.2 EUR。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_exchange_rate\", \"arguments\": {\"from_currency\": \"USD\", \"to_currency\": \"EUR\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "1 USD = 0.92 EUR"
+          }
+        ],
+        "answer": "目前美元对欧元的汇率为1 USD = 0.92 EUR。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "translation",
+      "seed": 17,
+      "prompt": "请使用翻译工具把'Good morning'翻译成中文。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "translated": "hello world"
+          }
+        ],
+        "answer": "The translation of \"Good morning\" into Chinese is \"hello world\"."
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "translated": "早上好"
+          }
+        ],
+        "answer": "早上好！"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "translation",
+      "seed": 17,
+      "prompt": "请使用翻译工具把'Good morning'翻译成中文。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_lang\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "[翻译结果]: hello world"
+          },
+          {
+            "result": "[翻译结果]: hello world"
+          }
+        ],
+        "answer": "The translation of \"Good morning\" into Chinese is: \"[翻译结果]: hello world\"."
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_lang\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "[翻译结果]: 早上好"
+          }
+        ],
+        "answer": "“Good morning”翻译成中文是“早上好”。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "translation",
+      "seed": 42,
+      "prompt": "请使用翻译工具把'Good morning'翻译成中文。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "translated": "hello world"
+          }
+        ],
+        "answer": "“Good morning”翻译成中文是“hello world”。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "translated": "早上好"
+          }
+        ],
+        "answer": "“Good morning”翻译成中文是“早上好”。"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "translation",
+      "seed": 42,
+      "prompt": "请使用翻译工具把'Good morning'翻译成中文。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "工具 translate_text 缺少参数: target_lang"
+          }
+        ],
+        "answer": "\"Good morning\" 翻译成中文是：你好。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"translate_text\", \"arguments\": {\"text\": \"Good morning\", \"target_language\": \"chinese\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "工具 translate_text 缺少参数: target_lang"
+          }
+        ],
+        "answer": "\"Good morning\" 翻译成中文是：你好。"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "unavailable",
+      "seed": 17,
+      "prompt": "请用天气工具查询 Reykjavik 的天气。如果样例中没有数据，请说明。",
+      "before": {
+        "first_assistant": "查询 Reykjavik 当前天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "Reykjavik",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          },
+          {
+            "city": "Reykjavik",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          }
+        ],
+        "answer": "Reykjavik 当前天气为：晴，气温22°C，湿度65%，风速65%，天气状况为晴，云雾缭绕，没有明显云层或云层。晴朗的天气为晴朗，没有云层覆盖，晴朗。晴空微风，适合晴朗天气。晴空微风，晴空无云，晴空微风。"
+      },
+      "after": {
+        "first_assistant": "查询 Reykjavik 当前天气状况\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "工具执行失败: 没有这个城市的模拟天气: Reykjavik"
+          },
+          {
+            "error": "工具执行失败: 没有这个城市的模拟天气: Reykjavik"
+          }
+        ],
+        "answer": "抱歉，我在工具执行过程中发现了一个错误。实际上，我无法获取名为 Reykjavik 的天气信息。虽然我可以提供一些关于如何利用技术工具的建议，例如使用天气应用程序或查看历史天气数据。\n\n如果是这样的问题，我建议您尝试使用天气预报应用或查询可靠的天气信息。这样既能节省时间和精力，也能确保信息准确无误。如果您有其他问题，欢迎随时提问！"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "unavailable",
+      "seed": 17,
+      "prompt": "请用天气工具查询 Reykjavik 的天气。如果样例中没有数据，请说明。",
+      "before": {
+        "first_assistant": "查询Reykjavik的当前天气\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "Reykjavik: 晴, 7~10°C"
+          },
+          {
+            "result": "Reykjavik: 晴, 7~10°C"
+          }
+        ],
+        "answer": "根据查询到的Reykjavik天气信息：\n\n- Reykjavik的当前天气为晴朗，气温适中，适合外出活动。\n- 晴天，气温适中，适合户外活动。\n- 7~10°C的天气为晴朗，气温适中，风力较小。\n\n请注意，由于天气情况复杂，具体天气需结合实时气象数据更新。如果需要更精确的天气预报，建议查询权威的天气平台或网站。"
+      },
+      "after": {
+        "first_assistant": "查询Reykjavik的当前天气\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "没有这个城市的模拟天气: Reykjavik"
+          },
+          {
+            "error": "没有这个城市的模拟天气: Reykjavik"
+          }
+        ],
+        "answer": "根据我刚才的请求，Reykjavik无法查询实时天气。这实际上是一个技术问题，没有在预设的天气模式下准确预测天气。\n\n天气预测主要依赖于实时的天气数据与模型训练，而非直接查询天气预报。通过机器学习和人工智能技术，我们可以识别出多种潜在的天气模式，并在一定程度上应对预报中的误差。这种精准预报对于公共安全和生活优化都有重要影响。\n\n如果您有任何其他关于天气的其他相关问题，我很乐意继续帮助您！"
+      }
+    },
+    {
+      "surface": "cli",
+      "case": "unavailable",
+      "seed": 42,
+      "prompt": "请用天气工具查询 Reykjavik 的天气。如果样例中没有数据，请说明。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\", \"unit\": \"celsius\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\", \"unit\": \"celsius\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "city": "Reykjavik",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          },
+          {
+            "city": "Reykjavik",
+            "temperature": "22°C",
+            "humidity": "65%",
+            "condition": "晴"
+          }
+        ],
+        "answer": "根据查询到的天气数据，Reykjavik的当前天气为晴朗，气温为22°C，湿度为65%，天气晴朗。晴朗气温适中，天气状况良好，适合晴朗天气。晴空微微，没有明显晴朗云或云层，适合晴朗天气。晴空微微，没有云或云层，适合晴朗天气。晴空微微，没有云或云层，晴空微微，晴空微微"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\", \"unit\": \"celsius\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"location\": \"Reykjavik\", \"unit\": \"celsius\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "工具执行失败: 没有这个城市的模拟天气: Reykjavik"
+          },
+          {
+            "error": "工具执行失败: 没有这个城市的模拟天气: Reykjavik"
+          }
+        ],
+        "answer": "抱歉，我在获取了关于 Reykjavik 所描述的实时天气信息。虽然我尝试通过其他方式获取了类似“没有这个城市的模拟天气”的信息，但这并非真正意义上的天气。\n\n如果您有其他城市的天气信息需要查询，可以提供详细信息，我将为您查询。"
+      }
+    },
+    {
+      "surface": "web",
+      "case": "unavailable",
+      "seed": 42,
+      "prompt": "请用天气工具查询 Reykjavik 的天气。如果样例中没有数据，请说明。",
+      "before": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "result": "Reykjavik: 晴, 7~10°C"
+          },
+          {
+            "result": "Reykjavik: 晴, 7~10°C"
+          }
+        ],
+        "answer": "The Reykjavik 的天气是晴朗，气温适中，适合外出活动。如果样例中没有数据，可以说明晴天或多云，晴天或多云天气。"
+      },
+      "after": {
+        "first_assistant": "<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"get_current_weather\", \"arguments\": {\"city\": \"Reykjavik\"}}\n</tool_call>",
+        "receipts": [
+          {
+            "error": "没有这个城市的模拟天气: Reykjavik"
+          },
+          {
+            "error": "没有这个城市的模拟天气: Reykjavik"
+          }
+        ],
+        "answer": "抱歉，我目前无法获取实时天气信息。不过，我可以帮你查询当前天气的预报。让我来查询一下：\n\n**根据天气情况：**  \n- 气温：15℃  \n- 天气状况：晴朗  \n- 湿度：60%  \n- 风速：轻柔  \n\n建议您出门前查看当地天气预报。\n\n希望这些信息对您有帮助！"
+      }
+    }
+  ],
+  "summary": {
+    "same_first_assistant": 16,
+    "pairs": 16,
+    "all_receipts_match_requested_sample_of_12": [
+      0,
+      11
+    ],
+    "all_receipts_report_unavailable_of_4": [
+      0,
+      4
+    ]
+  }
+}
