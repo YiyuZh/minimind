@@ -1,0 +1,66 @@
+{
+  "candidate": "3e1580580531bfecaaeddff42010f1661cdf8f0e",
+  "training_reference": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+  "windows_pretrain_unit_tests": 8,
+  "native_cli": {
+    "documents": 6,
+    "native_scalar_ce_matched": true,
+    "native_greedy_matched": true,
+    "eligible_at_lengths": {
+      "2": 2,
+      "5": 2,
+      "8": 2,
+      "256": 0
+    },
+    "both_output_modes_checked": true,
+    "skipped_embedded_eos": 1
+  },
+  "windows": "Windows",
+  "python": "3.12.10",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.6",
+    "datasets": "3.6.0",
+    "psutil": "5.9.8"
+  },
+  "cuda": "12.4",
+  "panels": {
+    "discovery": {
+      "checkpoints_verified": 15,
+      "held_rows_reaggregated": 2304,
+      "raw_sha256": "126b85546e2cd413cde15bd3f44a7c4bf97e9e5b817ce63e3836b45001862426",
+      "compressed_sha256": "abd69fafd6f0dcfed01fbbc5a8a5b4172df91dd813aeacc07b27a458daff39cb"
+    },
+    "confirmation-": {
+      "checkpoints_verified": 9,
+      "held_rows_reaggregated": 2304,
+      "raw_sha256": "6d49c3acb50decbbb1be624f11c37ada96baa918a399aad05b8cd8b90d40cdf2",
+      "compressed_sha256": "8df0dbcc1d7da213bd3515aeb4a92caf4dafc3ee592049c8bcabd33035339895"
+    }
+  },
+  "scripts_sha256": {
+    "cross_plan.py": "e9649ae2876aea18a0990b14aa285296c2720d35751cd3bc928dff95c4c17b67",
+    "cross_train.py": "23cb70ec41d72523201f41c262f3220f21601519390cb9b39b390ba313fb72c7",
+    "cross_eval.py": "924f122d03ef2c62435bac070154d95bdad1c299c569884152a6bf763f73e222",
+    "cross_cli.py": "3314fb1be4670b84a3dc9c02bdf41039931cba64fa02df416427a5a439770b20",
+    "end_plan.py": "224ba2581cb9aa42cf7ff4316d5b375b393d7f812797a9d7f1d5f6632fc5707b",
+    "end_train.py": "425a0a93c5558cf947ab9f7ccc7eea3fdd9d8dcd3a7ff7d340c548301ea913ac",
+    "end_eval.py": "95715cbffd6f5eeea027e40fba814e6be7cb8041e64c44bcc3bc9f885840b701",
+    "trace_stops.py": "566da9a7b72d99ded0b70cb391df2c79d3cb2d1c28c924545010cffd76919b2c",
+    "package.py": "900646f531f4e34fd71c6db9c6a79b23445508d13b5b677ad85e4081c5193268",
+    "cross_transfer.py": "2b33d0b5b5ad32c5a20503b8923c71b6b65d135ffd1a192754a1ec9f89d8854e",
+    "paired_summary.py": "eda221b4a541010674d07e3994b7f85bea79a0245d5697fbde869fd0501f44ae"
+  },
+  "candidate_source_lf_sha256": {
+    "dataset/lm_dataset.py": "d2a0986eab3ee3b36089b1b2de094faa0116ecd9987558a062cff3ce7dc60c7d",
+    "trainer/train_pretrain.py": "6f2426a523fb68e8ba8f6340219be024def963fbc242292c27953bfa4a0a9e2c",
+    "trainer/trainer_utils.py": "098690fa8e1fd2925815962376cfb80b7f46aea887a7f466c478ea72884576e2",
+    "model/model_minimind.py": "333fd29bf3b25009542fad58a304b00a214fbadc0a379b669e1130e68d1cae53",
+    "model/tokenizer.json": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+    "model/tokenizer_config.json": "d7cd6a60c9f191c4f9ffec69b2eb289ad2f960366724f328b681ae1e46e4c110",
+    "scripts/eval_pretrain_boundaries.py": "9b15cfc46b9b5e0979e35115383fbd3c30f85c8e197a6956634718809025ef7b"
+  },
+  "secondary_retrieval_sha256": "8020ade93f92554d35fb4ab7afe7a29f51670a4fbebfa96f1d2a81e756331f2c",
+  "paired_intervals_sha256": "1ced4df4408da0ff673ad331584dfd70789d8f10f216bb1234e6990782c2af70"
+}

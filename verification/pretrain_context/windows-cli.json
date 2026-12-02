@@ -1,0 +1,13 @@
+{
+  "documents": 6,
+  "native_scalar_ce_matched": true,
+  "native_greedy_matched": true,
+  "eligible_at_lengths": {
+    "2": 2,
+    "5": 2,
+    "8": 2,
+    "256": 0
+  },
+  "both_output_modes_checked": true,
+  "skipped_embedded_eos": 1
+}

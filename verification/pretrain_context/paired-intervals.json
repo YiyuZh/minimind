@@ -1,0 +1,70 @@
+{
+  "discovery_mixed": {
+    "all_nll_delta": {
+      "estimate": -0.06309030777137747,
+      "percentile_95": [
+        -0.06844725043556404,
+        -0.05798276119536861
+      ],
+      "documents": 144
+    },
+    "short_eos_delta": {
+      "estimate": 0.3012030208661195,
+      "percentile_95": [
+        0.1882920314092189,
+        0.4420451094176517
+      ],
+      "documents": 48
+    },
+    "early_339_rate_drop": {
+      "estimate": 0.4895833333333333,
+      "percentile_95": [
+        0.390625,
+        0.59375
+      ],
+      "documents": 64
+    },
+    "near_eos_delta": {
+      "estimate": 0.5408254883685307,
+      "percentile_95": [
+        0.3704218705946308,
+        0.7492582087998017
+      ],
+      "documents": 32
+    }
+  },
+  "confirmation_restore_double": {
+    "all_nll_delta": {
+      "estimate": -0.06851618051477266,
+      "percentile_95": [
+        -0.07463956549435907,
+        -0.06249012624841143
+      ],
+      "documents": 144
+    },
+    "near_eos_delta": {
+      "estimate": -0.07529402753759011,
+      "percentile_95": [
+        -0.2111180132442314,
+        0.1003004344159611
+      ],
+      "documents": 32
+    },
+    "early_339_rate_drop": {
+      "estimate": 0.53125,
+      "percentile_95": [
+        0.4375,
+        0.6302083333333334
+      ],
+      "documents": 64
+    },
+    "short_eos_delta": {
+      "estimate": -0.18754751362737607,
+      "percentile_95": [
+        -0.2943579781672775,
+        -0.08809520711333284
+      ],
+      "documents": 48
+    }
+  }
+}
