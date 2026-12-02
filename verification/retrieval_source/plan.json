@@ -1,0 +1,81 @@
+{
+  "code_sha256": "03111e2013e0c4b5804fa2cd9e163937d5c394eb140796ae85bd12673fa8dae6",
+  "reference_retrieval": "b3ed411cb8b39adbc358a09874fd038c4d425074",
+  "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "official_weights": {
+    "full_sft_768.pth": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "full_sft_768_moe.pth": "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1"
+  },
+  "files": {
+    "train.jsonl": "1239102f2ecd87220d953244150d7613e63d4315cd0b47a8f33b4c23d9e4f75d",
+    "held.jsonl": "8022a38a729fce18f96c65d9f7ffa3a33c735ba611e54b8315e1c4c820e130cf",
+    "held-renamed.jsonl": "187359c3609f0a3cbc9c39f76fcf428fc9309e033f6af1d9a6ea14c46a1f3b6e"
+  },
+  "train_sites": [
+    "柳湾",
+    "桐河",
+    "桂岭",
+    "柏桥",
+    "桃源",
+    "杏村",
+    "竹溪",
+    "梧岗",
+    "榆浦",
+    "槐堤",
+    "岩松",
+    "兰湖",
+    "柳堤",
+    "桐浦",
+    "桂桥",
+    "柏湾",
+    "桃村",
+    "杏岭",
+    "竹岗",
+    "梧溪",
+    "榆河",
+    "槐湖",
+    "岩桥",
+    "兰浦"
+  ],
+  "held_sites": [
+    "禾坞",
+    "杉汀",
+    "杏矶",
+    "蒲湾",
+    "枫埠",
+    "栎渡"
+  ],
+  "arms": [
+    "short",
+    "cited",
+    "value_first",
+    "wrong_source",
+    "critical_ce",
+    "contrast",
+    "kd_official",
+    "kd_adapted"
+  ],
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "teacher_seed": 19,
+  "fit": {
+    "epochs": 3,
+    "updates": 360,
+    "batch_size": 10,
+    "length": 192,
+    "lr": 0.00012,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5,
+    "aux_mix": 0.25
+  },
+  "schedule": "Each epoch shuffles 240 intact five-record blocks. Each block contains both queries in both factual worlds under one ordering and one missing-source control. Two blocks per update. Native right-padded SFT labels and deterministic 80/20 empty-thought rendering. All arms use the same site records, block order and augmentation draws within seed.",
+  "source_supervision": "Two stated site values for single-hop. A routing record plus two separate site records for joins. Required IDs identify one source or a route and one value source. Opaque A/B/C assignments vary independently of the question. Structured gold uses a sorted array of IDs and the canonical string. Wrong-source targets retain the correct answer but cite the competing value row. Value-first uses the same system prompt and both fields in reverse serialization order.",
+  "objectives": "Short/cited/value-first/wrong-source use CE. Critical CE and contrast use .75 native token CE + .25 auxiliary mean over the first distinct gold-vs-wrong source and gold-vs-wrong value tokens on complete examples only. Critical CE uses full-vocabulary CE there. Contrast uses two-way CE against the retrieved foil at the identical positions. The teacher is a fixed final official MoE SFT continuation using contrast and its native auxiliary loss. KD arms use .5 native CE + .5 native full-label KL at T=1.5 from the original or adapted frozen MoE, with identical Dense starts.",
+  "measurement": "Every final fit and both starting weights measured on the 180-row primary panel. Both passage orders and removal of all annotated sources, 48-token greedy cap. Structured answers require a completed JSON object with a string answer and distinct string sources. Exact citations require one complete minimal annotated support set with no extra IDs. Report correct answer with wrong evidence, invalid format, empty-source refusals, single-hop versus join and joint query/fact four-condition cases. Plain short answers give an answer reference. Record native model, tensors, batch ordering, tag, training state and input digests.",
+  "transfer": "Rename every displayed and annotated source ID by A->B->C->A while keeping question, facts, order and values fixed. Evaluate the adapted teacher and all eight seed-73 student arms on the renamed panel. Report paired answer stability and cited-ID equivariance.",
+  "primary": "Preregister answer-only strict changed-query pairs, independent of citation correctness, for cited vs wrong_source on the original panel. Support a gain only if at least two seeds improve by >=4/60 pairs, no seed regresses, and completed empty-source abstentions among 60 partial records fall by <=2 per seed. Apply same explicit rule separately for adapted-KD vs official-KD. Show all seeds/arms. Contrast vs critical CE, strict citation-plus-answer, fact swaps, direct source ablation, alias renaming and learning diagnostics are secondary.",
+  "limits": "Five synthetic fields, six held site families, one base Dense and one base MoE, one fixed schedule. The gold/foil construction uses annotated synthetic sources. Partial records retain a plausible competing value. The adapted teacher uses only training families and its final checkpoint is fixed before held scoring."
+}
