@@ -1,0 +1,176 @@
+{
+  "generator": "a6a782e185cada1e554a1af200120b0a2fbfa6ccf3becafb7da3f05ed32de92d",
+  "official_weights": {
+    "full_sft_768.pth": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "full_sft_768_moe.pth": "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1"
+  },
+  "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "teacher_seed": 19,
+  "fit": {
+    "epochs": 3,
+    "updates": 360,
+    "batch_size": 8,
+    "length": 256,
+    "lr": 0.00012,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5,
+    "aux_mix": 0.25
+  },
+  "held": {
+    "held-main.jsonl": "c179513d639acecd35b5e4588e7cda44189a1be2e9ec38e9ab3c7c7a0a57b323",
+    "held-cycle.jsonl": "56df66219d50a40e47f3ad21221120ae0721dcf991e9af500f09ef2f204fb8c8",
+    "held-new_ids.jsonl": "00f8259c7241c435d0299d72b0e2a6a7042d151626ff3d2047642330ba6ee470"
+  },
+  "train": {
+    "shortcut_static": [
+      {
+        "sha256": "6076b24b6d3543ceb585717360f202ac52fad645e4a98d25de48956905825dde",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      },
+      {
+        "sha256": "6076b24b6d3543ceb585717360f202ac52fad645e4a98d25de48956905825dde",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      },
+      {
+        "sha256": "6076b24b6d3543ceb585717360f202ac52fad645e4a98d25de48956905825dde",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      }
+    ],
+    "balanced_static": [
+      {
+        "sha256": "813d3a928231d5b935623c3ac2f5ff96bdb87088c5be137ac554529426a66ce4",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      },
+      {
+        "sha256": "fa24a3f01f0fe0260e98c6ad52869c83b5b3c0a3d685e971e8edcdf07b2d37c3",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      },
+      {
+        "sha256": "813d3a928231d5b935623c3ac2f5ff96bdb87088c5be137ac554529426a66ce4",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      }
+    ],
+    "shortcut_rekey": [
+      {
+        "sha256": "77d551543c2b38a98616800b3aae45392739626c94c4ab79eccf92e0a8b1f139",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      },
+      {
+        "sha256": "d63a89f3c6a7acdd5aaea08fa7d69386a9a498ba1549b9d52fa25b2124d3ebe9",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      },
+      {
+        "sha256": "76cb6d13377144c259c1c3c2cdb542c18f9d7d2d53c2dad7ec26df66c80286be",
+        "counts": {
+          "join/2/missing": 96,
+          "join/3/complete": 96,
+          "single/1/missing": 384,
+          "single/2/complete": 384
+        }
+      }
+    ],
+    "balanced_rekey": [
+      {
+        "sha256": "a080f09306114913ddafa2a2150cd3ffba5ba0a157182551f85ee39138ba9853",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      },
+      {
+        "sha256": "090c0859c9c9563b113d81c395e41862d8aa5d76985735abb9cd222740e5d760",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      },
+      {
+        "sha256": "b6dde839f1f852d318b1bd19d429a88999b3e2a4a62cb0f74b7d112a436703d0",
+        "counts": {
+          "join/2/complete": 48,
+          "join/2/missing": 48,
+          "join/3/complete": 48,
+          "join/3/missing": 48,
+          "single/1/complete": 192,
+          "single/1/missing": 192,
+          "single/2/complete": 192,
+          "single/2/missing": 192
+        }
+      }
+    ]
+  },
+  "design": "Each logical pair has the same question, positive target, refusal target and multiset of (source ID, full text) across the count manipulation. Move one distractor from the positive input to the negative on half the balanced pairs. This preserves class and aggregate document-count budgets. Cross that intervention with fixed or rotated opaque source IDs by world/epoch. Within seed the logical row order and empty-thought render draws are shared. Native tokenizer/mask counts are checked before scoring.",
+  "primary": "On 48 unseen single-hop one-row pairs, require the full correct value and exact sources for the sufficient row and an explicit completed refusal with no sources for the insufficient row, in both orders. Compare balanced-static against shortcut-static. Require a gain of at least 8 pairs in at least 2 of 3 seeds, no pair-count regression, and at most 4 lost insufficient-row empty refusals in each seed. Repeat separately with rekeyed IDs.",
+  "transfer": "For all primary-panel checkpoints retain original/reversed order and removal responses; the two views with a single document share the same prompt. Secondary panels rotate the IDs within the original vocabulary or use previously unseen U/V/W/X/Y. Test four CE / three KD seed-73 students and both trained teachers on these panels. Score multi-document pairs, changed query, field, refusal and joint grounding separately.",
+  "kd": "Two MoE CE teachers have the same released start, seed and 360 updates; one is shortcut-rekey, one balanced-rekey. The three student KD conditions use identical balanced-rekey examples, mixing native CE and full supervised KL 50:50 at T=1.5, from the released, shortcut or balanced teacher. Apply the same primary criterion to balanced-teacher KD vs shortcut-teacher KD.",
+  "limits": "One released Dense and MoE, three optimizer schedules, synthetic Chinese records, six primary held sites and no change in deployed retrieval. A positive result only establishes transfer on the tested tasks."
+}
