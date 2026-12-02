@@ -101,6 +101,15 @@ def main():
                                       str(work / "pretrain-document-boundaries"), str(work / "pretrain-cli")],
                                      text=True, stdout=subprocess.PIPE, check=True)
         result["pretrain_rotation_cli"] = json.loads(pretrain_cli.stdout.strip().splitlines()[-1])
+        pretrain_tree = work / "pretrain-document-boundaries"
+        boundary_cli = subprocess.run([sys.executable, str(HERE / "pretrain_boundary_eval_cli.py"),
+                                       str(pretrain_tree), str(work / "pretrain-eval-cli")],
+                                      text=True, stdout=subprocess.PIPE, check=True)
+        result["pretrain_boundary_eval"] = {
+            "cli": json.loads(boundary_cli.stdout.strip().splitlines()[-1]),
+            "suite": run_suite(pretrain_tree, "pretrain-boundary-eval", "test_pretrain_boundary_eval.py", False),
+        }
+        assert result["pretrain_boundary_eval"]["suite"]["expected"]
         combined = work / "combined-contributions"
         git("worktree", "add", "--detach", str(combined), BASE)
         heads = [grouped_sha, result["cases"]["fix/empty-sft-loss"]["sha"], result["cases"]["submit/chat-token-usage"]["sha"],
