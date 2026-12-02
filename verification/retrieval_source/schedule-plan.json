@@ -1,0 +1,14 @@
+{
+  "design": "Exploratory follow-up to the 44/60 vs 0/60 strict query-pair difference in the original 42 and 73 contrast fits. No new hyperparameter sweep. Cross minibatch/example order (42,73) with the empty-thought augmentation assigned to each original training row in each epoch (42,73). All four runs start from the same released Dense checkpoint, use the original causal contrast loss, identical optimizer and a fixed torch/runtime seed of 42. Require both diagonal runs to reproduce every archived parameter tensor and per-step training trace with no tolerances. Evaluate both cross cells through the unbatched native CLI on the frozen main panel. Report changes in strict query, fact, joint and missing-source outcomes while holding the other factor fixed; the original panel and post-selection limit generalization.",
+  "order_seeds": [
+    42,
+    73
+  ],
+  "format_seeds": [
+    42,
+    73
+  ],
+  "runtime_seed": 42,
+  "updates": 360,
+  "condition_seed107": "Retained as an original-panel comparator only."
+}
