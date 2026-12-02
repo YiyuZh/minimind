@@ -60,10 +60,23 @@ def main():
         assert all(record["output_tokens"]<=2 for c in data["cases"] for record in c["runs"].values())
         assert all(s["candidate_preferences"][mode]["scored_pairs"]==1 for mode in ("ranked","reversed"))
         assert len(data["candidate_scores"])==1
+        pair = data["candidate_scores"][0]
+        rows = {row["id"]: row for row in data["cases"]}
+        margins = {}
         for mode in ("ranked","reversed"):
-            for world in data["candidate_scores"][0][mode]:
+            margins[mode] = []
+            for i, world in enumerate(pair[mode]):
                 assert len(world["scores"])==2
                 assert all(v["tokens_including_eos"]==2 and math.isfinite(v["log_probability"]) for v in world["scores"])
+                correct, other = world["scores"][i], world["scores"][1-i]
+                margins[mode].append(correct["log_probability"] - other["log_probability"])
+            assert math.isclose(pair["log_odds_shift"][mode], sum(margins[mode]), abs_tol=1e-8)
+        assert s["paired_orders"] == {
+            "eligible_pairs": 1, "scored_pairs": 1,
+            "generated_exact": int(all(rows[key]["runs"][mode]["exact_answer"] for key in pair["case_ids"] for mode in margins)),
+            "preferred": int(all(min(values) > 0 for values in margins.values())),
+            "positive_log_odds_shift": int(all(sum(values) > 0 for values in margins.values())),
+        }
         if name=="transformers":
             assert data["settings"]["instruction"]==instruction.read_text(encoding="utf-8")
             raw_prompt=data["cases"][0]["runs"]["ranked"]["prompt"]
