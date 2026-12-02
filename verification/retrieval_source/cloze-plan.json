@@ -1,0 +1,29 @@
+{
+  "sha256": "680bdae3ad776c64f09fae3aedc9b44f945729ae8a4786caa88adf12814c42be",
+  "code": "bafc9968537177c2f9247393c43a7fbe84114eca1bb87276e5cf5480dea3bfcf",
+  "native": "6a399fe97d5d0d02f79601d1f429d954226d35e4",
+  "pretrain_weights": {
+    "pretrain": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+    "fixed-19": "2b20b68bc5f3b15ac1933e0a3ba980f68aa3638869fc4ec5dcecbc58006eb0c4",
+    "restore_double-19": "2985c4295c2e12c1feafc35516297820b7e01447cded53d77d4902178559ca44",
+    "fixed-47": "933e6dcb73685cda9333ad8b1c4ca06aa43ffe4a7e93a75bb1c6aae7c8f99679",
+    "restore_double-47": "f0daa7666312e5a4357a2a6fd686557030e90e77e7653ca1d911990aaa5d5183",
+    "fixed-83": "14dcca2bc03bae78568e8c44ebbd49b1daa91a576b72520731b2fd3e72d6b5a6",
+    "restore_double-83": "4b5a1ab1012ae2b810d7d2b7240edfe509ead985c473b764fd47b6fae773bc58"
+  },
+  "additional_models": [
+    "official-student",
+    "official-teacher",
+    "adapted-teacher",
+    "kd_official-73",
+    "kd_adapted-73",
+    "critical_ce-42",
+    "contrast-42",
+    "critical_ce-73",
+    "contrast-73",
+    "critical_ce-107",
+    "contrast-107"
+  ],
+  "design": "Secondary probe added after the first two contrast fits diverged on the original panel. Eight new stems. The same two sites, values, swaps and rankings are rendered as a natural register and a tabular ledger. All conditions use BOS, two records, a query naming the target, and no chat template. Score the full gold and foil strings including their common final punctuation. The two-way decision uses total conditional log-probability after the tokenized full continuations first diverge; ties fail. An additional first-token decision and gold-vs-foil pair mass are reported independently. For each style, 64 object swaps and 64 fact swaps each require four strict positive preferences (both versions in both ranks).",
+  "limit": "Oracle-supplied candidate values and complete evidence, four single-hop fields, two wording styles. No free generation, refusals, corpus retriever or pretraining improvement is implied. The learned-boundary weights are from the previous frozen 48-update study. Comparisons across official training stages also change optimization and data."
+}
