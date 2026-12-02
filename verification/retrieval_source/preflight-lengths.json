@@ -1,0 +1,22 @@
+{
+  "short": {
+    "max": 155,
+    "over_192": 0,
+    "rendered": 2400
+  },
+  "cited": {
+    "max": 207,
+    "over_192": 284,
+    "rendered": 2400
+  },
+  "value_first": {
+    "max": 207,
+    "over_192": 284,
+    "rendered": 2400
+  },
+  "wrong_source": {
+    "max": 207,
+    "over_192": 284,
+    "rendered": 2400
+  }
+}

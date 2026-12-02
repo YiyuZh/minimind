@@ -1,0 +1,206 @@
+{
+  "signature": {
+    "training": "f054c4711dd9fb6c1f009617bd681b218f18c3afa95e45c20f5ad230856a75a3",
+    "held": "8022a38a729fce18f96c65d9f7ffa3a33c735ba611e54b8315e1c4c820e130cf",
+    "evaluator": "6a399fe97d5d0d02f79601d1f429d954226d35e4",
+    "script": "ba3347f56312e7b5a3f07fe703ef9b346da3c54597324fffdb9d6d8626bd464a"
+  },
+  "models": {
+    "official-teacher": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": -0.0546875,
+        "median_pair_mass": 0.30552762746810913
+      },
+      "value_true": {
+        "gold_preferred": 126,
+        "tied": 2,
+        "median_margin": 0.248046875,
+        "median_pair_mass": 0.08086870610713959
+      },
+      "value_foil": {
+        "gold_preferred": 113,
+        "tied": 0,
+        "median_margin": -0.263671875,
+        "median_pair_mass": 0.08164773881435394
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 0,
+      "gold_only_joint": 0,
+      "correct_citation_increases_value_margin": 206,
+      "median_paired_value_margin_increase": 0.544921875,
+      "sha256": "92b23c225e9dfa44a9a96bdcc83a2a6dab35665c05342018d71fa89a22ee3225",
+      "weight": "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1"
+    },
+    "adapted-teacher": {
+      "source": {
+        "gold_preferred": 118,
+        "tied": 5,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9503206312656403
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 13.556640625,
+        "median_pair_mass": 0.9993555843830109
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -13.564453125,
+        "median_pair_mass": 0.9993554651737213
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 13,
+      "gold_only_joint": 13,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 27.298828125,
+      "sha256": "15ab2e6383dcdb2527b0d095a9f6f1b69cbfbd7f4d62e255d5750d68164a66ef",
+      "weight": "0f0f8a1187ac0db13b3ebb7b2fd23d96d17e683c6bf9e127a3b850db9fe738f5"
+    },
+    "cited-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 3,
+        "median_margin": 0.0078125,
+        "median_pair_mass": 0.9951066076755524
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 6.5,
+        "median_pair_mass": 0.9998875558376312
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -6.5078125,
+        "median_pair_mass": 0.9998876750469208
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 15,
+      "gold_only_joint": 12,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 12.97265625,
+      "sha256": "8265365ffd87b1fa5a8ab5cb17c348544bd7f0ae49208f36e226b8c16087aa4d",
+      "weight": "42303ebf2180ae9fbd77ce5b686d75fac87c783e62265914511422ff7f01e4ca"
+    },
+    "wrong_source-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9975810647010803
+      },
+      "value_true": {
+        "gold_preferred": 115,
+        "tied": 12,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9910940527915955
+      },
+      "value_foil": {
+        "gold_preferred": 118,
+        "tied": 7,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9911126792430878
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 0,
+      "gold_only_joint": 0,
+      "correct_citation_increases_value_margin": 107,
+      "median_paired_value_margin_increase": 0.0,
+      "sha256": "527389baf2326924aeb5e3c9ca5529ed24bf776319179a82b56108c862dbba8f",
+      "weight": "dfc4bb9953635507362d9e86db9f39dad1227241e57817a7065ee15aa8a353f3"
+    },
+    "contrast-73": {
+      "source": {
+        "gold_preferred": 118,
+        "tied": 5,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.8842965662479401
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 15.984375,
+        "median_pair_mass": 0.9998103380203247
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -15.986328125,
+        "median_pair_mass": 0.9998101592063904
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 8,
+      "gold_only_joint": 8,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 32.861328125,
+      "sha256": "cea9a0973641e26f97346e5c9a76a2dbae1f25f4bf2b17dbc09d0b6653d81b6b",
+      "weight": "bd916d2114d83fe4f186f7cdb3344199a83d65ae459cba96991812d3690ce78b"
+    },
+    "kd_official-73": {
+      "source": {
+        "gold_preferred": 123,
+        "tied": 1,
+        "median_margin": 0.0234375,
+        "median_pair_mass": 0.7640943825244904
+      },
+      "value_true": {
+        "gold_preferred": 238,
+        "tied": 0,
+        "median_margin": 3.90625,
+        "median_pair_mass": 0.7112118899822235
+      },
+      "value_foil": {
+        "gold_preferred": 2,
+        "tied": 0,
+        "median_margin": -3.90625,
+        "median_pair_mass": 0.7114980816841125
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 6,
+      "gold_only_joint": 4,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 7.771484375,
+      "sha256": "5c3efa65ec1cca3e2e5d373154f474f2021fd37a3b27533017944d846663b070",
+      "weight": "f9a807777efe93c34a304db7c6eef4125b7e86281802c34d08bb932dc7f8e354"
+    },
+    "kd_adapted-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9658745229244232
+      },
+      "value_true": {
+        "gold_preferred": 232,
+        "tied": 0,
+        "median_margin": 7.78125,
+        "median_pair_mass": 0.9994699954986572
+      },
+      "value_foil": {
+        "gold_preferred": 8,
+        "tied": 0,
+        "median_margin": -7.78515625,
+        "median_pair_mass": 0.9994714260101318
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 22,
+      "gold_only_joint": 20,
+      "correct_citation_increases_value_margin": 238,
+      "median_paired_value_margin_increase": 15.46875,
+      "sha256": "a8e27e5f842910cea9c782af1e4afc08f59a3c0abbb92f0689f8f0b2107ac4b7",
+      "weight": "35af041d8828f9a3df02ede0dd6eda815743e24baf9546fe237657c7901b536a"
+    }
+  }
+}

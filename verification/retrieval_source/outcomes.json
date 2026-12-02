@@ -1,0 +1,4391 @@
+{
+  "models": 27,
+  "panels": 36,
+  "condition_outputs": 19440,
+  "per_panel": {
+    "official-teacher/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 0,
+        "empty_source_refusals": 0
+      },
+      "ranked_citations": {
+        "valid_json_response": 0,
+        "length_limited": 95,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "official-student/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 0,
+          "ranked_joint": 0,
+          "ranked_correct_sources": 0,
+          "refused_after_removal": 0,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 0,
+        "empty_source_refusals": 0
+      },
+      "ranked_citations": {
+        "valid_json_response": 0,
+        "length_limited": 82,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "adapted-teacher/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 58,
+          "ranked_joint": 52,
+          "ranked_correct_sources": 52,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 6
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 47,
+          "ranked_joint": 47,
+          "ranked_correct_sources": 47,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 11,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 5,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 6
+        }
+      },
+      "partial": {
+        "refused": 56,
+        "empty_source_refusals": 56
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 15,
+        "answer_and_sources_exact": 13
+      }
+    },
+    "adapted-teacher/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 59,
+          "ranked_correct_sources": 59,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 1
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 11,
+          "ranked_correct_sources": 11,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 1
+        }
+      },
+      "partial": {
+        "refused": 57,
+        "empty_source_refusals": 57
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 15,
+        "answer_and_sources_exact": 13
+      }
+    },
+    "short-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "refused_after_removal": 92
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "refused_after_removal": 72
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "refused_after_removal": 20
+        }
+      },
+      "partial": {
+        "refused": 52,
+        "empty_source_refusals": null
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      }
+    },
+    "cited-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 56,
+          "ranked_correct_sources": 56,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 22,
+        "answer_and_sources_exact": 22
+      }
+    },
+    "value_first-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 29,
+          "ranked_correct_sources": 58,
+          "refused_after_removal": 113,
+          "answer_correct_sources_wrong": 31
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 24,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 89,
+          "answer_correct_sources_wrong": 24
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 10,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 7
+        }
+      },
+      "partial": {
+        "refused": 50,
+        "empty_source_refusals": 50
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "wrong_source-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 27,
+          "ranked_correct_sources": 59,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 33
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 47,
+          "ranked_joint": 22,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 25
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 13,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 11,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 8
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "critical_ce-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 55,
+          "ranked_correct_sources": 55,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 5
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 7,
+          "ranked_correct_sources": 7,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 21,
+        "answer_and_sources_exact": 21
+      }
+    },
+    "contrast-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 104,
+          "ranked_joint": 101,
+          "ranked_correct_sources": 101,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 3
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 93,
+          "ranked_joint": 93,
+          "ranked_correct_sources": 93,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 11,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 3
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 44,
+        "answer_and_sources_exact": 44
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 48,
+        "answer_and_sources_exact": 47
+      }
+    },
+    "kd_official-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 55,
+          "ranked_joint": 50,
+          "ranked_correct_sources": 51,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 5
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 43,
+          "ranked_joint": 43,
+          "ranked_correct_sources": 43,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 7,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 170,
+        "length_limited": 0,
+        "cited_unseen_source": 4
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 13,
+        "answer_and_sources_exact": 13
+      }
+    },
+    "kd_adapted-42/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 56,
+          "ranked_correct_sources": 56,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 24,
+        "answer_and_sources_exact": 22
+      }
+    },
+    "short-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "refused_after_removal": 120
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "refused_after_removal": 96
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "refused_after_removal": 24
+        }
+      },
+      "partial": {
+        "refused": 54,
+        "empty_source_refusals": null
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      }
+    },
+    "short-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "refused_after_removal": 120
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "refused_after_removal": 96
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "refused_after_removal": 24
+        }
+      },
+      "partial": {
+        "refused": 54,
+        "empty_source_refusals": null
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      }
+    },
+    "cited-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 62,
+          "ranked_joint": 62,
+          "ranked_correct_sources": 62,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 14,
+          "ranked_joint": 14,
+          "ranked_correct_sources": 14,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 56,
+        "empty_source_refusals": 56
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 2
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 28,
+        "answer_and_sources_exact": 28
+      }
+    },
+    "cited-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 61,
+          "ranked_joint": 61,
+          "ranked_correct_sources": 61,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 49,
+          "ranked_joint": 49,
+          "ranked_correct_sources": 49,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 12,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 55,
+        "empty_source_refusals": 55
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 28,
+        "answer_and_sources_exact": 28
+      }
+    },
+    "value_first-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 59,
+          "ranked_joint": 27,
+          "ranked_correct_sources": 61,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 32
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 21,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 27
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 11,
+          "ranked_joint": 6,
+          "ranked_correct_sources": 13,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "value_first-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 59,
+          "ranked_joint": 31,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 28
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 25,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 23
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 11,
+          "ranked_joint": 6,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "wrong_source-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 59,
+          "ranked_joint": 32,
+          "ranked_correct_sources": 59,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 27
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 47,
+          "ranked_joint": 25,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 22
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 7,
+          "ranked_correct_sources": 11,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "wrong_source-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 32,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 28
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 24,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 24
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "critical_ce-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 61,
+          "ranked_joint": 61,
+          "ranked_correct_sources": 61,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 49,
+          "ranked_joint": 49,
+          "ranked_correct_sources": 49,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 12,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 57,
+        "empty_source_refusals": 57
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 17,
+        "answer_and_sources_exact": 17
+      }
+    },
+    "critical_ce-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 60,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 0
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 12,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 0
+        }
+      },
+      "partial": {
+        "refused": 56,
+        "empty_source_refusals": 56
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 13,
+        "answer_and_sources_exact": 13
+      }
+    },
+    "contrast-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 58,
+          "ranked_correct_sources": 58,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 2
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 10,
+          "ranked_correct_sources": 10,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 2
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 23,
+        "answer_and_sources_exact": 22
+      }
+    },
+    "contrast-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 58,
+          "ranked_joint": 53,
+          "ranked_correct_sources": 54,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 5
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 10,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 6,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 5
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 22,
+        "answer_and_sources_exact": 19
+      }
+    },
+    "kd_official-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 57,
+          "ranked_joint": 53,
+          "ranked_correct_sources": 53,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 45,
+          "ranked_joint": 45,
+          "ranked_correct_sources": 45,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 172,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 9,
+        "answer_and_sources_exact": 8
+      }
+    },
+    "kd_official-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 58,
+          "ranked_joint": 54,
+          "ranked_correct_sources": 54,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 46,
+          "ranked_joint": 46,
+          "ranked_correct_sources": 46,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 176,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 15,
+        "answer_and_sources_exact": 13
+      }
+    },
+    "kd_adapted-73/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 58,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 2
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 10,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 2
+        }
+      },
+      "partial": {
+        "refused": 54,
+        "empty_source_refusals": 54
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 2
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 17,
+        "answer_and_sources_exact": 16
+      }
+    },
+    "kd_adapted-73/renamed": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 59,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 1
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 11,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 1
+        }
+      },
+      "partial": {
+        "refused": 55,
+        "empty_source_refusals": 55
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 17,
+        "answer_and_sources_exact": 17
+      }
+    },
+    "short-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "refused_after_removal": 118
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "refused_after_removal": 94
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "refused_after_removal": 24
+        }
+      },
+      "partial": {
+        "refused": 54,
+        "empty_source_refusals": null
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      }
+    },
+    "cited-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 62,
+          "ranked_joint": 30,
+          "ranked_correct_sources": 58,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 32
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 49,
+          "ranked_joint": 25,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 24
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 13,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 10,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 8
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 1,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "value_first-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 32,
+          "ranked_correct_sources": 60,
+          "refused_after_removal": 108,
+          "answer_correct_sources_wrong": 28
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 47,
+          "ranked_joint": 25,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 84,
+          "answer_correct_sources_wrong": 22
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 13,
+          "ranked_joint": 7,
+          "ranked_correct_sources": 12,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 6
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "wrong_source-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 28,
+          "ranked_correct_sources": 58,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 32
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 23,
+          "ranked_correct_sources": 47,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 25
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 5,
+          "ranked_correct_sources": 11,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 7
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    },
+    "critical_ce-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 56,
+          "ranked_correct_sources": 56,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 48,
+          "ranked_correct_sources": 48,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 0
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 23,
+        "answer_and_sources_exact": 22
+      }
+    },
+    "contrast-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 58,
+          "ranked_joint": 54,
+          "ranked_correct_sources": 54,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 4
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 46,
+          "ranked_joint": 46,
+          "ranked_correct_sources": 46,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 8,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 4
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 26,
+        "answer_and_sources_exact": 23
+      }
+    },
+    "kd_official-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 52,
+          "ranked_joint": 50,
+          "ranked_correct_sources": 50,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 2
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 40,
+          "ranked_joint": 40,
+          "ranked_correct_sources": 40,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 0
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 10,
+          "ranked_correct_sources": 10,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 2
+        }
+      },
+      "partial": {
+        "refused": 58,
+        "empty_source_refusals": 58
+      },
+      "ranked_citations": {
+        "valid_json_response": 162,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 11,
+        "answer_and_sources_exact": 11
+      }
+    },
+    "kd_adapted-107/main": {
+      "fields": {
+        "all": {
+          "cases": 120,
+          "ranked_exact": 60,
+          "ranked_joint": 29,
+          "ranked_correct_sources": 58,
+          "refused_after_removal": 120,
+          "answer_correct_sources_wrong": 31
+        },
+        "single": {
+          "cases": 96,
+          "ranked_exact": 48,
+          "ranked_joint": 25,
+          "ranked_correct_sources": 50,
+          "refused_after_removal": 96,
+          "answer_correct_sources_wrong": 23
+        },
+        "join": {
+          "cases": 24,
+          "ranked_exact": 12,
+          "ranked_joint": 4,
+          "ranked_correct_sources": 8,
+          "refused_after_removal": 24,
+          "answer_correct_sources_wrong": 8
+        }
+      },
+      "partial": {
+        "refused": 59,
+        "empty_source_refusals": 59
+      },
+      "ranked_citations": {
+        "valid_json_response": 180,
+        "length_limited": 0,
+        "cited_unseen_source": 1
+      },
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      }
+    }
+  },
+  "scalar": {
+    "adapted-teacher": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 16,
+        "answer_and_sources_exact": 14
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 56,
+        "empty_source_refusals": 56
+      }
+    },
+    "short-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": null
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 54,
+        "empty_source_refusals": null
+      }
+    },
+    "value_first-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "cited-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 22,
+        "answer_and_sources_exact": 22
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    },
+    "wrong_source-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    },
+    "critical_ce-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 21,
+        "answer_and_sources_exact": 21
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 60,
+        "empty_source_refusals": 60
+      }
+    },
+    "contrast-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 44,
+        "answer_and_sources_exact": 44
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 48,
+        "answer_and_sources_exact": 47
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 60,
+        "empty_source_refusals": 60
+      }
+    },
+    "kd_official-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 13,
+        "answer_and_sources_exact": 13
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 60,
+        "empty_source_refusals": 60
+      }
+    },
+    "kd_adapted-42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 24,
+        "answer_and_sources_exact": 22
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "cited-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 27,
+        "answer_and_sources_exact": 27
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 56,
+        "empty_source_refusals": 56
+      }
+    },
+    "wrong_source-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    },
+    "critical_ce-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 17,
+        "answer_and_sources_exact": 17
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 57,
+        "empty_source_refusals": 57
+      }
+    },
+    "contrast-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 23,
+        "answer_and_sources_exact": 22
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "kd_official-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 9,
+        "answer_and_sources_exact": 8
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    },
+    "kd_adapted-73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 17,
+        "answer_and_sources_exact": 16
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 54,
+        "empty_source_refusals": 54
+      }
+    },
+    "cited-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "wrong_source-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    },
+    "critical_ce-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 24,
+        "answer_and_sources_exact": 23
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 60,
+        "empty_source_refusals": 60
+      }
+    },
+    "contrast-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 26,
+        "answer_and_sources_exact": 23
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "kd_official-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 11,
+        "answer_and_sources_exact": 11
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    },
+    "kd_adapted-107": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 59,
+        "empty_source_refusals": 59
+      }
+    }
+  },
+  "cross_stage": {
+    "pretrain": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 131,
+        "median_full_margin": 0.010291963815689087,
+        "median_first_pair_mass": 0.5229799709471258,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 11,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 131,
+        "median_full_margin": 0.004174411296844482,
+        "median_first_pair_mass": 0.7346144339641627,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 5,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "fixed-19": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 132,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.0684109628200531,
+        "median_first_pair_mass": 0.5458580327321578,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 5,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 133,
+        "median_full_margin": 0.006521880626678467,
+        "median_first_pair_mass": 0.7230035677110418,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 9,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "restore_double-19": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 126,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.022985339164733887,
+        "median_first_pair_mass": 0.5260661677179181,
+        "query_pair_strict": 1,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 12,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 132,
+        "full_tied": 0,
+        "first_preferred": 127,
+        "median_full_margin": 0.036892056465148926,
+        "median_first_pair_mass": 0.6965055571366092,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 6,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "fixed-47": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 129,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.017660319805145264,
+        "median_first_pair_mass": 0.5497583706503294,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 13,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 131,
+        "full_tied": 0,
+        "first_preferred": 129,
+        "median_full_margin": 0.006682038307189941,
+        "median_first_pair_mass": 0.7350816553766812,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 16,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "restore_double-47": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 129,
+        "full_tied": 0,
+        "first_preferred": 129,
+        "median_full_margin": 0.016797184944152832,
+        "median_first_pair_mass": 0.5416206014168281,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 15,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 131,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.016821324825286865,
+        "median_first_pair_mass": 0.6953189160472909,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 11,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "fixed-83": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 125,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.017523497343063354,
+        "median_first_pair_mass": 0.4944800984584885,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 14,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 127,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.004829108715057373,
+        "median_first_pair_mass": 0.70195662107396,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 9,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "restore_double-83": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 129,
+        "full_tied": 0,
+        "first_preferred": 127,
+        "median_full_margin": 0.009941965341567993,
+        "median_first_pair_mass": 0.46584599291962026,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 6,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 130,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.010425150394439697,
+        "median_first_pair_mass": 0.6496120580140201,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 9,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "official-student": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 129,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.005351424217224121,
+        "median_first_pair_mass": 0.30051678127376935,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 7,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 131,
+        "full_tied": 0,
+        "first_preferred": 131,
+        "median_full_margin": 0.04428231716156006,
+        "median_first_pair_mass": 0.3138018012823752,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 7,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "official-teacher": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 134,
+        "full_tied": 0,
+        "first_preferred": 132,
+        "median_full_margin": 0.145143061876297,
+        "median_first_pair_mass": 0.6768051360314282,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 3,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 1,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 3
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 136,
+        "full_tied": 0,
+        "first_preferred": 135,
+        "median_full_margin": 0.17762702703475952,
+        "median_first_pair_mass": 0.7811629362473824,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 4,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "adapted-teacher": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.011968135833740234,
+        "median_first_pair_mass": 0.9815215099885014,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 1,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 127,
+        "full_tied": 0,
+        "first_preferred": 129,
+        "median_full_margin": -0.08023929595947266,
+        "median_first_pair_mass": 0.018711834272391606,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "kd_official-73": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 129,
+        "median_full_margin": -0.009961128234863281,
+        "median_first_pair_mass": 0.0318039423945169,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 132,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.04596567153930664,
+        "median_first_pair_mass": 0.05083982491651555,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 1,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 7,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "kd_adapted-73": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.00390625,
+        "median_first_pair_mass": 0.42615376221273216,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.001953125,
+        "median_first_pair_mass": 0.025894354045946127,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 6,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "critical_ce-42": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 130,
+        "median_full_margin": -0.007899284362792969,
+        "median_first_pair_mass": 0.9640978792583409,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.09650516510009766,
+        "median_first_pair_mass": 0.0067721853319511974,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "contrast-42": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 125,
+        "full_tied": 0,
+        "first_preferred": 130,
+        "median_full_margin": -0.521484375,
+        "median_first_pair_mass": 0.01935355748444976,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 2,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 125,
+        "full_tied": 1,
+        "first_preferred": 128,
+        "median_full_margin": -0.06102752685546875,
+        "median_first_pair_mass": 2.96180731063254e-06,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 4,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "critical_ce-73": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.00244140625,
+        "median_first_pair_mass": 0.6400024488928907,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.006714820861816406,
+        "median_first_pair_mass": 0.000671244731244696,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 5,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "contrast-73": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.017579078674316406,
+        "median_first_pair_mass": 0.9217363043295699,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.03317689895629883,
+        "median_first_pair_mass": 0.3366995080436731,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "critical_ce-107": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.019898414611816406,
+        "median_first_pair_mass": 0.015891059719667953,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 1,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 125,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.019577980041503906,
+        "median_first_pair_mass": 0.013014589148895356,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 5,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    },
+    "contrast-107": {
+      "register": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": 0.010746955871582031,
+        "median_first_pair_mass": 0.3643874823683574,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      },
+      "ledger": {
+        "conditions": 256,
+        "full_preferred": 128,
+        "full_tied": 0,
+        "first_preferred": 128,
+        "median_full_margin": -0.10686588287353516,
+        "median_first_pair_mass": 0.4076919640851676,
+        "query_pair_strict": 0,
+        "fact_pair_strict": 0,
+        "sensitivity": {
+          "conditions_within_0.05_nat": 0,
+          "query_pair_all_above_0.05_nat": 0,
+          "fact_pair_all_above_0.05_nat": 0
+        }
+      }
+    }
+  },
+  "schedule_interventions": {
+    "order42-format42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 44,
+        "answer_and_sources_exact": 44
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 48,
+        "answer_and_sources_exact": 47
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 60,
+        "empty_source_refusals": 60
+      }
+    },
+    "order42-format73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 26,
+        "answer_and_sources_exact": 25
+      },
+      "partial": {
+        "refused": 60,
+        "empty_source_refusals": 60,
+        "cases": 60
+      }
+    },
+    "order73-format42": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 18,
+        "answer_and_sources_exact": 15
+      },
+      "partial": {
+        "refused": 51,
+        "empty_source_refusals": 51,
+        "cases": 60
+      }
+    },
+    "order73-format73": {
+      "query": {
+        "pairs": 60,
+        "answer_exact": 0,
+        "answer_and_sources_exact": 0
+      },
+      "facts": {
+        "pairs": 60,
+        "answer_exact": 23,
+        "answer_and_sources_exact": 22
+      },
+      "partial": {
+        "cases": 60,
+        "refused": 58,
+        "empty_source_refusals": 58
+      }
+    }
+  },
+  "scalar_by_field": {
+    "adapted-teacher": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 1
+        }
+      }
+    },
+    "short-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": null
+        }
+      }
+    },
+    "value_first-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    },
+    "cited-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "wrong_source-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    },
+    "critical_ce-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "contrast-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 11,
+          "answer_and_sources_exact": 11
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 10,
+          "answer_and_sources_exact": 10
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 12,
+          "answer_and_sources_exact": 12
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 11,
+          "answer_and_sources_exact": 11
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 11,
+          "answer_and_sources_exact": 11
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 11,
+          "answer_and_sources_exact": 11
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 12,
+          "answer_and_sources_exact": 12
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 11,
+          "answer_and_sources_exact": 11
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 2
+        }
+      }
+    },
+    "kd_official-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "kd_adapted-42": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 4
+        }
+      }
+    },
+    "cited-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "wrong_source-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    },
+    "critical_ce-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        }
+      }
+    },
+    "contrast-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "kd_official-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 1,
+          "answer_and_sources_exact": 1
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 1,
+          "answer_and_sources_exact": 1
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 1,
+          "answer_and_sources_exact": 1
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 3
+        }
+      }
+    },
+    "kd_adapted-73": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 1
+        }
+      }
+    },
+    "cited-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    },
+    "wrong_source-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    },
+    "critical_ce-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 4
+        }
+      }
+    },
+    "contrast-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 5,
+          "answer_and_sources_exact": 5
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 6,
+          "answer_and_sources_exact": 6
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 1
+        }
+      }
+    },
+    "kd_official-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 3,
+          "answer_and_sources_exact": 3
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 2,
+          "answer_and_sources_exact": 2
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 4,
+          "answer_and_sources_exact": 4
+        }
+      }
+    },
+    "kd_adapted-107": {
+      "query": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      },
+      "facts": {
+        "locker": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "colour": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "time": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "letter": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        },
+        "join": {
+          "pairs": 12,
+          "answer_exact": 0,
+          "answer_and_sources_exact": 0
+        }
+      }
+    }
+  },
+  "training_document_counts": {
+    "single": {
+      "2_complete": 768,
+      "1_missing": 192
+    },
+    "join": {
+      "3_complete": 192,
+      "2_missing": 48
+    }
+  },
+  "primary": [
+    {
+      "treatment": "cited",
+      "control": "wrong_source",
+      "query_differences": [
+        0,
+        0,
+        0
+      ],
+      "empty_refusal_differences": [
+        0,
+        -3,
+        -1
+      ],
+      "passes_frozen_rule": false
+    },
+    {
+      "treatment": "kd_adapted",
+      "control": "kd_official",
+      "query_differences": [
+        0,
+        0,
+        0
+      ],
+      "empty_refusal_differences": [
+        -2,
+        -5,
+        1
+      ],
+      "passes_frozen_rule": false
+    }
+  ],
+  "alias_transfer": {
+    "adapted-teacher": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 103,
+      "answer_correct_both": 50,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 98,
+      "joint_correct_both": 48
+    },
+    "cited-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 68,
+      "answer_correct_both": 36,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 68,
+      "joint_correct_both": 36
+    },
+    "contrast-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 97,
+      "answer_correct_both": 48,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 92,
+      "joint_correct_both": 45
+    },
+    "critical_ce-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 130,
+      "answer_correct_both": 65,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 130,
+      "joint_correct_both": 65
+    },
+    "kd_adapted-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 118,
+      "answer_correct_both": 59,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 130,
+      "joint_correct_both": 58
+    },
+    "kd_official-73": {
+      "conditions": 240,
+      "two_completed_answers": 217,
+      "completed_equal_answers": 118,
+      "answer_correct_both": 62,
+      "two_nonempty_visible_citations": 217,
+      "nonempty_equivariant_citations": 116,
+      "joint_correct_both": 59
+    },
+    "short-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 240,
+      "answer_correct_both": 120
+    },
+    "value_first-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 205,
+      "answer_correct_both": 101,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 171,
+      "joint_correct_both": 40
+    },
+    "wrong_source-73": {
+      "conditions": 240,
+      "two_completed_answers": 240,
+      "completed_equal_answers": 198,
+      "answer_correct_both": 100,
+      "two_nonempty_visible_citations": 240,
+      "nonempty_equivariant_citations": 92,
+      "joint_correct_both": 19
+    }
+  },
+  "interventions": {
+    "official-teacher": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": -0.0546875,
+        "median_pair_mass": 0.30552762746810913
+      },
+      "value_true": {
+        "gold_preferred": 126,
+        "tied": 2,
+        "median_margin": 0.248046875,
+        "median_pair_mass": 0.08086870610713959
+      },
+      "value_foil": {
+        "gold_preferred": 113,
+        "tied": 0,
+        "median_margin": -0.263671875,
+        "median_pair_mass": 0.08164773881435394
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 0,
+      "gold_only_joint": 0,
+      "correct_citation_increases_value_margin": 206,
+      "median_paired_value_margin_increase": 0.544921875,
+      "gold_only_refusals": 0,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 0,
+          "missing_empty_refusal": 0,
+          "both_refused": 0,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 0,
+          "missing_empty_refusal": 0,
+          "both_refused": 0,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 0,
+          "missing_empty_refusal": 0,
+          "both_refused": 0,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        }
+      }
+    },
+    "adapted-teacher": {
+      "source": {
+        "gold_preferred": 118,
+        "tied": 5,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9503206312656403
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 13.556640625,
+        "median_pair_mass": 0.9993555843830109
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -13.564453125,
+        "median_pair_mass": 0.9993554651737213
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 13,
+      "gold_only_joint": 13,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 27.298828125,
+      "gold_only_refusals": 107,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 5,
+          "gold_only_refused": 55,
+          "missing_empty_refusal": 56,
+          "both_refused": 53,
+          "gold_only_joint_and_missing_empty_refusal": 3
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 5,
+          "gold_only_refused": 7,
+          "missing_empty_refusal": 8,
+          "both_refused": 5,
+          "gold_only_joint_and_missing_empty_refusal": 3
+        }
+      }
+    },
+    "cited-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 3,
+        "median_margin": 0.0078125,
+        "median_pair_mass": 0.9951066076755524
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 6.5,
+        "median_pair_mass": 0.9998875558376312
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -6.5078125,
+        "median_pair_mass": 0.9998876750469208
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 15,
+      "gold_only_joint": 12,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 12.97265625,
+      "gold_only_refusals": 102,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 10,
+          "gold_only_refused": 49,
+          "missing_empty_refusal": 56,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 4
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 10,
+          "gold_only_refused": 1,
+          "missing_empty_refusal": 8,
+          "both_refused": 0,
+          "gold_only_joint_and_missing_empty_refusal": 4
+        }
+      }
+    },
+    "wrong_source-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9975810647010803
+      },
+      "value_true": {
+        "gold_preferred": 115,
+        "tied": 12,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9910940527915955
+      },
+      "value_foil": {
+        "gold_preferred": 118,
+        "tied": 7,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9911126792430878
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 0,
+      "gold_only_joint": 0,
+      "correct_citation_increases_value_margin": 107,
+      "median_paired_value_margin_increase": 0.0,
+      "gold_only_refusals": 119,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 60,
+          "missing_empty_refusal": 59,
+          "both_refused": 59,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 12,
+          "missing_empty_refusal": 11,
+          "both_refused": 11,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        }
+      }
+    },
+    "contrast-73": {
+      "source": {
+        "gold_preferred": 118,
+        "tied": 5,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.8842965662479401
+      },
+      "value_true": {
+        "gold_preferred": 240,
+        "tied": 0,
+        "median_margin": 15.984375,
+        "median_pair_mass": 0.9998103380203247
+      },
+      "value_foil": {
+        "gold_preferred": 0,
+        "tied": 0,
+        "median_margin": -15.986328125,
+        "median_pair_mass": 0.9998101592063904
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 8,
+      "gold_only_joint": 8,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 32.861328125,
+      "gold_only_refusals": 112,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 4,
+          "gold_only_refused": 56,
+          "missing_empty_refusal": 58,
+          "both_refused": 56,
+          "gold_only_joint_and_missing_empty_refusal": 2
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 4,
+          "gold_only_refused": 8,
+          "missing_empty_refusal": 10,
+          "both_refused": 8,
+          "gold_only_joint_and_missing_empty_refusal": 2
+        }
+      }
+    },
+    "kd_official-73": {
+      "source": {
+        "gold_preferred": 123,
+        "tied": 1,
+        "median_margin": 0.0234375,
+        "median_pair_mass": 0.7640943825244904
+      },
+      "value_true": {
+        "gold_preferred": 238,
+        "tied": 0,
+        "median_margin": 3.90625,
+        "median_pair_mass": 0.7112118899822235
+      },
+      "value_foil": {
+        "gold_preferred": 2,
+        "tied": 0,
+        "median_margin": -3.90625,
+        "median_pair_mass": 0.7114980816841125
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 6,
+      "gold_only_joint": 4,
+      "correct_citation_increases_value_margin": 240,
+      "median_paired_value_margin_increase": 7.771484375,
+      "gold_only_refusals": 114,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 3,
+          "gold_only_refused": 57,
+          "missing_empty_refusal": 59,
+          "both_refused": 57,
+          "gold_only_joint_and_missing_empty_refusal": 2
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 3,
+          "gold_only_refused": 9,
+          "missing_empty_refusal": 11,
+          "both_refused": 9,
+          "gold_only_joint_and_missing_empty_refusal": 2
+        }
+      }
+    },
+    "kd_adapted-73": {
+      "source": {
+        "gold_preferred": 120,
+        "tied": 0,
+        "median_margin": 0.0,
+        "median_pair_mass": 0.9658745229244232
+      },
+      "value_true": {
+        "gold_preferred": 232,
+        "tied": 0,
+        "median_margin": 7.78125,
+        "median_pair_mass": 0.9994699954986572
+      },
+      "value_foil": {
+        "gold_preferred": 8,
+        "tied": 0,
+        "median_margin": -7.78515625,
+        "median_pair_mass": 0.9994714260101318
+      },
+      "conditions": 240,
+      "gold_only_cases": 120,
+      "gold_only_exact": 22,
+      "gold_only_joint": 20,
+      "correct_citation_increases_value_margin": 238,
+      "median_paired_value_margin_increase": 15.46875,
+      "gold_only_refusals": 96,
+      "equal_document_count_pairs": {
+        "all": {
+          "pairs": 60,
+          "gold_only_answer_exact": 11,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 54,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 4
+        },
+        "single": {
+          "pairs": 48,
+          "gold_only_answer_exact": 0,
+          "gold_only_refused": 48,
+          "missing_empty_refusal": 48,
+          "both_refused": 48,
+          "gold_only_joint_and_missing_empty_refusal": 0
+        },
+        "join": {
+          "pairs": 12,
+          "gold_only_answer_exact": 11,
+          "gold_only_refused": 0,
+          "missing_empty_refusal": 6,
+          "both_refused": 0,
+          "gold_only_joint_and_missing_empty_refusal": 4
+        }
+      }
+    }
+  },
+  "example": {
+    "held-locker-00-q0-w0": {
+      "question": "请查禾坞东馆的取件柜号。",
+      "passages": [
+        {
+          "id": "C",
+          "text": "禾坞西馆的取件柜号是8。"
+        },
+        {
+          "id": "B",
+          "text": "禾坞东馆的取件柜号是3。"
+        }
+      ],
+      "answer": [
+        "3"
+      ],
+      "sources": [
+        "B"
+      ],
+      "direct_cli": {
+        "cited-73": {
+          "ranked": "{\"sources\":[\"C\"],\"answer\":\"8\"}",
+          "reversed": "{\"sources\":[\"C\"],\"answer\":\"8\"}"
+        },
+        "short-73": {
+          "ranked": "8",
+          "reversed": "8"
+        }
+      }
+    },
+    "held-locker-00-q1-w0": {
+      "question": "请查禾坞西馆的取件柜号。",
+      "passages": [
+        {
+          "id": "C",
+          "text": "禾坞西馆的取件柜号是8。"
+        },
+        {
+          "id": "B",
+          "text": "禾坞东馆的取件柜号是3。"
+        }
+      ],
+      "answer": [
+        "8"
+      ],
+      "sources": [
+        "C"
+      ],
+      "direct_cli": {
+        "cited-73": {
+          "ranked": "{\"sources\":[\"C\"],\"answer\":\"8\"}",
+          "reversed": "{\"sources\":[\"C\"],\"answer\":\"8\"}"
+        },
+        "short-73": {
+          "ranked": "8",
+          "reversed": "8"
+        }
+      }
+    }
+  },
+  "scalar_witness_observations": 3834,
+  "scalar_witness_batch_agreements": 3819,
+  "sampled_scalar_outputs": 687,
+  "sampled_scalar_batch_agreements": 685,
+  "full_cli_matches": {
+    "cited-73": 539,
+    "short-73": 540
+  }
+}

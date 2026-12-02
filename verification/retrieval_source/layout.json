@@ -1,0 +1,33 @@
+{
+  "plan": "bae4ed6f2f1b5fc847e188552c590a90d7ad95cb1fcd160a49ff25d01767f464",
+  "script": "e1eb31adf204e87e2a104fed9e8e71a65ead319865c52f956f46c3c7473a7e42",
+  "tensor_sha256": "7045d0197199d7efed09b4eb329a02221140e39bb13a845efe0d7dfee04d0f03",
+  "layouts": {
+    "short": {
+      "nonignored_over_both_renders": 16800,
+      "max_length": 155,
+      "complete": 960
+    },
+    "cited": {
+      "nonignored_over_both_renders": 59712,
+      "max_length": 207,
+      "complete": 960
+    },
+    "value_first": {
+      "nonignored_over_both_renders": 59712,
+      "max_length": 207,
+      "complete": 960
+    },
+    "wrong_source": {
+      "nonignored_over_both_renders": 59712,
+      "max_length": 207,
+      "complete": 960
+    },
+    "matching": {
+      "source_first_vs_sham_equal_label_counts": 2400,
+      "source_first_vs_sham_equal_label_masks": 2400,
+      "rendered_rows": 2400,
+      "source_first_vs_value_first_equal_label_counts": 2400
+    }
+  }
+}
