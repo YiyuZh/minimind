@@ -42,6 +42,9 @@ def crossed(original, order_seed, format_seed):
 
 
 def main(root,trainer,tree,study):
+    os.environ["CUBLAS_WORKSPACE_CONFIG"]=":4096:8"
+    os.environ["TOKENIZERS_PARALLELISM"]="false"
+    os.environ["HF_HUB_OFFLINE"]="1"
     import torch
     sys.path.insert(0,str(trainer))
     import datasets
