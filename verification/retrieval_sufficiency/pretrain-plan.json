@@ -1,0 +1,47 @@
+{
+  "generator": "a0c12e1013093a4ffe051ee819beba3fc499e2134ac8159adeddeb5f9ddeb129",
+  "native": "3e1580580531bfecaaeddff42010f1661cdf8f0e",
+  "official": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+  "files": {
+    "repeat_record.jsonl": "7d8108fe27a9426d01df9d478c1211c29d8d38d0c6c015881bd0b9630cfcc73a",
+    "equal_values.jsonl": "4583b9c296fc683854e118c8082ae9540909cbd853fbf704980acb4653c69797",
+    "competing_values.jsonl": "8a86728852408bd06b8b7e592edbb5c79c442e59280bac24b133f1ee2e5ed8a5",
+    "cloze.jsonl": "4ab5e9311d00dfa526480ffa67f761b3468a0667bc1d4aac424008f8ee4fd380"
+  },
+  "seeds": [
+    19,
+    47,
+    83
+  ],
+  "arms": [
+    "repeat_record",
+    "equal_values",
+    "competing_values"
+  ],
+  "facts": 768,
+  "ordinary_replay": 192,
+  "hold_sites": [
+    "鹤浦",
+    "绮洲",
+    "雨塘",
+    "碧屿",
+    "棋棠",
+    "砚滩",
+    "素岭",
+    "墨溪"
+  ],
+  "guard_sha": "3b541ac18bd9853b0a887794a7702a1ced1d8192e23c326c508cee9f28ab6ae4",
+  "replay_sha": "63c2fe66bfb7b81e995e0376c2e1ee4de4f639685be07925b4a17d9b2b3d8b5e",
+  "fit": {
+    "epochs": 3,
+    "learning_rate": 6e-05,
+    "warmup_ratio": 0.05,
+    "width": 128,
+    "groups_per_step": 1,
+    "updates": 288,
+    "accumulation": 1
+  },
+  "controls": "Three fact arrangements are all truthful within a document. Each group of eight covers both targets, value assignments and orders. Each sentence position has the same multiset across arms. Check equality of the full native next-token ID histogram at every training step. Every batch also contains the same two native windows of ordinary pretraining documents. All 192 ordinary texts are seen once per epoch and are disjoint by hash from the 144 guard texts.",
+  "primary": "Free first-clause generation on eight new site names, unseen field values, register syntax. Each of 64 query pairs needs four correct greedy outputs across both questions and rankings. Compare competing_values with equal_values. Require at least 6 additional pairs in two or more seeds and no negative change. For an overall recommendation also require competing_values mean whole-text NLL <= released +0.05 and mean short true-end NLL <= released +0.15 on the 144 guard documents. Report the two gates separately.",
+  "secondary": "Report repeat_record, changed facts, seen values, ledger wording, full candidate log-probability margins through punctuation, margin >0.05 sensitivity, early EOS after 339 tokens, and each seed. Greedy means exact initial gold string followed by its Chinese full stop or EOS immediately after the gold string. Use raw BOS text without a chat template. For the primary 256 conditions, decode individually with the native model; all others use equal-length batches. These are synthetic lookup tests with a separate natural-text retention measure."
+}
