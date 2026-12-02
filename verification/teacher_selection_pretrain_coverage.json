@@ -1,0 +1,33 @@
+{
+  "sample_sha256": "ab8f794b49f9a542784f831bf39b398e4ef89c71f590ecd446ae7767e78f7acd",
+  "lengths": {
+    "340": {
+      "rows": 5661,
+      "valid_content_targets": 1159430,
+      "valid_eos_targets": 5661,
+      "fixed_unique_content": 1026037,
+      "mixed_unique_content": 1133505,
+      "fixed_eos_docs": 4733,
+      "mixed_eos_docs": 5661,
+      "fixed_total_supervised": 2061540,
+      "mixed_total_supervised": 2061540,
+      "docs_with_unseen_middle_after_mixed": 83
+    },
+    "768": {
+      "rows": 5661,
+      "valid_content_targets": 1159430,
+      "valid_eos_targets": 5661,
+      "fixed_unique_content": 1140094,
+      "mixed_unique_content": 1159430,
+      "fixed_eos_docs": 5593,
+      "mixed_eos_docs": 5661,
+      "fixed_total_supervised": 2291374,
+      "mixed_total_supervised": 2291374,
+      "docs_with_unseen_middle_after_mixed": 0
+    }
+  },
+  "loader_sha256": "c5ae819f40df1b0fde0ba64776d67cf6e6320294aecbfc8227dd2ea927e286a3",
+  "loader_lf_sha256": "e5390bfa745f9cdbbf8b1e006bc46468e774a1dfc0f0bd296056a11a86dfeda6",
+  "tokenizer_sha256": "8bf5868abfc7ea919186b57e2b411adefe3b0922b53052c5839937e166b9d395",
+  "tokenizer_lf_sha256": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668"
+}
