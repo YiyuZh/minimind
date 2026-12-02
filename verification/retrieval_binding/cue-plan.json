@@ -1,0 +1,23 @@
+{
+  "code_sha256": "a8ba1428fdb334f6bd1281cece4defb31543467b32b44850a2527c92eaa93c98",
+  "files": {
+    "cue-held.jsonl": "58120b6b53a0c5336094598ad2e86cac086703bdf05615bf3c5427781cb2c3b9",
+    "cues.jsonl": "4db83503c03ab838d01fbe1d99b8c090628890b6aa5e81d9f03dd912a86c3e31"
+  },
+  "names": [
+    "榛埠",
+    "桑渡",
+    "柳岬",
+    "榉湾"
+  ],
+  "arms": [
+    "empty",
+    "neutral",
+    "queried",
+    "other"
+  ],
+  "weight": "official full_sft_768_moe",
+  "reason": "Post-training diagnostic fixed after the 160 training-prefix calibration observed consistent non-answer top tokens.",
+  "schedule": "Separate four fresh site names and all five original fields. Score canonical whole continuations including EOS and greedily generate up to 12 tokens after each exact assistant prefill. Both orders on 80 fully supported cases, ranked order on 16 partial joins. All 704 continuations reported. The empty arm is the original chat prompt. The neutral cue names no entity. Queried and other cues name opposite entities and the same field, neither contains either answer.",
+  "reading": "Compare required vs competing subject cues on exactly the same input, documents and canonical candidates. Primary readout: number of changed-question pairs with four exact generated suffixes. Also record four correct candidate rankings, fact pairs, ranked answers, same completed answer, top-of-vocabulary and the probability mass of both first divergent tokens. A higher answer-token probability alone does not establish entity binding. This is a prompted teacher diagnostic, with no additional student training."
+}
