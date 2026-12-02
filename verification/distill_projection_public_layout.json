@@ -1,0 +1,383 @@
+{
+  "official": {
+    "revision": "913a714cf00e7a36f6e71a807dadce034eafdf84",
+    "url": "https://huggingface.co/datasets/jingyaogong/minimind_dataset/resolve/913a714cf00e7a36f6e71a807dadce034eafdf84/sft_t2t_mini.jsonl",
+    "bytes": 1739201170,
+    "lfs_sha256": "abb1e76b2056e14728beb78db96b7b3c491a0bef1ed3e34a9b381b28f29fa518",
+    "windows": [
+      {
+        "start": 0,
+        "end": 262143,
+        "complete_rows": 87,
+        "range_sha256": "9b3d351976d5b56ea86066f81a27c0719f75b2036bb36bf85cb04542e2e9c556"
+      },
+      {
+        "start": 248419860,
+        "end": 248682003,
+        "complete_rows": 224,
+        "range_sha256": "370f2b1d0f31ca93a731e248172cab1dfd5c94f785187e90600ca2d2e4d2ddf8"
+      },
+      {
+        "start": 496839721,
+        "end": 497101864,
+        "complete_rows": 137,
+        "range_sha256": "71031818a12c3197ea983e84b81a71fbae32a4fc8b51f01af15a091fc6c9d486"
+      },
+      {
+        "start": 745259582,
+        "end": 745521725,
+        "complete_rows": 133,
+        "range_sha256": "d815fcc2b5bcf5ac2ca591da8224da0ee08fce20f0c20c1d2e5e72542954bcc3"
+      },
+      {
+        "start": 993679443,
+        "end": 993941586,
+        "complete_rows": 133,
+        "range_sha256": "e69b0479d7e057dde7a56f52910490cf3903a7e1736364ff6e87a6d73eb6431e"
+      },
+      {
+        "start": 1242099304,
+        "end": 1242361447,
+        "complete_rows": 129,
+        "range_sha256": "32013a8dbb259554b921081976f36c265c1ff7b4bf94dc2395bf8222f3aac617"
+      },
+      {
+        "start": 1490519165,
+        "end": 1490781308,
+        "complete_rows": 123,
+        "range_sha256": "4cf7db8e723c2d6d68bfcbba68ac6c7f0c71e8937936e55fdd0de7680fecfee2"
+      },
+      {
+        "start": 1738939026,
+        "end": 1739201169,
+        "complete_rows": 175,
+        "range_sha256": "a13f9905c7c3259a5b3e23fe33d409ebf587384ffdc39fbce8232be30c20d498"
+      }
+    ],
+    "sample_sha256": "a5bed51c01325d6c773cc9ae3e8b16a8420e296cf5cd6f51127adfed50bb8805",
+    "rows": 1141
+  },
+  "groups": {
+    "native-340-b32": {
+      "num": 1141,
+      "active": 265988,
+      "empty_rows": 82,
+      "dense": 387940,
+      "union": 367339,
+      "batches": 36,
+      "column_quartiles": [
+        321,
+        322,
+        322
+      ]
+    },
+    "native-340-b8": {
+      "num": 1141,
+      "active": 265988,
+      "empty_rows": 82,
+      "dense": 387940,
+      "union": 363427,
+      "batches": 143,
+      "column_quartiles": [
+        317,
+        320,
+        321
+      ]
+    },
+    "native-768-b8": {
+      "num": 1141,
+      "active": 437514,
+      "empty_rows": 0,
+      "dense": 876288,
+      "union": 775631,
+      "batches": 143,
+      "column_quartiles": [
+        635,
+        701,
+        740
+      ]
+    },
+    "retrieval-160-b5": {
+      "num": 160,
+      "active": 772,
+      "empty_rows": 0,
+      "dense": 25600,
+      "union": 2640,
+      "batches": 32,
+      "column_quartiles": [
+        12,
+        16,
+        22
+      ]
+    }
+  },
+  "bench_inputs": {
+    "native-340-b32-sparse": {
+      "indices": [
+        639,
+        74,
+        618,
+        1062,
+        949,
+        161,
+        167,
+        832,
+        521,
+        273,
+        291,
+        860,
+        1075,
+        400,
+        144,
+        398,
+        616,
+        137,
+        243,
+        208,
+        462,
+        313,
+        532,
+        1054,
+        657,
+        851,
+        699,
+        130,
+        386,
+        235,
+        381,
+        940
+      ],
+      "active": 7841,
+      "columns": 321,
+      "dense": 10880,
+      "union": 10272,
+      "tensor_sha256": "b4c75578f5aa23bf394508e54727ac3a3f528dc5e6c429e41312a1bd71668390"
+    },
+    "native-340-b32-median": {
+      "indices": [
+        1007,
+        664,
+        360,
+        823,
+        363,
+        989,
+        58,
+        250,
+        315,
+        492,
+        262,
+        278,
+        852,
+        946,
+        510,
+        253,
+        530,
+        496,
+        102,
+        677,
+        546,
+        600,
+        418,
+        434,
+        1031,
+        1078,
+        77,
+        5,
+        757,
+        997,
+        920,
+        1121
+      ],
+      "active": 7467,
+      "columns": 322,
+      "dense": 10880,
+      "union": 10304,
+      "tensor_sha256": "dfb70b4e6452564c21b9809624feca01151f807beaba024064bbde9d53a874bb"
+    },
+    "native-340-b32-dense": {
+      "indices": [
+        557,
+        260,
+        995,
+        743,
+        906,
+        151,
+        551,
+        1039,
+        92,
+        542,
+        864,
+        119,
+        421,
+        840,
+        536,
+        392,
+        955,
+        665,
+        520,
+        1038,
+        219,
+        642,
+        37,
+        298,
+        879,
+        1003,
+        391,
+        1019,
+        72,
+        999,
+        173,
+        27
+      ],
+      "active": 7058,
+      "columns": 322,
+      "dense": 10880,
+      "union": 10304,
+      "tensor_sha256": "3fd9245882a45ed32ebaf00a1d4151bb43119072c1fdb22ffc6ed37f4731be75"
+    },
+    "native-340-b8-sparse": {
+      "indices": [
+        730,
+        420,
+        588,
+        586,
+        608,
+        738,
+        1081,
+        26
+      ],
+      "active": 2045,
+      "columns": 317,
+      "dense": 2720,
+      "union": 2536,
+      "tensor_sha256": "10389a069acbb1b4016ab6cc1bdf02a2524e770aba244b78d90d31e1f9084ae0"
+    },
+    "native-340-b8-median": {
+      "indices": [
+        842,
+        1049,
+        193,
+        897,
+        501,
+        222,
+        36,
+        139
+      ],
+      "active": 1774,
+      "columns": 320,
+      "dense": 2720,
+      "union": 2560,
+      "tensor_sha256": "2f136e5f54e4a4ae771b7a8a61a92f853e377bd2914a61806e59b82086e454cf"
+    },
+    "native-340-b8-dense": {
+      "indices": [
+        75,
+        875,
+        678,
+        488,
+        343,
+        166,
+        365,
+        915
+      ],
+      "active": 2250,
+      "columns": 321,
+      "dense": 2720,
+      "union": 2568,
+      "tensor_sha256": "837ea4adfc83edc9345862198ec44931b4f583fad67bc8282f13c72ee8dba288"
+    },
+    "native-768-b8-sparse": {
+      "indices": [
+        236,
+        258,
+        560,
+        325,
+        1124,
+        943,
+        547,
+        203
+      ],
+      "active": 2404,
+      "columns": 635,
+      "dense": 6144,
+      "union": 5080,
+      "tensor_sha256": "80af6f203cd7cfeee1a712a09a2bf3add88e5b3cccc51346c279f3ef606c8a38"
+    },
+    "native-768-b8-median": {
+      "indices": [
+        94,
+        893,
+        296,
+        131,
+        694,
+        1057,
+        676,
+        632
+      ],
+      "active": 2811,
+      "columns": 701,
+      "dense": 6144,
+      "union": 5608,
+      "tensor_sha256": "7815ef91dcde97d786c493658b8394e2ac10fab84347633f3a74d099da142180"
+    },
+    "native-768-b8-dense": {
+      "indices": [
+        1120,
+        1068,
+        52,
+        899,
+        274,
+        1073,
+        727,
+        751
+      ],
+      "active": 2924,
+      "columns": 740,
+      "dense": 6144,
+      "union": 5920,
+      "tensor_sha256": "1c046ae747f57406e2566b70f68bf085c1541bf79cbe202801646876cc543290"
+    },
+    "retrieval-160-b5-sparse": {
+      "indices": [
+        134,
+        141,
+        60,
+        55,
+        19
+      ],
+      "active": 16,
+      "columns": 12,
+      "dense": 800,
+      "union": 60,
+      "tensor_sha256": "d0dece7a7e7426952c0fd89de6c49347069ad10f81f9becc9a77d56268e5e109"
+    },
+    "retrieval-160-b5-median": {
+      "indices": [
+        152,
+        99,
+        13,
+        47,
+        18
+      ],
+      "active": 26,
+      "columns": 16,
+      "dense": 800,
+      "union": 80,
+      "tensor_sha256": "131594cb809883995f07fcdd8a260ac22b59a66749368de4f845e7f4f477cfd6"
+    },
+    "retrieval-160-b5-dense": {
+      "indices": [
+        83,
+        39,
+        112,
+        119,
+        12
+      ],
+      "active": 29,
+      "columns": 22,
+      "dense": 800,
+      "union": 110,
+      "tensor_sha256": "07ffa18c130eda4e39e8e2e26f4d8e701a6dd019c4df5e9f98411865c6c98e38"
+    }
+  }
+}

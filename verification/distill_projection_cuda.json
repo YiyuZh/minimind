@@ -1,0 +1,593 @@
+{
+  "candidate": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "source": "native train_epoch, official full_sft dense student and full_sft MoE teacher",
+  "settings": "bfloat16 autocast student, fp32 teacher, AdamW, fixed weights at lr=0; one position capture and two warmups, then five measured complete steps per process; two rounds in reversed variant order",
+  "performance": {
+    "native-340-b32-median": {
+      "before": [
+        {
+          "elapsed_per_step_seconds": 0.2959674999990966,
+          "peak_allocated_bytes": 8124181504,
+          "peak_reserved_bytes": 9160359936,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              32,
+              340
+            ],
+            [
+              32,
+              340
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9468227028846741,
+            "ce_loss": 1.1981922388076782,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6954531669616699,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 7467,
+          "shape": [
+            32,
+            340
+          ],
+          "tensor_sha256": "dfb70b4e6452564c21b9809624feca01151f807beaba024064bbde9d53a874bb"
+        },
+        {
+          "elapsed_per_step_seconds": 0.29102409999759404,
+          "peak_allocated_bytes": 8124181504,
+          "peak_reserved_bytes": 9160359936,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              32,
+              340
+            ],
+            [
+              32,
+              340
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9468227028846741,
+            "ce_loss": 1.1981922388076782,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6954531669616699,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 7467,
+          "shape": [
+            32,
+            340
+          ],
+          "tensor_sha256": "dfb70b4e6452564c21b9809624feca01151f807beaba024064bbde9d53a874bb"
+        }
+      ],
+      "after": [
+        {
+          "elapsed_per_step_seconds": 0.2817069799988531,
+          "peak_allocated_bytes": 7519856128,
+          "peak_reserved_bytes": 8025800704,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              7467
+            ],
+            [
+              7467
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9468226432800293,
+            "ce_loss": 1.1981921195983887,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6954531669616699,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 7467,
+          "shape": [
+            32,
+            340
+          ],
+          "tensor_sha256": "dfb70b4e6452564c21b9809624feca01151f807beaba024064bbde9d53a874bb"
+        },
+        {
+          "elapsed_per_step_seconds": 0.28551055999996605,
+          "peak_allocated_bytes": 7519856128,
+          "peak_reserved_bytes": 8025800704,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              7467
+            ],
+            [
+              7467
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9468226432800293,
+            "ce_loss": 1.1981921195983887,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6954531669616699,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 7467,
+          "shape": [
+            32,
+            340
+          ],
+          "tensor_sha256": "dfb70b4e6452564c21b9809624feca01151f807beaba024064bbde9d53a874bb"
+        }
+      ],
+      "peak_reduction_fraction": 0.07438600131009576,
+      "elapsed_reduction_fraction": 0.03368712601335866
+    },
+    "native-768-b8-median": {
+      "before": [
+        {
+          "elapsed_per_step_seconds": 0.17157118000031915,
+          "peak_allocated_bytes": 5143431168,
+          "peak_reserved_bytes": 5727322112,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              8,
+              768
+            ],
+            [
+              8,
+              768
+            ]
+          ],
+          "metrics": {
+            "loss": 1.0221121311187744,
+            "ce_loss": 1.3539170026779175,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6903072595596313,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 2811,
+          "shape": [
+            8,
+            768
+          ],
+          "tensor_sha256": "7815ef91dcde97d786c493658b8394e2ac10fab84347633f3a74d099da142180"
+        },
+        {
+          "elapsed_per_step_seconds": 0.17092705999966712,
+          "peak_allocated_bytes": 5143431168,
+          "peak_reserved_bytes": 5727322112,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              8,
+              768
+            ],
+            [
+              8,
+              768
+            ]
+          ],
+          "metrics": {
+            "loss": 1.0221121311187744,
+            "ce_loss": 1.3539170026779175,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6903072595596313,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 2811,
+          "shape": [
+            8,
+            768
+          ],
+          "tensor_sha256": "7815ef91dcde97d786c493658b8394e2ac10fab84347633f3a74d099da142180"
+        }
+      ],
+      "after": [
+        {
+          "elapsed_per_step_seconds": 0.16491443999984767,
+          "peak_allocated_bytes": 4779826688,
+          "peak_reserved_bytes": 5454692352,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              2811
+            ],
+            [
+              2811
+            ]
+          ],
+          "metrics": {
+            "loss": 1.0221121311187744,
+            "ce_loss": 1.3539170026779175,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6903072595596313,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 2811,
+          "shape": [
+            8,
+            768
+          ],
+          "tensor_sha256": "7815ef91dcde97d786c493658b8394e2ac10fab84347633f3a74d099da142180"
+        },
+        {
+          "elapsed_per_step_seconds": 0.16407382000179496,
+          "peak_allocated_bytes": 4779826688,
+          "peak_reserved_bytes": 5454692352,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              2811
+            ],
+            [
+              2811
+            ]
+          ],
+          "metrics": {
+            "loss": 1.0221121311187744,
+            "ce_loss": 1.3539170026779175,
+            "aux_loss": 0.0,
+            "distill_loss": 0.6903072595596313,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 2811,
+          "shape": [
+            8,
+            768
+          ],
+          "tensor_sha256": "7815ef91dcde97d786c493658b8394e2ac10fab84347633f3a74d099da142180"
+        }
+      ],
+      "peak_reduction_fraction": 0.07069298064338359,
+      "elapsed_reduction_fraction": 0.039445399772986334
+    },
+    "native-340-b8-median": {
+      "before": [
+        {
+          "elapsed_per_step_seconds": 0.11962349999812431,
+          "peak_allocated_bytes": 3361078784,
+          "peak_reserved_bytes": 3741319168,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              8,
+              340
+            ],
+            [
+              8,
+              340
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9167373180389404,
+            "ce_loss": 1.089215874671936,
+            "aux_loss": 0.0,
+            "distill_loss": 0.7442587614059448,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 1774,
+          "shape": [
+            8,
+            340
+          ],
+          "tensor_sha256": "2f136e5f54e4a4ae771b7a8a61a92f853e377bd2914a61806e59b82086e454cf"
+        },
+        {
+          "elapsed_per_step_seconds": 0.1240886000014143,
+          "peak_allocated_bytes": 3361078784,
+          "peak_reserved_bytes": 3741319168,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              8,
+              340
+            ],
+            [
+              8,
+              340
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9167373180389404,
+            "ce_loss": 1.089215874671936,
+            "aux_loss": 0.0,
+            "distill_loss": 0.7442587614059448,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 1774,
+          "shape": [
+            8,
+            340
+          ],
+          "tensor_sha256": "2f136e5f54e4a4ae771b7a8a61a92f853e377bd2914a61806e59b82086e454cf"
+        }
+      ],
+      "after": [
+        {
+          "elapsed_per_step_seconds": 0.1201591199991526,
+          "peak_allocated_bytes": 3210050560,
+          "peak_reserved_bytes": 3575644160,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              1774
+            ],
+            [
+              1774
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9167373180389404,
+            "ce_loss": 1.089215874671936,
+            "aux_loss": 0.0,
+            "distill_loss": 0.7442587614059448,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 1774,
+          "shape": [
+            8,
+            340
+          ],
+          "tensor_sha256": "2f136e5f54e4a4ae771b7a8a61a92f853e377bd2914a61806e59b82086e454cf"
+        },
+        {
+          "elapsed_per_step_seconds": 0.12465122000139672,
+          "peak_allocated_bytes": 3210050560,
+          "peak_reserved_bytes": 3575644160,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              1774
+            ],
+            [
+              1774
+            ]
+          ],
+          "metrics": {
+            "loss": 0.9167373180389404,
+            "ce_loss": 1.089215874671936,
+            "aux_loss": 0.0,
+            "distill_loss": 0.7442587614059448,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 1774,
+          "shape": [
+            8,
+            340
+          ],
+          "tensor_sha256": "2f136e5f54e4a4ae771b7a8a61a92f853e377bd2914a61806e59b82086e454cf"
+        }
+      ],
+      "peak_reduction_fraction": 0.04493444923664125,
+      "elapsed_reduction_fraction": -0.004506300676136998
+    },
+    "retrieval-160-b5-median": {
+      "before": [
+        {
+          "elapsed_per_step_seconds": 0.11884353999921586,
+          "peak_allocated_bytes": 2210618368,
+          "peak_reserved_bytes": 2571108352,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              5,
+              160
+            ],
+            [
+              5,
+              160
+            ]
+          ],
+          "metrics": {
+            "loss": 1.8616350889205933,
+            "ce_loss": 2.845794200897217,
+            "aux_loss": 0.0,
+            "distill_loss": 0.877475917339325,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 26,
+          "shape": [
+            5,
+            160
+          ],
+          "tensor_sha256": "131594cb809883995f07fcdd8a260ac22b59a66749368de4f845e7f4f477cfd6"
+        },
+        {
+          "elapsed_per_step_seconds": 0.12503837999829556,
+          "peak_allocated_bytes": 2210618368,
+          "peak_reserved_bytes": 2571108352,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              5,
+              160
+            ],
+            [
+              5,
+              160
+            ]
+          ],
+          "metrics": {
+            "loss": 1.8616350889205933,
+            "ce_loss": 2.845794200897217,
+            "aux_loss": 0.0,
+            "distill_loss": 0.877475917339325,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 26,
+          "shape": [
+            5,
+            160
+          ],
+          "tensor_sha256": "131594cb809883995f07fcdd8a260ac22b59a66749368de4f845e7f4f477cfd6"
+        }
+      ],
+      "after": [
+        {
+          "elapsed_per_step_seconds": 0.11359561999852304,
+          "peak_allocated_bytes": 2160719360,
+          "peak_reserved_bytes": 2508193792,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              26
+            ],
+            [
+              26
+            ]
+          ],
+          "metrics": {
+            "loss": 1.8616352081298828,
+            "ce_loss": 2.845794200897217,
+            "aux_loss": 0.0,
+            "distill_loss": 0.8774762749671936,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 26,
+          "shape": [
+            5,
+            160
+          ],
+          "tensor_sha256": "131594cb809883995f07fcdd8a260ac22b59a66749368de4f845e7f4f477cfd6"
+        },
+        {
+          "elapsed_per_step_seconds": 0.1254441199998837,
+          "peak_allocated_bytes": 2160719360,
+          "peak_reserved_bytes": 2508193792,
+          "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "lm_head_inputs": [
+            [
+              26
+            ],
+            [
+              26
+            ]
+          ],
+          "metrics": {
+            "loss": 1.8616352081298828,
+            "ce_loss": 2.845794200897217,
+            "aux_loss": 0.0,
+            "distill_loss": 0.8774762749671936,
+            "learning_rate": 0.0,
+            "epoch_time": 0.0
+          },
+          "supervised": 26,
+          "shape": [
+            5,
+            160
+          ],
+          "tensor_sha256": "131594cb809883995f07fcdd8a260ac22b59a66749368de4f845e7f4f477cfd6"
+        }
+      ],
+      "peak_reduction_fraction": 0.022572420786110103,
+      "elapsed_reduction_fraction": 0.01985460832502095
+    }
+  },
+  "gradients": {
+    "native-340-b8-median": {
+      "before": {
+        "loss": {
+          "loss": 0.9167373180389404,
+          "ce_loss": 1.089215874671936,
+          "aux_loss": 0.0,
+          "distill_loss": 0.7442587614059448,
+          "learning_rate": 0.0,
+          "epoch_time": 0.0
+        },
+        "lm_head_inputs": [
+          [
+            8,
+            340
+          ],
+          [
+            8,
+            340
+          ]
+        ]
+      },
+      "after": {
+        "loss": {
+          "loss": 0.9167373180389404,
+          "ce_loss": 1.089215874671936,
+          "aux_loss": 0.0,
+          "distill_loss": 0.7442587614059448,
+          "learning_rate": 0.0,
+          "epoch_time": 0.0
+        },
+        "lm_head_inputs": [
+          [
+            1774
+          ],
+          [
+            1774
+          ]
+        ]
+      },
+      "relative_l2_error": 0.010365626240059175,
+      "max_abs": 0.0010921657085418701,
+      "gradient_values": 63912192,
+      "tensors": 90
+    },
+    "retrieval-160-b5-median": {
+      "before": {
+        "loss": {
+          "loss": 1.8616350889205933,
+          "ce_loss": 2.845794200897217,
+          "aux_loss": 0.0,
+          "distill_loss": 0.877475917339325,
+          "learning_rate": 0.0,
+          "epoch_time": 0.0
+        },
+        "lm_head_inputs": [
+          [
+            5,
+            160
+          ],
+          [
+            5,
+            160
+          ]
+        ]
+      },
+      "after": {
+        "loss": {
+          "loss": 1.8616352081298828,
+          "ce_loss": 2.845794200897217,
+          "aux_loss": 0.0,
+          "distill_loss": 0.8774762749671936,
+          "learning_rate": 0.0,
+          "epoch_time": 0.0
+        },
+        "lm_head_inputs": [
+          [
+            26
+          ],
+          [
+            26
+          ]
+        ]
+      },
+      "relative_l2_error": 0.008202057209211872,
+      "max_abs": 0.01903468370437622,
+      "gradient_values": 63912192,
+      "tensors": 90
+    }
+  }
+}

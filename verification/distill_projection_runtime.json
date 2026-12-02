@@ -1,0 +1,25 @@
+{
+  "candidate": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "gloo": {
+    "ranks": 2,
+    "steps": 2,
+    "empty_rank_flips": true,
+    "same_parameters_across_ranks": true,
+    "max_difference_from_upstream": 0.0
+  },
+  "compile": {
+    "backend": "aot_eager",
+    "active_rows": [
+      4,
+      0,
+      1,
+      10
+    ],
+    "max_gradient_errors": [
+      9.5367431640625e-07,
+      0.0,
+      3.725290298461914e-09,
+      1.9073486328125e-06
+    ]
+  }
+}

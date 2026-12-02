@@ -1,0 +1,55 @@
+{
+  "candidate": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "red": 1,
+  "green": 0,
+  "tests": 6,
+  "cli": {
+    "upstream": [
+      [
+        4.3048,
+        8.5839,
+        0.0,
+        0.0257
+      ],
+      [
+        4.3516,
+        8.6778,
+        0.0,
+        0.0255
+      ]
+    ],
+    "default": [
+      [
+        4.3048,
+        8.5839,
+        0.0,
+        0.0257
+      ],
+      [
+        4.3516,
+        8.6778,
+        0.0,
+        0.0255
+      ]
+    ],
+    "candidate": [
+      [
+        4.3048,
+        8.5839,
+        0.0,
+        0.0257
+      ],
+      [
+        4.3516,
+        8.6778,
+        0.0,
+        0.0255
+      ]
+    ],
+    "max_logged_difference": 0.0,
+    "max_saved_parameter_difference": 0.0,
+    "default_bitwise_equal": true,
+    "compared_tensors": 14,
+    "updates": 2
+  }
+}
