@@ -1,5 +1,5 @@
 {
-  "code_sha256": "03111e2013e0c4b5804fa2cd9e163937d5c394eb140796ae85bd12673fa8dae6",
+  "code_sha256": "9a93c5fdad04855878b51ecd4193019b8102471c0a2532382fcc1f99819815db",
   "reference_retrieval": "b3ed411cb8b39adbc358a09874fd038c4d425074",
   "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
   "official_weights": {
@@ -65,7 +65,7 @@
     "epochs": 3,
     "updates": 360,
     "batch_size": 10,
-    "length": 192,
+    "length": 208,
     "lr": 0.00012,
     "warmup_ratio": 0.05,
     "temperature": 1.5,
@@ -77,5 +77,9 @@
   "measurement": "Every final fit and both starting weights measured on the 180-row primary panel. Both passage orders and removal of all annotated sources, 48-token greedy cap. Structured answers require a completed JSON object with a string answer and distinct string sources. Exact citations require one complete minimal annotated support set with no extra IDs. Report correct answer with wrong evidence, invalid format, empty-source refusals, single-hop versus join and joint query/fact four-condition cases. Plain short answers give an answer reference. Record native model, tensors, batch ordering, tag, training state and input digests.",
   "transfer": "Rename every displayed and annotated source ID by A->B->C->A while keeping question, facts, order and values fixed. Evaluate the adapted teacher and all eight seed-73 student arms on the renamed panel. Report paired answer stability and cited-ID equivariance.",
   "primary": "Preregister answer-only strict changed-query pairs, independent of citation correctness, for cited vs wrong_source on the original panel. Support a gain only if at least two seeds improve by >=4/60 pairs, no seed regresses, and completed empty-source abstentions among 60 partial records fall by <=2 per seed. Apply same explicit rule separately for adapted-KD vs official-KD. Show all seeds/arms. Contrast vs critical CE, strict citation-plus-answer, fact swaps, direct source ablation, alias renaming and learning diagnostics are secondary.",
-  "limits": "Five synthetic fields, six held site families, one base Dense and one base MoE, one fixed schedule. The gold/foil construction uses annotated synthetic sources. Partial records retain a plausible competing value. The adapted teacher uses only training families and its final checkpoint is fixed before held scoring."
+  "limits": "Five synthetic fields, six held site families, one base Dense and one base MoE, one fixed schedule. The gold/foil construction uses annotated synthetic sources. Partial records retain a plausible competing value. The adapted teacher uses only training families and its final checkpoint is fixed before held scoring.",
+  "preflight_amendment": {
+    "initial_plan_sha256": "3576a2c0a750a0544e349caba0c5150838221061cc5258ddb277056892578f70",
+    "change": "Before any fit or held scoring, increase padded width from 192 to 208. The longest full cited training sequence is 207 tokens, and 284/2400 source-first renders exceed 192. All three dataset file hashes and planned endpoints stay identical."
+  }
 }
