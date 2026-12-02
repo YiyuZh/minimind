@@ -40,6 +40,10 @@ Forty-five held texts still have at least 16 real content tokens after a 339-tok
 
 In a follow-up, the 45 target continuations and most-recent context stayed fixed. Only the oldest body tokens after BOS were removed. With prompt lengths 331 and 335, the official model stopped within 16 steps on 1/45 and 45/45 respectively. With actual, unshortened 347-token document prefixes, all 45 terminated at total length 350. Supplying the **true** continuation after the 339-token prompt also made EOS the top choice on steps 11 and 12 for every document. Native generation with the KV cache disabled gave the same 45 fingerprints at that prompt for each of the five models tested. Longer prompts also produced completions beyond length 350. The observations characterize a position-dependent preference of these weights. The original training run is unavailable for establishing its cause. [Prompt-length, teacher-forcing and cache controls](stops.json)
 
+### Does the same effect persist in the official SFT checkpoints?
+
+The maintainer describes a 340-token pretraining window and a 2,048-token window in the full SFT run. We therefore replayed the identical unfinished raw documents, tokenizer and native generation settings with the official dense SFT model and MoE SFT teacher. On the 339-token prompt the number ending within 16 steps was **45/45 for pretrain, 2/45 for dense SFT and 6/45 for MoE SFT**. At 347 it was 45/45, 3/45 and 3/45. Each starts with BOS followed by document text. Attributing this difference to training length would require controlling for the different weights, data and learning objectives. [Maintainer's training-stage description](https://github.com/jingyaogong/minimind/issues/841#issuecomment-5566414060) · [Official-checkpoint comparison](official-stages.json)
+
 ## Corpus coverage and compatibility
 
 | Width | First-pass distinct content positions | After two rotation passes | Complete content coverage in this sample |
@@ -62,7 +66,8 @@ python "$EVIDENCE/pretrain_rotation_train.py" "$WORK" "$CANDIDATE" "$PARENT"
 python "$EVIDENCE/pretrain_rotation_score.py" "$WORK" "$CANDIDATE"
 python "$EVIDENCE/pretrain_rotation_context.py" "$WORK" "$CANDIDATE"
 python "$EVIDENCE/pretrain_rotation_stops.py" "$WORK" "$CANDIDATE"
+python "$EVIDENCE/pretrain_rotation_stages.py" "$WORK" "$CANDIDATE"
 python "$EVIDENCE/pretrain_rotation_coverage.py" "$WORK/validation-inputs/pretrain-sample.jsonl" "$CANDIDATE" "$WORK/results/pretrain-window-study/coverage.json"
 ```
 
-The document-level JSONL stores `[count, sum_nll, sum_eos_probability, correct_top1_count]` for each metric. Hashes identify the source documents and generated token sequences. The scorer reports token-weighted and document-weighted means separately. Training rows, held text, parameter files and optimizer checkpoints are generated or obtained locally.
+For the stage comparison also place `full_sft_768.pth` and `full_sft_768_moe.pth` from the official model repository in `WORK/weights`. Its script checks the published weight hashes. The document-level JSONL stores `[count, sum_nll, sum_eos_probability, correct_top1_count]` for each metric. Hashes identify the source documents and generated token sequences. The scorer reports token-weighted and document-weighted means separately. Training rows, held text, parameter files and optimizer checkpoints are generated or obtained locally. [Official weight files](https://huggingface.co/jingyaogong/minimind-3-pytorch/tree/edba70ec15e06bc4280fbb96ac3383d73a7eab91)
