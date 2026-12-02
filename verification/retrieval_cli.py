@@ -113,6 +113,17 @@ def main():
                         if axis == "candidate_scores": seen[key] = values
                         else: assert seen[key] == values
         assert len(seen) == 8
+        rows = {row["id"]:row for row in data["cases"]}
+        completed_pairs = repeated = refusals = 0
+        for group in data["query_candidate_scores"]:
+            per_mode = [[rows[rid]["runs"][mode] for rid in group["case_ids"]] for mode in ("ranked","reversed")]
+            if any(run["finish"]=="length" for seq in per_mode for run in seq): continue
+            completed_pairs += 1
+            refusals += all(r["abstained"] for seq in per_mode for r in seq)
+            repeated += all(a["answer"]==b["answer"] and bool(a["answer"]) and not a["abstained"] and not b["abstained"]
+                            for a,b in per_mode)
+        assert data["summary"]["changed_queries"]["repeated_answers"] == dict(
+            completed_pairs=completed_pairs,same_nonabstaining_answer=repeated,always_abstained=refusals)
         result["crossed_queries"][name] = dict(queries=2,facts=2,identical_row_order_scores=len(seen))
         report.unlink()
     print(json.dumps(result))
