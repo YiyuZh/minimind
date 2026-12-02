@@ -145,6 +145,26 @@ def main():
         result["cited_responses"][name] = dict(cases=len(data["cases"]),paired_denominator=grouped["eligible_pairs"],
                                                answers_and_sources_exact=grouped["answer_and_sources_exact"])
         report.unlink()
+    enough = {"id": "target", "question": "Which value is registered?", "answers": ["2"], "support_ids": ["record"],
+              "sufficiency_pair_id": "one-row", "passages": [{"id": "record", "text": "Target value 2."}]}
+    missing = dict(enough, id="neighbor", passages=[{"id": "other", "text": "Neighbor value 7."}])
+    equal_file = work/"equal-count.jsonl"
+    equal_file.write_text("\n".join(json.dumps(row) for row in (enough,missing))+"\n", encoding="utf8")
+    base_args[2] = str(equal_file)
+    result["matched_sufficiency"] = {}
+    for name, extra in (("native",native_args), ("transformers",["--load_from",str(hf)])):
+        completed = run(tree,[*extra,"--retrieval_citations"])
+        assert completed.returncode == 0, completed.stdout
+        data = json.loads(report.read_bytes())
+        paired = data["summary"]["sufficiency_pairs"]
+        counts = paired["by_passage_count"]["1"]
+        a, b = (row["runs"]["ranked"] for row in data["cases"])
+        assert paired["annotated_pairs"] == paired["eligible_pairs"] == counts["pairs"] == 1
+        assert counts["both_correct"] == int(a["exact_answer"] and b["abstained"])
+        assert counts["grounded_answer_and_empty_refusal"] == int(a["answer_and_sources_exact"] and b["empty_source_abstention"])
+        assert all(row["runs"]["ranked"] == row["runs"]["reversed"] for row in data["cases"])
+        result["matched_sufficiency"][name] = counts
+        report.unlink()
     print(json.dumps(result))
 
 
