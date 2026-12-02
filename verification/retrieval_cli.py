@@ -85,6 +85,36 @@ def main():
                         "first_input_tokens":data["cases"][0]["runs"]["ranked"]["input_tokens"]}
         report.unlink()
     assert result["native_chat"]["first_input_tokens"] > result["native"]["first_input_tokens"]
+    # Read the same two sources with a different question, then change the facts.
+    # Independent rows in the example keep their previous CLI regression above.
+    fixtures = [json.loads(line) for line in cases.read_text(encoding="utf8").splitlines()][:2]
+    crossed = []
+    for i, row in enumerate(fixtures):
+        crossed.extend([dict(row, query_pair_id=f"world-{i}"),
+                        dict(row, id=f"lake-{i}", pair_id="lake", query_pair_id=f"world-{i}",
+                             question="镜湖馆的取件柜编号是多少？", support_ids=["lake"], answers=[fixtures[1-i]["answers"][0]])])
+    paired = work/"crossed-queries.jsonl"
+    paired.write_text("\n".join(json.dumps(row,ensure_ascii=False) for row in crossed)+"\n", encoding="utf8")
+    base_args[2] = str(paired)
+    result["crossed_queries"] = {}
+    for name, extra in (("native",native_args), ("transformers",["--load_from",str(hf)])):
+        completed = run(tree,extra)
+        assert completed.returncode == 0, completed.stdout
+        data = json.loads(report.read_bytes())
+        assert data["summary"]["changed_queries"]["paired_orders"]["scored_pairs"] == 2
+        assert data["summary"]["paired_orders"]["scored_pairs"] == 2
+        seen = {}
+        for axis in ("candidate_scores","query_candidate_scores"):
+            for group in data[axis]:
+                for mode in ("ranked","reversed"):
+                    for rowid, world in zip(group["case_ids"],group[mode],strict=True):
+                        values = dict(zip(group["candidates"],world["scores"],strict=True))
+                        key = (rowid,mode)
+                        if axis == "candidate_scores": seen[key] = values
+                        else: assert seen[key] == values
+        assert len(seen) == 8
+        result["crossed_queries"][name] = dict(queries=2,facts=2,identical_row_order_scores=len(seen))
+        report.unlink()
     print(json.dumps(result))
 
 
