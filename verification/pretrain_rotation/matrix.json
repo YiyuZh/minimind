@@ -1,0 +1,539 @@
+{
+  "plan_sha256": "1a8798ff838d72de5577b3157125fa81ee183cceb0bf4686df865f9ed916d509",
+  "candidate": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+  "parent": "2d2c963c9b41c14f9a9d2173ba15800b9af7213e",
+  "runner_sha256": "2b5221412ae2551c95e6e0b68d62d2d0909dc74332e16c5f1dffcbe3a5262206",
+  "trials": {
+    "PP17": {
+      "arm": "PP",
+      "seed": 17,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "4a17dcdb15ddda1fc8c0266dd295fd607ad1a7576ac9d5616968c32cdbc9aa3c",
+          "file_sha256": "b57fab76656ea297ff99ae8c425d8d579aeedf594b5b99d2b23262f64458474e"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "0c9edac1de0975e431fe962b112baa82feb93bcd1c37e9e8be9fba69824f0b58",
+          "file_sha256": "b3b71d62aabe450d62c02a3ea6185225830ec5b4c395fbd686f25162a942ac45"
+        }
+      ],
+      "elapsed_seconds": 11.875,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2036215808,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "b0ce5bccef8ef47452f572085617ec10b3795d9ab38b8d25d40db914bbea2e31",
+          "input_and_labels_sha256": "0ebe70e77c1294413bd349cf970f3ecfe467edab5c959d38a4bb553cc5daf00a",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "72cc27ee1589216979dd7a0731735459a4af6da3f850fdfe3777200d0cf89cea",
+          "input_and_labels_sha256": "21e1651ea61cd8abde1b0f3be87260533a1d6d1114ca79be8f3fd2bb19ee339d",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "PT17": {
+      "arm": "PT",
+      "seed": 17,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "4a17dcdb15ddda1fc8c0266dd295fd607ad1a7576ac9d5616968c32cdbc9aa3c",
+          "file_sha256": "b57fab76656ea297ff99ae8c425d8d579aeedf594b5b99d2b23262f64458474e"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "6f57a33de1a99398b892936bb88385253104c15849f82de6c13fa83d6b8e6adb",
+          "file_sha256": "daf84fab0b340176cba0d61765ee8fef8e037a9cef3c0eaa68b840dc27e225f7"
+        }
+      ],
+      "elapsed_seconds": 12.031,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2035335168,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "b0ce5bccef8ef47452f572085617ec10b3795d9ab38b8d25d40db914bbea2e31",
+          "input_and_labels_sha256": "0ebe70e77c1294413bd349cf970f3ecfe467edab5c959d38a4bb553cc5daf00a",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "72cc27ee1589216979dd7a0731735459a4af6da3f850fdfe3777200d0cf89cea",
+          "input_and_labels_sha256": "fcbe87110be2d4d92b5316eaef37e407f741c55b0449d0feff6fd422d50f765d",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TT17": {
+      "arm": "TT",
+      "seed": 17,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "3893f391e5361bf0945fb636e8f0c5327f30dfd6d84b6e703a3ddedc3a45b304",
+          "file_sha256": "4044fb3ef64634c9a41962b0219383b45e27fc3d3f5125c54570a4da4063d120"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "4e566e07aacf3fc7915e9c98b47a9d0a97460b932c3e30d71aa35f52a97199c3",
+          "file_sha256": "29c187e8cdc9fa66e341d1d49856b3813f67f4740090100510741b9e1e2ea8a2"
+        }
+      ],
+      "elapsed_seconds": 11.953,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034585600,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "b0ce5bccef8ef47452f572085617ec10b3795d9ab38b8d25d40db914bbea2e31",
+          "input_and_labels_sha256": "f2214715de03a0febfa2dbbe4ac1ffd7ed01d52e8b1508d30786666172504178",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "72cc27ee1589216979dd7a0731735459a4af6da3f850fdfe3777200d0cf89cea",
+          "input_and_labels_sha256": "fcbe87110be2d4d92b5316eaef37e407f741c55b0449d0feff6fd422d50f765d",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TP17": {
+      "arm": "TP",
+      "seed": 17,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "3893f391e5361bf0945fb636e8f0c5327f30dfd6d84b6e703a3ddedc3a45b304",
+          "file_sha256": "4044fb3ef64634c9a41962b0219383b45e27fc3d3f5125c54570a4da4063d120"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "576ecf05a9910d301a0b5ece838eb645795b82799c5f0f21920684990eb2c733",
+          "file_sha256": "42560777fc90e7d659978136b25a62f8f72c928df620d0b3713c8ef66affa005"
+        }
+      ],
+      "elapsed_seconds": 11.969,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034511872,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "b0ce5bccef8ef47452f572085617ec10b3795d9ab38b8d25d40db914bbea2e31",
+          "input_and_labels_sha256": "f2214715de03a0febfa2dbbe4ac1ffd7ed01d52e8b1508d30786666172504178",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "72cc27ee1589216979dd7a0731735459a4af6da3f850fdfe3777200d0cf89cea",
+          "input_and_labels_sha256": "21e1651ea61cd8abde1b0f3be87260533a1d6d1114ca79be8f3fd2bb19ee339d",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "PP42": {
+      "arm": "PP",
+      "seed": 42,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "dc482c34fea07e9a3e1c836c4fdc331d17c28d59dd4a09fd0c329dc340c1c012",
+          "file_sha256": "554d7e2322e9241b6be392f58160b260eaa8474afb4b15cfddb225cae6f0106c"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "bcc671920d545121c884932dc4f5ec2a57090b11155641c8cc190a22d3d3aaa5",
+          "file_sha256": "8ae4815891428a83048318e0a11ce33720ceadb2647756ae9e2aead7ce30b54f"
+        }
+      ],
+      "elapsed_seconds": 12.063,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034618368,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "29eacef2472dd9da3582ccf5fe436c8b68ec27be3edb38853cad986b9e2ecd28",
+          "input_and_labels_sha256": "c03cae485de7706d8e749aba6bdf7abb9b905ccc52944e0c4d6ce4f60d866d91",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "e8424e22322e0eaf6e6ec0fcea9c4493c39424ecc685dc01e2497981c2d3c84c",
+          "input_and_labels_sha256": "696f0409ce612e5b7edf41ef67762b4e4ec9f1c1da07bb3da2ee7d8312a706e1",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "PT42": {
+      "arm": "PT",
+      "seed": 42,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "dc482c34fea07e9a3e1c836c4fdc331d17c28d59dd4a09fd0c329dc340c1c012",
+          "file_sha256": "554d7e2322e9241b6be392f58160b260eaa8474afb4b15cfddb225cae6f0106c"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "78a8e2a16cec2d86887c6d7a25c302be026d395a6915d7d5732d25865520725d",
+          "file_sha256": "ee97bdc7dd5272a7f2d8e1ca544502d06a186b314521a67bb1a85d47d3f6d2be"
+        }
+      ],
+      "elapsed_seconds": 12.125,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034483200,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "29eacef2472dd9da3582ccf5fe436c8b68ec27be3edb38853cad986b9e2ecd28",
+          "input_and_labels_sha256": "c03cae485de7706d8e749aba6bdf7abb9b905ccc52944e0c4d6ce4f60d866d91",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "e8424e22322e0eaf6e6ec0fcea9c4493c39424ecc685dc01e2497981c2d3c84c",
+          "input_and_labels_sha256": "cbc36aec22b6556146fafd216d759b4743ec02790d9445409d400f30187523ea",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TT42": {
+      "arm": "TT",
+      "seed": 42,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "460714044a42523b281614be7e71eedd8229432023befc1e5bee0e2d587665e0",
+          "file_sha256": "7b390176b4cbf12fe9c54729b59f8e2250b3fce2c8cbfc6ee800c9c8d17bcb2b"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "22718d5ae5a71795175f7965c77c8195e7e3b6eba708386ab07fac8b851d03fe",
+          "file_sha256": "1e6a768c5fb4ef3cd8abbd8ef2f822b71c5cae20c086871fecf70825400f5038"
+        }
+      ],
+      "elapsed_seconds": 12.235,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2033963008,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "29eacef2472dd9da3582ccf5fe436c8b68ec27be3edb38853cad986b9e2ecd28",
+          "input_and_labels_sha256": "eafcae0c3cf925c736723a2f37ab0c681b348da996c2d95ddb39f9533c5535d8",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "e8424e22322e0eaf6e6ec0fcea9c4493c39424ecc685dc01e2497981c2d3c84c",
+          "input_and_labels_sha256": "cbc36aec22b6556146fafd216d759b4743ec02790d9445409d400f30187523ea",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TP42": {
+      "arm": "TP",
+      "seed": 42,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "460714044a42523b281614be7e71eedd8229432023befc1e5bee0e2d587665e0",
+          "file_sha256": "7b390176b4cbf12fe9c54729b59f8e2250b3fce2c8cbfc6ee800c9c8d17bcb2b"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "da3493775f43843ee253b5b50dcaa91efd183b58998efa88548b070cce1ec417",
+          "file_sha256": "f6f31d7f90fab1e9f0a556fdb1a1fd6f81b9d37a4c93c21c0f91d08c6585b85e"
+        }
+      ],
+      "elapsed_seconds": 11.891,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034016256,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "29eacef2472dd9da3582ccf5fe436c8b68ec27be3edb38853cad986b9e2ecd28",
+          "input_and_labels_sha256": "eafcae0c3cf925c736723a2f37ab0c681b348da996c2d95ddb39f9533c5535d8",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "e8424e22322e0eaf6e6ec0fcea9c4493c39424ecc685dc01e2497981c2d3c84c",
+          "input_and_labels_sha256": "696f0409ce612e5b7edf41ef67762b4e4ec9f1c1da07bb3da2ee7d8312a706e1",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "PP73": {
+      "arm": "PP",
+      "seed": 73,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "bc7af87bdf9e962bcaddffb5e04a7591b38d7e9f121015a40c656eb79ba8be4e",
+          "file_sha256": "ebbe365393cb9bc8dd4607e9831ff2a6c48227c92e97b27523b0d7e58b019d5e"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "9f94c3ed1acf8640642add1603e12bc66abec2b429f0d6ab007ece8702ce301e",
+          "file_sha256": "019f529fda7e5d7d5fb5b253f70d52c4fde5f93885cfe7aad6217a118fa8877b"
+        }
+      ],
+      "elapsed_seconds": 12.031,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2033942528,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "85b89c500f1fe3933a5ca4f7d76b7c51036e66542d7016ef87572dbbdfad653d",
+          "input_and_labels_sha256": "dd2903b5d952bfe7750cfe684f7801b50cc42b69b6dd13af0ac6715a824ebb07",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "49e73fecadd1bbd50ef15459d60790e11d4a1d240a8e311a6304769d5378c4ee",
+          "input_and_labels_sha256": "afd0db6260f40c21bb4714f467b3237fd2a9118e701b02b071e0be5f5e094f3c",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "PT73": {
+      "arm": "PT",
+      "seed": 73,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "right",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "bc7af87bdf9e962bcaddffb5e04a7591b38d7e9f121015a40c656eb79ba8be4e",
+          "file_sha256": "ebbe365393cb9bc8dd4607e9831ff2a6c48227c92e97b27523b0d7e58b019d5e"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "344e6dbf2bcc8543cf6d37cf791b52dedeb8fd5a3325676f779ff3cb425250a4",
+          "file_sha256": "16d48b47cfe6ae4574fa889af94c525c2dae3bd364e49082e417d589beb18bce"
+        }
+      ],
+      "elapsed_seconds": 11.671,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2033774592,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "85b89c500f1fe3933a5ca4f7d76b7c51036e66542d7016ef87572dbbdfad653d",
+          "input_and_labels_sha256": "dd2903b5d952bfe7750cfe684f7801b50cc42b69b6dd13af0ac6715a824ebb07",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "49e73fecadd1bbd50ef15459d60790e11d4a1d240a8e311a6304769d5378c4ee",
+          "input_and_labels_sha256": "f761e45e5e268bde973d1f3f3f31310a4e1a7b576f2a979afdee37c3bfd1f447",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TT73": {
+      "arm": "TT",
+      "seed": 73,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "6fca7584c9ab5e6cecebbc51969ebc08ee26c3e50be3fa3ea6c5e6b179e2e63a",
+          "file_sha256": "f7a3fc2b80327d3c4234c2ca270b7169bb80481a3758fe150feffa6a56e9ac9f"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "7fcfab17cfff69630ea9025039cb9984eca0d195237d65bb104ce481099e806a",
+          "file_sha256": "6a9edc8aec04276532cb10699885241b78aeb90df0d91514d7ccd24f33771785"
+        }
+      ],
+      "elapsed_seconds": 12.032,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034499584,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "85b89c500f1fe3933a5ca4f7d76b7c51036e66542d7016ef87572dbbdfad653d",
+          "input_and_labels_sha256": "72204363b49b49f87ee89d2efe2ae14678390f524ec7896a5f0b24f5cd01281f",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "49e73fecadd1bbd50ef15459d60790e11d4a1d240a8e311a6304769d5378c4ee",
+          "input_and_labels_sha256": "f761e45e5e268bde973d1f3f3f31310a4e1a7b576f2a979afdee37c3bfd1f447",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        }
+      ]
+    },
+    "TP73": {
+      "arm": "TP",
+      "seed": 73,
+      "phase": "full",
+      "source": "ec67b62280f9c908a656b2ef0d8b5f81b6fe86f5",
+      "config_truncation_side": "left",
+      "rotate_windows": true,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "6fca7584c9ab5e6cecebbc51969ebc08ee26c3e50be3fa3ea6c5e6b179e2e63a",
+          "file_sha256": "f7a3fc2b80327d3c4234c2ca270b7169bb80481a3758fe150feffa6a56e9ac9f"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "8abe6948ff34b96644ada55e1e502cfecb309ab7bfed5bcee6d8614a25089e40",
+          "file_sha256": "6952a4f90d13a85196cfffcce77d090da55e1475a880e98066018fefd4119dad"
+        }
+      ],
+      "elapsed_seconds": 12.531,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034704384,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "85b89c500f1fe3933a5ca4f7d76b7c51036e66542d7016ef87572dbbdfad653d",
+          "input_and_labels_sha256": "72204363b49b49f87ee89d2efe2ae14678390f524ec7896a5f0b24f5cd01281f",
+          "supervised_targets": 57097,
+          "eos_targets": 320
+        },
+        {
+          "documents": 320,
+          "order_sha256": "49e73fecadd1bbd50ef15459d60790e11d4a1d240a8e311a6304769d5378c4ee",
+          "input_and_labels_sha256": "afd0db6260f40c21bb4714f467b3237fd2a9118e701b02b071e0be5f5e094f3c",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    },
+    "parentPP42": {
+      "arm": "PP",
+      "seed": 42,
+      "phase": "full",
+      "source": "2d2c963c9b41c14f9a9d2173ba15800b9af7213e",
+      "config_truncation_side": "right",
+      "rotate_windows": false,
+      "snapshots": [
+        {
+          "epoch": 0,
+          "tensor_sha256": "dc482c34fea07e9a3e1c836c4fdc331d17c28d59dd4a09fd0c329dc340c1c012",
+          "file_sha256": "554d7e2322e9241b6be392f58160b260eaa8474afb4b15cfddb225cae6f0106c"
+        },
+        {
+          "epoch": 1,
+          "tensor_sha256": "bcc671920d545121c884932dc4f5ec2a57090b11155641c8cc190a22d3d3aaa5",
+          "file_sha256": "8ae4815891428a83048318e0a11ce33720ceadb2647756ae9e2aead7ce30b54f"
+        }
+      ],
+      "elapsed_seconds": 12.344,
+      "peak_cuda_allocated": 2361019904,
+      "peak_cuda_reserved": 2654994432,
+      "peak_process_rss": 2034200576,
+      "epochs": [
+        {
+          "documents": 320,
+          "order_sha256": "29eacef2472dd9da3582ccf5fe436c8b68ec27be3edb38853cad986b9e2ecd28",
+          "input_and_labels_sha256": "c03cae485de7706d8e749aba6bdf7abb9b905ccc52944e0c4d6ce4f60d866d91",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        },
+        {
+          "documents": 320,
+          "order_sha256": "e8424e22322e0eaf6e6ec0fcea9c4493c39424ecc685dc01e2497981c2d3c84c",
+          "input_and_labels_sha256": "696f0409ce612e5b7edf41ef67762b4e4ec9f1c1da07bb3da2ee7d8312a706e1",
+          "supervised_targets": 57097,
+          "eos_targets": 273
+        }
+      ]
+    }
+  },
+  "resume": {
+    "arm": "PT",
+    "seed": 42,
+    "epoch_index": 1,
+    "completed_batches_in_epoch": 20,
+    "remaining_batches": 20,
+    "all_input_and_label_hashes_equal": true,
+    "final_tensor_sha256": "78a8e2a16cec2d86887c6d7a25c302be026d395a6915d7d5732d25865520725d"
+  },
+  "parent_default_both_epochs_equal": true,
+  "first_epoch_matched_pairs_all_seeds": true
+}

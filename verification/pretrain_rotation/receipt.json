@@ -1,0 +1,61 @@
+{
+  "checked_utc": "2026-12-02T03:19:46.763563+00:00",
+  "os": "Windows",
+  "python": "3.12.10",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.6",
+    "datasets": "3.6.0"
+  },
+  "system_available_gib": 18.6,
+  "workload_processes": 0,
+  "source_lf_sha256": {
+    "candidate": {
+      "dataset/lm_dataset.py": "d2a0986eab3ee3b36089b1b2de094faa0116ecd9987558a062cff3ce7dc60c7d",
+      "trainer/train_pretrain.py": "6f2426a523fb68e8ba8f6340219be024def963fbc242292c27953bfa4a0a9e2c",
+      "trainer/trainer_utils.py": "098690fa8e1fd2925815962376cfb80b7f46aea887a7f466c478ea72884576e2",
+      "model/model_minimind.py": "333fd29bf3b25009542fad58a304b00a214fbadc0a379b669e1130e68d1cae53",
+      "model/tokenizer.json": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+      "model/tokenizer_config.json": "d7cd6a60c9f191c4f9ffec69b2eb289ad2f960366724f328b681ae1e46e4c110"
+    },
+    "parent": {
+      "dataset/lm_dataset.py": "e5390bfa745f9cdbbf8b1e006bc46468e774a1dfc0f0bd296056a11a86dfeda6",
+      "trainer/train_pretrain.py": "7c823d79cf3c728913715cf727fd458c3b8878fa3c9a1567dc3403f872edc3aa",
+      "trainer/trainer_utils.py": "098690fa8e1fd2925815962376cfb80b7f46aea887a7f466c478ea72884576e2",
+      "model/model_minimind.py": "333fd29bf3b25009542fad58a304b00a214fbadc0a379b669e1130e68d1cae53",
+      "model/tokenizer.json": "71f32c68cf63a15355a8fc171b7594b3d41870fe0ddb54fc6aefa55f73a4a668",
+      "model/tokenizer_config.json": "d7cd6a60c9f191c4f9ffec69b2eb289ad2f960366724f328b681ae1e46e4c110"
+    }
+  },
+  "artifacts": {
+    "inputs/plan.json": "1a8798ff838d72de5577b3157125fa81ee183cceb0bf4686df865f9ed916d509",
+    "matrix.json": "19294937306844cfa271ec2a132764f878f8180e9099676963799f6137500316",
+    "outcomes.json": "92078e8f2ca6781be60115fbf7528c94f43a969413a964a3412522573b3e45fe",
+    "context.json": "f268b7d18f52a819a866b4bf837b6323e1272ac805cce8ef797f26ca37a48c7b",
+    "stops.json": "2d0fb9d477c3439571901cbf93ca4760133115aec5e0b1a59f86776b104f5f2d",
+    "held-documents.jsonl": "0ce4a7a415be96ca38d1dace64253749883267f1edfdd918a810dee6855b61d1",
+    "coverage.json": "3b6f1312efa7cf7d491cc52b1a184336370a8bf5ad73f358e57e84ba839bd235",
+    "windows-cli.json": "d79f4b796329f2b2e513091cd48d789b179ee4fc4b0ee11b7c57b831c097f03f",
+    "unit/summary.json": "62445192f7acf08a75e591af9f25b94fcc06fe5f3c3b45cbcce7fee3174c3fc0"
+  },
+  "final_checkpoint_files": {
+    "PP17": "b3b71d62aabe450d62c02a3ea6185225830ec5b4c395fbd686f25162a942ac45",
+    "PT17": "daf84fab0b340176cba0d61765ee8fef8e037a9cef3c0eaa68b840dc27e225f7",
+    "TT17": "29c187e8cdc9fa66e341d1d49856b3813f67f4740090100510741b9e1e2ea8a2",
+    "TP17": "42560777fc90e7d659978136b25a62f8f72c928df620d0b3713c8ef66affa005",
+    "PP42": "8ae4815891428a83048318e0a11ce33720ceadb2647756ae9e2aead7ce30b54f",
+    "PT42": "ee97bdc7dd5272a7f2d8e1ca544502d06a186b314521a67bb1a85d47d3f6d2be",
+    "TT42": "1e6a768c5fb4ef3cd8abbd8ef2f822b71c5cae20c086871fecf70825400f5038",
+    "TP42": "f6f31d7f90fab1e9f0a556fdb1a1fd6f81b9d37a4c93c21c0f91d08c6585b85e",
+    "PP73": "019f529fda7e5d7d5fb5b253f70d52c4fde5f93885cfe7aad6217a118fa8877b",
+    "PT73": "16d48b47cfe6ae4574fa889af94c525c2dae3bd364e49082e417d589beb18bce",
+    "TT73": "6a9edc8aec04276532cb10699885241b78aeb90df0d91514d7ccd24f33771785",
+    "TP73": "6952a4f90d13a85196cfffcce77d090da55e1475a880e98066018fefd4119dad",
+    "parentPP42": "8ae4815891428a83048318e0a11ce33720ceadb2647756ae9e2aead7ce30b54f",
+    "resumePT42": "ee97bdc7dd5272a7f2d8e1ca544502d06a186b314521a67bb1a85d47d3f6d2be"
+  },
+  "official_sha256": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "cuda": "12.4",
+  "disk_available_gib": 37.01
+}

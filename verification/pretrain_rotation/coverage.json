@@ -1,0 +1,113 @@
+{
+  "sample_sha256": "ab8f794b49f9a542784f831bf39b398e4ef89c71f590ecd446ae7767e78f7acd",
+  "documents": 5661,
+  "widths": {
+    "340": {
+      "cycle_lengths": {
+        "1": 4733,
+        "2": 845,
+        "3": 49,
+        "4": 28,
+        "5": 6
+      },
+      "right": [
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1026037,
+          "natural_eos_seen_through_epoch": 4733,
+          "documents_still_missing_content": 924
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1133505,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 83
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1152377,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 34
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1158963,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 6
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1159430,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 0
+        }
+      ],
+      "left": [
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1025109,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 928
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1133505,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 83
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1152377,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 34
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1158963,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 6
+        },
+        {
+          "supervised_targets_this_epoch": 1030770,
+          "distinct_content_through_epoch": 1159430,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 0
+        }
+      ]
+    },
+    "768": {
+      "cycle_lengths": {
+        "1": 5593,
+        "2": 68
+      },
+      "right": [
+        {
+          "supervised_targets_this_epoch": 1145687,
+          "distinct_content_through_epoch": 1140094,
+          "natural_eos_seen_through_epoch": 5593,
+          "documents_still_missing_content": 68
+        },
+        {
+          "supervised_targets_this_epoch": 1145687,
+          "distinct_content_through_epoch": 1159430,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 0
+        }
+      ],
+      "left": [
+        {
+          "supervised_targets_this_epoch": 1145687,
+          "distinct_content_through_epoch": 1140026,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 68
+        },
+        {
+          "supervised_targets_this_epoch": 1145687,
+          "distinct_content_through_epoch": 1159430,
+          "natural_eos_seen_through_epoch": 5661,
+          "documents_still_missing_content": 0
+        }
+      ]
+    }
+  }
+}

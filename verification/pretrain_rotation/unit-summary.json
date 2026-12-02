@@ -1,0 +1,28 @@
+{
+  "parent": {
+    "exit": 1,
+    "tests": [
+      "test_fixed_crop_and_restored_epoch_are_independent_of_read_order (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_fixed_crop_and_restored_epoch_are_independent_of_read_order) ... ",
+      "test_invalid_window_cannot_provide_a_next_token_target (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_invalid_window_cannot_provide_a_next_token_target) ... ok",
+      "test_prefix_preserves_the_real_next_token_at_a_cut (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_prefix_preserves_the_real_next_token_at_a_cut) ... ok",
+      "test_rotation_covers_every_true_next_token_and_repeats_the_cycle (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_rotation_covers_every_true_next_token_and_repeats_the_cycle) ... ERROR",
+      "test_suffix_preserves_the_real_preceding_token_at_a_cut (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_suffix_preserves_the_real_preceding_token_at_a_cut) ... ok",
+      "TypeError: PretrainDataset.__init__() got an unexpected keyword argument 'rotate_windows'",
+      "TypeError: PretrainDataset.__init__() got an unexpected keyword argument 'rotate_windows'",
+      "Ran 5 tests in 0.246s",
+      "FAILED (errors=2)"
+    ]
+  },
+  "candidate": {
+    "exit": 0,
+    "tests": [
+      "test_fixed_crop_and_restored_epoch_are_independent_of_read_order (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_fixed_crop_and_restored_epoch_are_independent_of_read_order) ... ",
+      "test_invalid_window_cannot_provide_a_next_token_target (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_invalid_window_cannot_provide_a_next_token_target) ... ok",
+      "test_prefix_preserves_the_real_next_token_at_a_cut (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_prefix_preserves_the_real_next_token_at_a_cut) ... ok",
+      "test_rotation_covers_every_true_next_token_and_repeats_the_cycle (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_rotation_covers_every_true_next_token_and_repeats_the_cycle) ... ok",
+      "test_suffix_preserves_the_real_preceding_token_at_a_cut (test_pretrain_document_boundaries.PretrainDocumentBoundaryTests.test_suffix_preserves_the_real_preceding_token_at_a_cut) ... ok",
+      "Ran 5 tests in 0.284s",
+      "OK"
+    ]
+  }
+}

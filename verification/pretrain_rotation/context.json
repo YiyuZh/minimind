@@ -1,0 +1,2179 @@
+{
+  "outcomes_sha256": "92078e8f2ca6781be60115fbf7528c94f43a969413a964a3412522573b3e45fe",
+  "script_sha256": "3945ad0f0270b23231b15b27186ce75f5b70c0c9d6196c33f17211d461416c6d",
+  "full_context_max_document_tokens_including_markers": 1463,
+  "models": {
+    "official": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.815562829512646,
+          "document_mean_nll": 1.7929819312395372,
+          "eos_probability": 0.006331151575245128,
+          "top1_fraction": 0.5932181199266824
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8126733107842208,
+          "document_mean_nll": 1.7874651910080457,
+          "eos_probability": 0.007944811104486369,
+          "top1_fraction": 0.5940030298281356
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.8693027254189645,
+          "document_mean_nll": 1.8148875590248963,
+          "eos_probability": 0.012020148799322505,
+          "top1_fraction": 0.5812648758925536
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7165513411824709,
+          "document_mean_nll": 1.713395263634956,
+          "eos_probability": 0.002400697005870929,
+          "top1_fraction": 0.6065975893423556
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.9679088801601767,
+          "document_mean_nll": 2.202776450125184,
+          "eos_probability": 0.016898473959602964,
+          "top1_fraction": 0.5736630011611229
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.7166455583277032,
+          "document_mean_nll": 1.7166455583277032,
+          "eos_probability": 7.238733424926383e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7784657897753581,
+          "document_mean_nll": 0.7784657897753581,
+          "eos_probability": 0.612992204609327,
+          "top1_fraction": 0.875
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.573925786518885,
+          "document_mean_nll": 1.573925786518885,
+          "eos_probability": 0.0013786943051060801,
+          "top1_fraction": 0.6373697916666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.937212721206188,
+          "document_mean_nll": 1.937212721206188,
+          "eos_probability": 0.017866343297128117,
+          "top1_fraction": 0.580078125
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.5479074934895228,
+          "document_mean_nll": 0.5479074934895228,
+          "eos_probability": 0.6867652805522084,
+          "top1_fraction": 0.9375
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.656355853070208,
+          "document_mean_nll": 1.7218824077000965,
+          "eos_probability": 0.0015423834551196469,
+          "top1_fraction": 0.6138779785284105
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.6537872596966219,
+          "document_mean_nll": 1.7164719208524044,
+          "eos_probability": 0.0031623612902145336,
+          "top1_fraction": 0.6145588465757719
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.4973338887384096,
+          "document_mean_nll": 1.41308894796224,
+          "eos_probability": 0.002551719455797365,
+          "top1_fraction": 0.6254675280516832
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.716551293857829,
+          "document_mean_nll": 1.7133952292510095,
+          "eos_probability": 0.0024006969723752046,
+          "top1_fraction": 0.6065975893423556
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.5524242662028895,
+          "document_mean_nll": 1.6644537030948505,
+          "eos_probability": 0.004392437978645033,
+          "top1_fraction": 0.627416160098354
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.7166448952696858,
+          "document_mean_nll": 1.7166448952696858,
+          "eos_probability": 7.238726444676671e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.716029923044213,
+          "document_mean_nll": 0.716029923044213,
+          "eos_probability": 0.6084543070755899,
+          "top1_fraction": 0.8333333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.573925817258001,
+          "document_mean_nll": 1.573925817258001,
+          "eos_probability": 0.0013786928987766685,
+          "top1_fraction": 0.6373697916666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.5935885554926426,
+          "document_mean_nll": 1.5935885554926426,
+          "eos_probability": 0.0051515346376703654,
+          "top1_fraction": 0.62109375
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.5479074934895228,
+          "document_mean_nll": 0.5479074934895228,
+          "eos_probability": 0.6867652805522084,
+          "top1_fraction": 0.9375
+        }
+      }
+    },
+    "PP17": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8672383606176144,
+          "document_mean_nll": 1.8494706869474877,
+          "eos_probability": 0.006215142892513335,
+          "top1_fraction": 0.5844723749672689
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8644669044688083,
+          "document_mean_nll": 1.844049644459397,
+          "eos_probability": 0.007778380983539716,
+          "top1_fraction": 0.5849919030454996
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9020728404570524,
+          "document_mean_nll": 1.8791552247472996,
+          "eos_probability": 0.01205387013689932,
+          "top1_fraction": 0.5691941516490989
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7751837672918753,
+          "document_mean_nll": 1.7694734316660645,
+          "eos_probability": 0.0022520691072258287,
+          "top1_fraction": 0.5961091139775851
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.008657859905498,
+          "document_mean_nll": 2.2934859542919868,
+          "eos_probability": 0.016703293511061187,
+          "top1_fraction": 0.5670377706440817
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.794908435391335,
+          "document_mean_nll": 1.794908435391335,
+          "eos_probability": 2.4347008212623664e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9161319161021311,
+          "document_mean_nll": 0.9161319161021311,
+          "eos_probability": 0.5820524047400492,
+          "top1_fraction": 0.7708333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6233560897547437,
+          "document_mean_nll": 1.6233560897547437,
+          "eos_probability": 0.001050505867892747,
+          "top1_fraction": 0.6334635416666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.977045976615548,
+          "document_mean_nll": 1.977045976615548,
+          "eos_probability": 0.018274499529270315,
+          "top1_fraction": 0.57421875
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6077620944415685,
+          "document_mean_nll": 0.6077620944415685,
+          "eos_probability": 0.6772556633998951,
+          "top1_fraction": 0.8125
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7107586962243875,
+          "document_mean_nll": 1.7777544611494365,
+          "eos_probability": 0.0013565107959348738,
+          "top1_fraction": 0.603770620581304
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7084555393773613,
+          "document_mean_nll": 1.772586179931708,
+          "eos_probability": 0.002917512029521574,
+          "top1_fraction": 0.6042156401817896
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5375232393412646,
+          "document_mean_nll": 1.4547870613107203,
+          "eos_probability": 0.0022332023837621,
+          "top1_fraction": 0.6190071404284258
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7751837258138539,
+          "document_mean_nll": 1.769473401530008,
+          "eos_probability": 0.002252068902047651,
+          "top1_fraction": 0.5961091139775851
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.600690498171783,
+          "document_mean_nll": 1.7307364433804755,
+          "eos_probability": 0.003992192908499849,
+          "top1_fraction": 0.6173075609589509
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.7949087959683918,
+          "document_mean_nll": 1.7949087959683918,
+          "eos_probability": 2.4347009069658012e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9766998178978005,
+          "document_mean_nll": 0.9766998178978005,
+          "eos_probability": 0.5705509671315667,
+          "top1_fraction": 0.75
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6233560873495898,
+          "document_mean_nll": 1.6233560873495898,
+          "eos_probability": 0.0010505063951743389,
+          "top1_fraction": 0.6334635416666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6412480508695235,
+          "document_mean_nll": 1.6412480508695235,
+          "eos_probability": 0.00479667134963463,
+          "top1_fraction": 0.6087239583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6077620944415685,
+          "document_mean_nll": 0.6077620944415685,
+          "eos_probability": 0.6772556633998951,
+          "top1_fraction": 0.8125
+        }
+      }
+    },
+    "PT17": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.873317458533925,
+          "document_mean_nll": 1.8554560286079198,
+          "eos_probability": 0.005823872930287723,
+          "top1_fraction": 0.580675569520817
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8714610555953333,
+          "document_mean_nll": 1.8518447746802063,
+          "eos_probability": 0.0071282572355717095,
+          "top1_fraction": 0.5810479026275923
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9148988153095599,
+          "document_mean_nll": 1.8836898707629302,
+          "eos_probability": 0.01218578043533833,
+          "top1_fraction": 0.5691941516490989
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.787268744664314,
+          "document_mean_nll": 1.7816505953072408,
+          "eos_probability": 0.002029242034537285,
+          "top1_fraction": 0.5924719813914147
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.0074304014025843,
+          "document_mean_nll": 2.271577220682404,
+          "eos_probability": 0.01536309190727849,
+          "top1_fraction": 0.5625981831842087
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8796526567533267,
+          "document_mean_nll": 1.8796526567533267,
+          "eos_probability": 1.1653747906116157e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.4805583424992317,
+          "document_mean_nll": 1.4805583424992317,
+          "eos_probability": 0.433237870776793,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6442243137142734,
+          "document_mean_nll": 1.6442243137142734,
+          "eos_probability": 0.0010002087969631674,
+          "top1_fraction": 0.6263020833333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.981101374428753,
+          "document_mean_nll": 1.981101374428753,
+          "eos_probability": 0.016813100060753008,
+          "top1_fraction": 0.5709635416666666
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7853631806744185,
+          "document_mean_nll": 0.7853631806744185,
+          "eos_probability": 0.618819406585923,
+          "top1_fraction": 0.8125
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.725120786979653,
+          "document_mean_nll": 1.788539171157293,
+          "eos_probability": 0.0012267949238486144,
+          "top1_fraction": 0.6007593610892904
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.723140105828482,
+          "document_mean_nll": 1.784700733232594,
+          "eos_probability": 0.0026182834433336705,
+          "top1_fraction": 0.6012119312542443
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5541485967377078,
+          "document_mean_nll": 1.4681111810589191,
+          "eos_probability": 0.002494831390791362,
+          "top1_fraction": 0.6162869772186331
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7872687657039257,
+          "document_mean_nll": 1.7816506105936722,
+          "eos_probability": 0.0020292416290705363,
+          "top1_fraction": 0.5924719813914147
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6195732618454983,
+          "document_mean_nll": 1.7537661576913923,
+          "eos_probability": 0.0035695773234137055,
+          "top1_fraction": 0.6153268219383922
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8796526745066633,
+          "document_mean_nll": 1.8796526745066633,
+          "eos_probability": 1.1653753199707244e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.0850375900821139,
+          "document_mean_nll": 1.0850375900821139,
+          "eos_probability": 0.49352021361604176,
+          "top1_fraction": 0.75
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6442241441850294,
+          "document_mean_nll": 1.6442241441850294,
+          "eos_probability": 0.0010002073819137417,
+          "top1_fraction": 0.6263020833333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6432613100664348,
+          "document_mean_nll": 1.6432613100664348,
+          "eos_probability": 0.0022931724598531985,
+          "top1_fraction": 0.6145833333333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7853631806744185,
+          "document_mean_nll": 0.7853631806744185,
+          "eos_probability": 0.618819406585923,
+          "top1_fraction": 0.8125
+        }
+      }
+    },
+    "TT17": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8996234774199137,
+          "document_mean_nll": 1.8656997721215367,
+          "eos_probability": 0.006134951273139963,
+          "top1_fraction": 0.572663000785546
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.896651730717305,
+          "document_mean_nll": 1.8607101668582182,
+          "eos_probability": 0.007723391325871239,
+          "top1_fraction": 0.5734210938724338
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9731191906741832,
+          "document_mean_nll": 1.9139319295190493,
+          "eos_probability": 0.013196580033027176,
+          "top1_fraction": 0.5537232233934036
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.794284177719319,
+          "document_mean_nll": 1.7854199172279133,
+          "eos_probability": 0.0022322567324329144,
+          "top1_fraction": 0.5890463100021146
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.061973825563106,
+          "document_mean_nll": 2.286727957123524,
+          "eos_probability": 0.016591493058119664,
+          "top1_fraction": 0.5481865992760058
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8714936740387504,
+          "document_mean_nll": 1.8714936740387504,
+          "eos_probability": 9.495974955323784e-07,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7834739797005265,
+          "document_mean_nll": 0.7834739797005265,
+          "eos_probability": 0.6174158120766151,
+          "top1_fraction": 0.8958333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6697031585871576,
+          "document_mean_nll": 1.6697031585871576,
+          "eos_probability": 0.0010408004101675182,
+          "top1_fraction": 0.609375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 2.035511787679819,
+          "document_mean_nll": 2.035511787679819,
+          "eos_probability": 0.01749805300111867,
+          "top1_fraction": 0.5631510416666666
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6454335114710071,
+          "document_mean_nll": 0.6454335114710071,
+          "eos_probability": 0.6618335875294482,
+          "top1_fraction": 0.8541666666666666
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7349340654039758,
+          "document_mean_nll": 1.793108698551898,
+          "eos_probability": 0.0013759444070078214,
+          "top1_fraction": 0.5965435978004713
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7324124135961565,
+          "document_mean_nll": 1.7882636091699018,
+          "eos_probability": 0.002969216368900496,
+          "top1_fraction": 0.5971895732121402
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5656120038539536,
+          "document_mean_nll": 1.4687200471236355,
+          "eos_probability": 0.0027247186271074702,
+          "top1_fraction": 0.6132267936076164
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7942841699640364,
+          "document_mean_nll": 1.7854199115932754,
+          "eos_probability": 0.0022322566104052838,
+          "top1_fraction": 0.5890463100021146
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6324904356357364,
+          "document_mean_nll": 1.76549059120072,
+          "eos_probability": 0.004159395556771494,
+          "top1_fraction": 0.6103408237142272
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8714942329002042,
+          "document_mean_nll": 1.8714942329002042,
+          "eos_probability": 9.495953646479338e-07,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.813102096125173,
+          "document_mean_nll": 0.813102096125173,
+          "eos_probability": 0.6117518498892119,
+          "top1_fraction": 0.8541666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.669703086644516,
+          "document_mean_nll": 1.669703086644516,
+          "eos_probability": 0.001040800220318365,
+          "top1_fraction": 0.609375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6568811978509734,
+          "document_mean_nll": 1.6568811978509734,
+          "eos_probability": 0.0025979606760377686,
+          "top1_fraction": 0.615234375
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6454335114710071,
+          "document_mean_nll": 0.6454335114710071,
+          "eos_probability": 0.6618335875294482,
+          "top1_fraction": 0.8541666666666666
+        }
+      }
+    },
+    "TP17": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.870733608154721,
+          "document_mean_nll": 1.8473334006320368,
+          "eos_probability": 0.005843457690342693,
+          "top1_fraction": 0.5785545954438335
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.867917074457148,
+          "document_mean_nll": 1.8423690459725952,
+          "eos_probability": 0.007406146133104755,
+          "top1_fraction": 0.579324034895262
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9237342351925562,
+          "document_mean_nll": 1.8713538815999853,
+          "eos_probability": 0.012282227882623238,
+          "top1_fraction": 0.5640938456307378
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7765214095754784,
+          "document_mean_nll": 1.7706045842822942,
+          "eos_probability": 0.0022079238973302805,
+          "top1_fraction": 0.5927257348276591
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.0155197311149635,
+          "document_mean_nll": 2.253321656815882,
+          "eos_probability": 0.015801198709082316,
+          "top1_fraction": 0.5576804863055802
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8500874722897909,
+          "document_mean_nll": 1.8500874722897909,
+          "eos_probability": 8.974496176057263e-07,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8564980351390356,
+          "document_mean_nll": 0.8564980351390356,
+          "eos_probability": 0.5931827345239071,
+          "top1_fraction": 0.9166666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6392590978079749,
+          "document_mean_nll": 1.6392590978079749,
+          "eos_probability": 0.000932193025767753,
+          "top1_fraction": 0.6119791666666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9908457777878288,
+          "document_mean_nll": 1.9908457777878288,
+          "eos_probability": 0.017015510118177063,
+          "top1_fraction": 0.5696614583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6384314906439007,
+          "document_mean_nll": 0.6384314906439007,
+          "eos_probability": 0.6649435500148684,
+          "top1_fraction": 0.8541666666666666
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7139328686047655,
+          "document_mean_nll": 1.7777009466260234,
+          "eos_probability": 0.0012454900864721054,
+          "top1_fraction": 0.600916470280178
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7115724145135696,
+          "document_mean_nll": 1.77290738279913,
+          "eos_probability": 0.0028081723397118258,
+          "top1_fraction": 0.6014731233349004
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5404477648625245,
+          "document_mean_nll": 1.444671740607332,
+          "eos_probability": 0.0023335009519498216,
+          "top1_fraction": 0.6196871812308739
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7765214061273567,
+          "document_mean_nll": 1.7706045817770448,
+          "eos_probability": 0.0022079240117013205,
+          "top1_fraction": 0.5927257348276591
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6066807468195599,
+          "document_mean_nll": 1.7400303403702375,
+          "eos_probability": 0.003777564574928573,
+          "top1_fraction": 0.6156000273205382
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8500874154209062,
+          "document_mean_nll": 1.8500874154209062,
+          "eos_probability": 8.974483447048154e-07,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9066770520754895,
+          "document_mean_nll": 0.9066770520754895,
+          "eos_probability": 0.5839818623984078,
+          "top1_fraction": 0.7916666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.639259092568679,
+          "document_mean_nll": 1.639259092568679,
+          "eos_probability": 0.000932194422236873,
+          "top1_fraction": 0.6119791666666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6301500080053326,
+          "document_mean_nll": 1.6301500080053326,
+          "eos_probability": 0.0021835206144726177,
+          "top1_fraction": 0.6126302083333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6384314906439007,
+          "document_mean_nll": 0.6384314906439007,
+          "eos_probability": 0.6649435500148684,
+          "top1_fraction": 0.8541666666666666
+        }
+      }
+    },
+    "PP42": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.864647586127753,
+          "document_mean_nll": 1.8450589432530056,
+          "eos_probability": 0.006362338380962419,
+          "top1_fraction": 0.5851531814611155
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8618374477298678,
+          "document_mean_nll": 1.8394949276020114,
+          "eos_probability": 0.00793899629346578,
+          "top1_fraction": 0.5856971216632711
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9014114807958282,
+          "document_mean_nll": 1.8796324489143157,
+          "eos_probability": 0.012158962523001368,
+          "top1_fraction": 0.5725943556613396
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7699395839418766,
+          "document_mean_nll": 1.7638819745196181,
+          "eos_probability": 0.0022804644916444524,
+          "top1_fraction": 0.5963205751744555
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.0102511482467076,
+          "document_mean_nll": 2.299828245586446,
+          "eos_probability": 0.017077442059060022,
+          "top1_fraction": 0.5685404002458848
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.7641867595132983,
+          "document_mean_nll": 1.7641867595132983,
+          "eos_probability": 2.648276539470492e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8942492504705039,
+          "document_mean_nll": 0.8942492504705039,
+          "eos_probability": 0.5889788522617891,
+          "top1_fraction": 0.7708333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6205396489618622,
+          "document_mean_nll": 1.6205396489618622,
+          "eos_probability": 0.0010451981662420457,
+          "top1_fraction": 0.6321614583333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9794187836069188,
+          "document_mean_nll": 1.9794187836069188,
+          "eos_probability": 0.019050259073792212,
+          "top1_fraction": 0.5774739583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.5936092821721104,
+          "document_mean_nll": 0.5936092821721104,
+          "eos_probability": 0.6813275919606289,
+          "top1_fraction": 0.8333333333333334
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7066523660746102,
+          "document_mean_nll": 1.7724334661516175,
+          "eos_probability": 0.0014017034773966144,
+          "top1_fraction": 0.6039277297721917
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7042393966808889,
+          "document_mean_nll": 1.7670702639369091,
+          "eos_probability": 0.0029836994818000693,
+          "top1_fraction": 0.6044507130543801
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5345592192510296,
+          "document_mean_nll": 1.4525496340066166,
+          "eos_probability": 0.0023523333515596506,
+          "top1_fraction": 0.6190071404284258
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7699395651893355,
+          "document_mean_nll": 1.763881960894869,
+          "eos_probability": 0.002280464455415384,
+          "top1_fraction": 0.5963205751744555
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.5981345893328787,
+          "document_mean_nll": 1.7286535086847346,
+          "eos_probability": 0.0041194137225531524,
+          "top1_fraction": 0.6175807663410969
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.764186189970739,
+          "document_mean_nll": 1.764186189970739,
+          "eos_probability": 2.6482777883210518e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8950507373101573,
+          "document_mean_nll": 0.8950507373101573,
+          "eos_probability": 0.58331537800647,
+          "top1_fraction": 0.7916666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6205398410886012,
+          "document_mean_nll": 1.6205398410886012,
+          "eos_probability": 0.001045198732773889,
+          "top1_fraction": 0.6321614583333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6366335327088013,
+          "document_mean_nll": 1.6366335327088013,
+          "eos_probability": 0.0048817604579024275,
+          "top1_fraction": 0.6119791666666666
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.5936092821721104,
+          "document_mean_nll": 0.5936092821721104,
+          "eos_probability": 0.6813275919606289,
+          "top1_fraction": 0.8333333333333334
+        }
+      }
+    },
+    "PT42": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8643987852471975,
+          "document_mean_nll": 1.8475158709341153,
+          "eos_probability": 0.00593774877984617,
+          "top1_fraction": 0.5814349306101073
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8624596861115663,
+          "document_mean_nll": 1.8438272210580455,
+          "eos_probability": 0.0072486250570897165,
+          "top1_fraction": 0.5817792404534294
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.8982657737290747,
+          "document_mean_nll": 1.873395910702173,
+          "eos_probability": 0.012306616406323778,
+          "top1_fraction": 0.5734444066643999
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7801987195662627,
+          "document_mean_nll": 1.7741645105488597,
+          "eos_probability": 0.001986312405627764,
+          "top1_fraction": 0.5925988581095369
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.9953099390972708,
+          "document_mean_nll": 2.2709629802753812,
+          "eos_probability": 0.015747182713248303,
+          "top1_fraction": 0.5643057168226214
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8156434577922482,
+          "document_mean_nll": 1.8156434577922482,
+          "eos_probability": 1.2128889971577187e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.391402626096351,
+          "document_mean_nll": 1.391402626096351,
+          "eos_probability": 0.44529951713654253,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6426244027967416,
+          "document_mean_nll": 1.6426244027967416,
+          "eos_probability": 0.0008808239665968582,
+          "top1_fraction": 0.6256510416666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.966049847269451,
+          "document_mean_nll": 1.966049847269451,
+          "eos_probability": 0.01715921123057216,
+          "top1_fraction": 0.5677083333333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7907209963401934,
+          "document_mean_nll": 0.7907209963401934,
+          "eos_probability": 0.612163671059534,
+          "top1_fraction": 0.7916666666666666
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7180440954498746,
+          "document_mean_nll": 1.7812703822840525,
+          "eos_probability": 0.0012009359682099655,
+          "top1_fraction": 0.6008641005498822
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7160805445789027,
+          "document_mean_nll": 1.7774287895331466,
+          "eos_probability": 0.002588907144852951,
+          "top1_fraction": 0.6013164080865068
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.546002782352401,
+          "document_mean_nll": 1.4610905185673326,
+          "eos_probability": 0.0025045048345759885,
+          "top1_fraction": 0.615776946616797
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7801987235050192,
+          "document_mean_nll": 1.7741645134105821,
+          "eos_probability": 0.001986312471839346,
+          "top1_fraction": 0.5925988581095369
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.612530627175172,
+          "document_mean_nll": 1.7521765466328578,
+          "eos_probability": 0.0035620886927941226,
+          "top1_fraction": 0.6153951232839286
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.815642256386127,
+          "document_mean_nll": 1.815642256386127,
+          "eos_probability": 1.2128898553804273e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.0791899311007,
+          "document_mean_nll": 1.0791899311007,
+          "eos_probability": 0.4973187106467473,
+          "top1_fraction": 0.7708333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6426241910693689,
+          "document_mean_nll": 1.6426241910693689,
+          "eos_probability": 0.0008808237734530435,
+          "top1_fraction": 0.6256510416666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6362475190989025,
+          "document_mean_nll": 1.6362475190989025,
+          "eos_probability": 0.002146788604319799,
+          "top1_fraction": 0.6126302083333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7907209963401934,
+          "document_mean_nll": 0.7907209963401934,
+          "eos_probability": 0.612163671059534,
+          "top1_fraction": 0.7916666666666666
+        }
+      }
+    },
+    "TT42": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8977883952231862,
+          "document_mean_nll": 1.8640218636104595,
+          "eos_probability": 0.006316362250999586,
+          "top1_fraction": 0.5734223618748363
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8949661368135986,
+          "document_mean_nll": 1.8592959772718125,
+          "eos_probability": 0.007848495460918356,
+          "top1_fraction": 0.5742046701144021
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9769481547250076,
+          "document_mean_nll": 1.9251742125934117,
+          "eos_probability": 0.013578890419740988,
+          "top1_fraction": 0.5532131927915674
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7905603373493517,
+          "document_mean_nll": 1.783041489252363,
+          "eos_probability": 0.0022031274434645065,
+          "top1_fraction": 0.5907379995770776
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.063579969771192,
+          "document_mean_nll": 2.2927037143810223,
+          "eos_probability": 0.016965681908066518,
+          "top1_fraction": 0.5475035858206406
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8644958584497242,
+          "document_mean_nll": 1.8644958584497242,
+          "eos_probability": 1.2083590781823462e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8638450719120859,
+          "document_mean_nll": 0.8638450719120859,
+          "eos_probability": 0.5869010877907689,
+          "top1_fraction": 0.8958333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6712884027791521,
+          "document_mean_nll": 1.6712884027791521,
+          "eos_probability": 0.0010664929882066927,
+          "top1_fraction": 0.6080729166666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 2.032291957800529,
+          "document_mean_nll": 2.032291957800529,
+          "eos_probability": 0.017926308554208428,
+          "top1_fraction": 0.5579427083333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6806278545870251,
+          "document_mean_nll": 0.6806278545870251,
+          "eos_probability": 0.6477993882726878,
+          "top1_fraction": 0.875
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7305943185748334,
+          "document_mean_nll": 1.7901636612962937,
+          "eos_probability": 0.001432274620198623,
+          "top1_fraction": 0.5978266561927206
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7280588585792889,
+          "document_mean_nll": 1.7854417845652373,
+          "eos_probability": 0.0030204843949324187,
+          "top1_fraction": 0.5984955336154207
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5623162994231612,
+          "document_mean_nll": 1.4706341068492872,
+          "eos_probability": 0.002966990411365727,
+          "top1_fraction": 0.6144168650119007
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7905603460751063,
+          "document_mean_nll": 1.7830414955921017,
+          "eos_probability": 0.002203127012347871,
+          "top1_fraction": 0.5907379995770776
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6271198740947181,
+          "document_mean_nll": 1.7612910269933773,
+          "eos_probability": 0.004340504565085525,
+          "top1_fraction": 0.6110238371695922
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8644954426384477,
+          "document_mean_nll": 1.8644954426384477,
+          "eos_probability": 1.208364483944122e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7582145036164244,
+          "document_mean_nll": 0.7582145036164244,
+          "eos_probability": 0.6218609825397531,
+          "top1_fraction": 0.8541666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6712883731570045,
+          "document_mean_nll": 1.6712883731570045,
+          "eos_probability": 0.001066491516379665,
+          "top1_fraction": 0.6080729166666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6455239435258828,
+          "document_mean_nll": 1.6455239435258828,
+          "eos_probability": 0.0026872542247852356,
+          "top1_fraction": 0.6145833333333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6806278545870251,
+          "document_mean_nll": 0.6806278545870251,
+          "eos_probability": 0.6477993882726878,
+          "top1_fraction": 0.875
+        }
+      }
+    },
+    "TP42": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8713453926942385,
+          "document_mean_nll": 1.8464632013746984,
+          "eos_probability": 0.006186350974456214,
+          "top1_fraction": 0.578266561927206
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8685201850773703,
+          "document_mean_nll": 1.8416483557153764,
+          "eos_probability": 0.007734727695432575,
+          "top1_fraction": 0.5790106043984746
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.936824976998964,
+          "document_mean_nll": 1.8869780610891467,
+          "eos_probability": 0.013131586572634076,
+          "top1_fraction": 0.5613736824209452
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7736478886951634,
+          "document_mean_nll": 1.7689177743474618,
+          "eos_probability": 0.0021917432469508186,
+          "top1_fraction": 0.5936138718545148
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.021737550554953,
+          "document_mean_nll": 2.254896212026556,
+          "eos_probability": 0.016686566182171944,
+          "top1_fraction": 0.5554265419028754
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8326925122598066,
+          "document_mean_nll": 1.8326925122598066,
+          "eos_probability": 1.1506635166618623e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8137586801449288,
+          "document_mean_nll": 0.8137586801449288,
+          "eos_probability": 0.5976557943492177,
+          "top1_fraction": 0.8958333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6437165047427322,
+          "document_mean_nll": 1.6437165047427322,
+          "eos_probability": 0.0009972235316419921,
+          "top1_fraction": 0.615234375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9856080479135239,
+          "document_mean_nll": 1.9856080479135239,
+          "eos_probability": 0.017579938221702153,
+          "top1_fraction": 0.572265625
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.675475879839117,
+          "document_mean_nll": 0.675475879839117,
+          "eos_probability": 0.6497408896684647,
+          "top1_fraction": 0.8541666666666666
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7119055760390407,
+          "document_mean_nll": 1.7756185178942008,
+          "eos_probability": 0.0014163075924711202,
+          "top1_fraction": 0.600942655145326
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7093988413990238,
+          "document_mean_nll": 1.7708572600889136,
+          "eos_probability": 0.0030089760405028294,
+          "top1_fraction": 0.6015776001671629
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5445021422604108,
+          "document_mean_nll": 1.4534417176348624,
+          "eos_probability": 0.0029515543406131916,
+          "top1_fraction": 0.6176470588235294
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7736479106774639,
+          "document_mean_nll": 1.768917790318808,
+          "eos_probability": 0.0021917436871257707,
+          "top1_fraction": 0.5936138718545148
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6056375379983878,
+          "document_mean_nll": 1.734614703775219,
+          "eos_probability": 0.0043287942903218685,
+          "top1_fraction": 0.6144389044464176
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.83269235968055,
+          "document_mean_nll": 1.83269235968055,
+          "eos_probability": 1.1506632025696493e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.7489010549955614,
+          "document_mean_nll": 0.7489010549955614,
+          "eos_probability": 0.6234438963777696,
+          "top1_fraction": 0.8541666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6437164347043451,
+          "document_mean_nll": 1.6437164347043451,
+          "eos_probability": 0.0009972256470623581,
+          "top1_fraction": 0.615234375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6183129486900771,
+          "document_mean_nll": 1.6183129486900771,
+          "eos_probability": 0.002558053447116864,
+          "top1_fraction": 0.6158854166666666
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.675475879839117,
+          "document_mean_nll": 0.675475879839117,
+          "eos_probability": 0.6497408896684647,
+          "top1_fraction": 0.8541666666666666
+        }
+      }
+    },
+    "PP73": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8675465194099943,
+          "document_mean_nll": 1.8466220482598656,
+          "eos_probability": 0.006125839800896643,
+          "top1_fraction": 0.5854412149777428
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.864872280605684,
+          "document_mean_nll": 1.841368484825747,
+          "eos_probability": 0.0076774763462740606,
+          "top1_fraction": 0.5859583137439273
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9152465019911622,
+          "document_mean_nll": 1.8900029789494666,
+          "eos_probability": 0.011685382566731942,
+          "top1_fraction": 0.5710642638558313
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7691680194471264,
+          "document_mean_nll": 1.7648692350616473,
+          "eos_probability": 0.0022253950877119235,
+          "top1_fraction": 0.5979276802706703
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.0194332569798448,
+          "document_mean_nll": 2.2966616078633812,
+          "eos_probability": 0.016482507516187433,
+          "top1_fraction": 0.5666279625708627
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.7510421993295797,
+          "document_mean_nll": 1.7510421993295797,
+          "eos_probability": 2.731547026700587e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9783699916739957,
+          "document_mean_nll": 0.9783699916739957,
+          "eos_probability": 0.570646352483891,
+          "top1_fraction": 0.7708333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.621197906354048,
+          "document_mean_nll": 1.621197906354048,
+          "eos_probability": 0.000970759672088389,
+          "top1_fraction": 0.6328125
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9794119415363702,
+          "document_mean_nll": 1.9794119415363702,
+          "eos_probability": 0.01842919046904479,
+          "top1_fraction": 0.5735677083333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6236833208580114,
+          "document_mean_nll": 0.6236833208580114,
+          "eos_probability": 0.6792294266245639,
+          "top1_fraction": 0.8125
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7074155567602989,
+          "document_mean_nll": 1.773601851413697,
+          "eos_probability": 0.0012181102675107348,
+          "top1_fraction": 0.6035611416601204
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7052764485060576,
+          "document_mean_nll": 1.7686376905023824,
+          "eos_probability": 0.0027485602902336047,
+          "top1_fraction": 0.6040328057253304
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5407199222246166,
+          "document_mean_nll": 1.4551735418584006,
+          "eos_probability": 0.0018491860080110058,
+          "top1_fraction": 0.6149268956137368
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7691680358868156,
+          "document_mean_nll": 1.7648692470059826,
+          "eos_probability": 0.002225395172897276,
+          "top1_fraction": 0.5979276802706703
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6020924731206314,
+          "document_mean_nll": 1.728133789471921,
+          "eos_probability": 0.0035934642721622626,
+          "top1_fraction": 0.6138924936821255
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.751043433467809,
+          "document_mean_nll": 1.751043433467809,
+          "eos_probability": 2.731544877981884e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.084941571373444,
+          "document_mean_nll": 1.084941571373444,
+          "eos_probability": 0.5439319932847866,
+          "top1_fraction": 0.7708333333333334
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6211979638178748,
+          "document_mean_nll": 1.6211979638178748,
+          "eos_probability": 0.000970758706344197,
+          "top1_fraction": 0.6328125
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6376895767272213,
+          "document_mean_nll": 1.6376895767272213,
+          "eos_probability": 0.00435541638604484,
+          "top1_fraction": 0.6087239583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6236833208580114,
+          "document_mean_nll": 0.6236833208580114,
+          "eos_probability": 0.6792294266245639,
+          "top1_fraction": 0.8125
+        }
+      }
+    },
+    "PT73": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8662914222108997,
+          "document_mean_nll": 1.8474439611485953,
+          "eos_probability": 0.005687050339936919,
+          "top1_fraction": 0.579759099240639
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.8643662643884134,
+          "document_mean_nll": 1.8439908994326757,
+          "eos_probability": 0.006990297979334544,
+          "top1_fraction": 0.5801859687614271
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9109649468365566,
+          "document_mean_nll": 1.8677787259296559,
+          "eos_probability": 0.011828023868152267,
+          "top1_fraction": 0.5659639578374702
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7783019439179242,
+          "document_mean_nll": 1.773577250174631,
+          "eos_probability": 0.001971610923884608,
+          "top1_fraction": 0.5933178261788962
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.0033588781118423,
+          "document_mean_nll": 2.2650395913803316,
+          "eos_probability": 0.01509540387552427,
+          "top1_fraction": 0.5589782118707739
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8498270703576054,
+          "document_mean_nll": 1.8498270703576054,
+          "eos_probability": 1.183742600618454e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.376994331022009,
+          "document_mean_nll": 1.376994331022009,
+          "eos_probability": 0.4350956377590289,
+          "top1_fraction": 0.6875
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6466959483731245,
+          "document_mean_nll": 1.6466959483731245,
+          "eos_probability": 0.0008551487884038371,
+          "top1_fraction": 0.6302083333333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9715109782385998,
+          "document_mean_nll": 1.9715109782385998,
+          "eos_probability": 0.016788318435299276,
+          "top1_fraction": 0.5703125
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.820034505239164,
+          "document_mean_nll": 0.820034505239164,
+          "eos_probability": 0.615781361295376,
+          "top1_fraction": 0.8125
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7172632728926525,
+          "document_mean_nll": 1.7803423803901237,
+          "eos_probability": 0.0011054068934453446,
+          "top1_fraction": 0.6006284367635507
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7154040375214625,
+          "document_mean_nll": 1.776783682493902,
+          "eos_probability": 0.002486685293676865,
+          "top1_fraction": 0.6010813352139163
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5520368501344164,
+          "document_mean_nll": 1.4590901185782774,
+          "eos_probability": 0.002186899881884963,
+          "top1_fraction": 0.6123767426045563
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7783019655325452,
+          "document_mean_nll": 1.7735772658788382,
+          "eos_probability": 0.0019716109407188973,
+          "top1_fraction": 0.5933178261788962
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6138248074263835,
+          "document_mean_nll": 1.7474272403705473,
+          "eos_probability": 0.0033185228099456418,
+          "top1_fraction": 0.6136192882999795
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8498271237728356,
+          "document_mean_nll": 1.8498271237728356,
+          "eos_probability": 1.183740895956507e-06,
+          "top1_fraction": 0.6875
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.131519427600627,
+          "document_mean_nll": 1.131519427600627,
+          "eos_probability": 0.48817163647618145,
+          "top1_fraction": 0.75
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6466961903607125,
+          "document_mean_nll": 1.6466961903607125,
+          "eos_probability": 0.0008551505428944696,
+          "top1_fraction": 0.6302083333333334
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6345452863929317,
+          "document_mean_nll": 1.6345452863929317,
+          "eos_probability": 0.0019783310202474928,
+          "top1_fraction": 0.615234375
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.820034505239164,
+          "document_mean_nll": 0.820034505239164,
+          "eos_probability": 0.615781361295376,
+          "top1_fraction": 0.8125
+        }
+      }
+    },
+    "TT73": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.9028488281945357,
+          "document_mean_nll": 1.8661318321844338,
+          "eos_probability": 0.006027935756463229,
+          "top1_fraction": 0.5727415553809898
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.9001544173762235,
+          "document_mean_nll": 1.86160572752937,
+          "eos_probability": 0.007510594102311397,
+          "top1_fraction": 0.5734472130804994
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9872195968616158,
+          "document_mean_nll": 1.9351751528508565,
+          "eos_probability": 0.012786871667952403,
+          "top1_fraction": 0.5525331519891193
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7931088161181317,
+          "document_mean_nll": 1.7843165421296983,
+          "eos_probability": 0.0022191123627338903,
+          "top1_fraction": 0.590441953901459
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.073031491465943,
+          "document_mean_nll": 2.2966185691813163,
+          "eos_probability": 0.01605625940743469,
+          "top1_fraction": 0.5460009562188375
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8754131643493868,
+          "document_mean_nll": 1.8754131643493868,
+          "eos_probability": 1.314704034381953e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9760186347242173,
+          "document_mean_nll": 0.9760186347242173,
+          "eos_probability": 0.5379893685246012,
+          "top1_fraction": 0.875
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6710785365065222,
+          "document_mean_nll": 1.6710785365065222,
+          "eos_probability": 0.0010717103811248693,
+          "top1_fraction": 0.609375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 2.0424889399241937,
+          "document_mean_nll": 2.0424889399241937,
+          "eos_probability": 0.01742630353688329,
+          "top1_fraction": 0.5540364583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6805495927086062,
+          "document_mean_nll": 0.6805495927086062,
+          "eos_probability": 0.6566718660954697,
+          "top1_fraction": 0.8333333333333334
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7342684699566155,
+          "document_mean_nll": 1.7913398271842917,
+          "eos_probability": 0.001288562811253844,
+          "top1_fraction": 0.5965959675307673
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.731845933619846,
+          "document_mean_nll": 1.7868112103267568,
+          "eos_probability": 0.0028408643799954017,
+          "top1_fraction": 0.5972156924202058
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5683532196619967,
+          "document_mean_nll": 1.475203563006938,
+          "eos_probability": 0.0024812286956101912,
+          "top1_fraction": 0.6101666099965998
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7931087594432369,
+          "document_mean_nll": 1.7843165009522801,
+          "eos_probability": 0.0022191124456763618,
+          "top1_fraction": 0.590441953901459
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.632907369546758,
+          "document_mean_nll": 1.7585648444953674,
+          "eos_probability": 0.003844984623624505,
+          "top1_fraction": 0.608155180657059
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.87541329802328,
+          "document_mean_nll": 1.87541329802328,
+          "eos_probability": 1.3147020766603526e-06,
+          "top1_fraction": 0.6458333333333334
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8557118015887681,
+          "document_mean_nll": 0.8557118015887681,
+          "eos_probability": 0.5840597982945231,
+          "top1_fraction": 0.8541666666666666
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6710783887715375,
+          "document_mean_nll": 1.6710783887715375,
+          "eos_probability": 0.0010717105983254697,
+          "top1_fraction": 0.609375
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6523868081740554,
+          "document_mean_nll": 1.6523868081740554,
+          "eos_probability": 0.0023614471187807192,
+          "top1_fraction": 0.6087239583333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6805495927086062,
+          "document_mean_nll": 0.6805495927086062,
+          "eos_probability": 0.6566718660954697,
+          "top1_fraction": 0.8333333333333334
+        }
+      }
+    },
+    "TP73": {
+      "continuous": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.8702446026637014,
+          "document_mean_nll": 1.8459240375615869,
+          "eos_probability": 0.005906139678569465,
+          "top1_fraction": 0.5790259230164965
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.867611529561487,
+          "document_mean_nll": 1.8412823193665513,
+          "eos_probability": 0.007399106078526097,
+          "top1_fraction": 0.5797158230162461
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.9308534590590212,
+          "document_mean_nll": 1.894682019452942,
+          "eos_probability": 0.012282571039397162,
+          "top1_fraction": 0.5635838150289018
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7746074688814277,
+          "document_mean_nll": 1.7689100942054143,
+          "eos_probability": 0.0022059668059940217,
+          "top1_fraction": 0.5941636709663777
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 2.017811721814749,
+          "document_mean_nll": 2.2545292722403105,
+          "eos_probability": 0.015785949743509425,
+          "top1_fraction": 0.5563827607403866
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8608180475969978,
+          "document_mean_nll": 1.8608180475969978,
+          "eos_probability": 1.2620230044780901e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.9770251453261759,
+          "document_mean_nll": 0.9770251453261759,
+          "eos_probability": 0.5395581982053651,
+          "top1_fraction": 0.875
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6425520162770129,
+          "document_mean_nll": 1.6425520162770129,
+          "eos_probability": 0.0009924912321543453,
+          "top1_fraction": 0.6139322916666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.9893046365609999,
+          "document_mean_nll": 1.9893046365609999,
+          "eos_probability": 0.017183703058351384,
+          "top1_fraction": 0.5677083333333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6632591268474547,
+          "document_mean_nll": 0.6632591268474547,
+          "eos_probability": 0.6630814059171826,
+          "top1_fraction": 0.8333333333333334
+        }
+      },
+      "interior_first_token_replaced_with_bos": {
+        "all_content": {
+          "docs": 96,
+          "tokens": 38190,
+          "nll": 1.7135937419348677,
+          "document_mean_nll": 1.7754511534837611,
+          "eos_probability": 0.0012120083618185127,
+          "top1_fraction": 0.6015187221785808
+        },
+        "all_targets": {
+          "docs": 96,
+          "tokens": 38286,
+          "nll": 1.7112456042019262,
+          "document_mean_nll": 1.7708469452033782,
+          "eos_probability": 0.002758132120910009,
+          "top1_fraction": 0.6020738651204095
+        },
+        "extended_unseen_middle": {
+          "docs": 16,
+          "tokens": 5882,
+          "nll": 1.5472819361204495,
+          "document_mean_nll": 1.456914445222256,
+          "eos_probability": 0.0022647413208382473,
+          "top1_fraction": 0.6167970078204692
+        },
+        "first_window": {
+          "docs": 96,
+          "tokens": 23645,
+          "nll": 1.7746074818325017,
+          "document_mean_nll": 1.7689101036150798,
+          "eos_probability": 0.0022059664642261056,
+          "top1_fraction": 0.5941636709663777
+        },
+        "later_targets": {
+          "docs": 48,
+          "tokens": 14641,
+          "nll": 1.6089171022843685,
+          "document_mean_nll": 1.7290067225519896,
+          "eos_probability": 0.003649871548018191,
+          "top1_fraction": 0.6148487125196367
+        },
+        "long_cut": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 1.8608185881618435,
+          "document_mean_nll": 1.8608185881618435,
+          "eos_probability": 1.2620264243836526e-06,
+          "top1_fraction": 0.6666666666666666
+        },
+        "long_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.8909949977848252,
+          "document_mean_nll": 0.8909949977848252,
+          "eos_probability": 0.572569574151809,
+          "top1_fraction": 0.8125
+        },
+        "long_prefix32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6425520781367118,
+          "document_mean_nll": 1.6425520781367118,
+          "eos_probability": 0.0009924900808897985,
+          "top1_fraction": 0.6139322916666666
+        },
+        "long_tail32": {
+          "docs": 48,
+          "tokens": 1536,
+          "nll": 1.6183896320728266,
+          "document_mean_nll": 1.6183896320728266,
+          "eos_probability": 0.002164180446925662,
+          "top1_fraction": 0.6126302083333334
+        },
+        "short_eos": {
+          "docs": 48,
+          "tokens": 48,
+          "nll": 0.6632591268474547,
+          "document_mean_nll": 0.6632591268474547,
+          "eos_probability": 0.6630814059171826,
+          "top1_fraction": 0.8333333333333334
+        }
+      }
+    }
+  },
+  "native_checks": {
+    "official": {
+      "documents": 96,
+      "max_abs_per_token_nll_error": 5.937769717844355e-07,
+      "greedy_single_matches": 45,
+      "greedy_single_attempts": 45
+    },
+    "PT42": {
+      "documents": 96,
+      "max_abs_per_token_nll_error": 5.380371937002115e-07,
+      "greedy_single_matches": 45,
+      "greedy_single_attempts": 45
+    }
+  }
+}
