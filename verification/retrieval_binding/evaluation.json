@@ -1,0 +1,1873 @@
+{
+  "signature": {
+    "training_sha256": "69140c6c3bd2eefecca8b36c8ff2138fbeba21be1aa672ad41250b2ff555783f",
+    "cases_sha256": "50c6af9c0f7c729e209fdc96d84306849974e7eb1a8f72a3052cb29c18217914",
+    "evaluator": "e47b6fc70320851815a41d453657a3e7a4e5b562",
+    "script_sha256": "209da4746e261bde2ea9e38fc5c2a55ec899121124ff458902fef976fc21ace4",
+    "top_k": 2,
+    "prompt": "chat",
+    "max_new_tokens": 48
+  },
+  "checkpoints": {
+    "teacher": {
+      "weight_sha256": "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1",
+      "report_sha256": "426028043c5ebce87b3db9760d2a3647911f2d15a085d8e3e3a331ded6deb8e8",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 3,
+          "reversed_exact": 2,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 0,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 0
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 3,
+          "reversed_exact": 2,
+          "exact_in_both_orders": 2
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 2
+          },
+          "2": {
+            "trials": 64,
+            "exact": 3
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 0,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 1,
+          "reversed_both_exact": 0
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 151
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 5
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 14
+          }
+        }
+      }
+    },
+    "student": {
+      "weight_sha256": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+      "report_sha256": "5e12d49da252a876da585c75188ab74bbe8a6832cb8c6c71aa16b22118f040b9",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 0,
+          "reversed_exact": 0,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 0,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 0
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 0,
+          "reversed_exact": 0,
+          "exact_in_both_orders": 0
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 0
+          },
+          "2": {
+            "trials": 64,
+            "exact": 0
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 0,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 0,
+          "reversed_both_exact": 0
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 160
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 5
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 1
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 16
+          }
+        }
+      }
+    },
+    "ce-42": {
+      "weight_sha256": "84a47e4e51cd3098aa350bc24998d6fce96a50065c948e901c5b7f7549b0d1c6",
+      "report_sha256": "8c06f72a98afa1ed7abad7f6a80a0cd546d117884a63f7cf30d78a48d440eea0",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 60,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 38
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 33
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 37
+          },
+          "2": {
+            "trials": 64,
+            "exact": 27
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 4
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 3,
+          "reversed_both_exact": 4
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 12
+          }
+        }
+      }
+    },
+    "native-42": {
+      "weight_sha256": "59825d258c58a49d7d491e986c0f3dda4e9f8fa80eb49842fd3d29add7b50970",
+      "report_sha256": "516ccde0399b62d6ae85e5ad3aa27d8077487c133820705e623d71adce718f96",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 69,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 39
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 28
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 20
+          },
+          "2": {
+            "trials": 64,
+            "exact": 44
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 17
+          }
+        }
+      }
+    },
+    "aligned-42": {
+      "weight_sha256": "b94775575a2ae55cd573bb89132722d17dedd8cc7ddd8ace76f58008b5bc13bf",
+      "report_sha256": "5e3157811b26dbf6a16bf72dbe3eba6c34f7ec719fbbb4863772932bbdfc565c",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 41,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 24
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 28
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 20
+          },
+          "2": {
+            "trials": 64,
+            "exact": 44
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 10,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 4
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 21
+          }
+        }
+      }
+    },
+    "reversed-42": {
+      "weight_sha256": "70b2fe2165bed4d56d7972a8d79fb13b88bb2e29bce32a9856c8a21d1f7d87ea",
+      "report_sha256": "dc8b82dab7b85cf9e7ca8ddded383b1de175b8a93ee602dbfa3508af1b6559ef",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 70,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 40
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 28
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 20
+          },
+          "2": {
+            "trials": 64,
+            "exact": 44
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 2
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 21
+          }
+        }
+      }
+    },
+    "reference-42": {
+      "weight_sha256": "ec4ab6f58e5680c67376b2f012a15521df83023b6bbd56de52c0efe202f167dd",
+      "report_sha256": "815d9fa5b738d6d46de19e83cfd60345dc98d83052ac72b60263f909b88ff273",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 51,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 32
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 27
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 19
+          },
+          "2": {
+            "trials": 64,
+            "exact": 45
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 10,
+          "ranked_gold_answer": 3
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 7
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 15
+          }
+        }
+      }
+    },
+    "wrong_reference-42": {
+      "weight_sha256": "523962a09cf5b263d3439934a519ed138653753a4e054684f52f5f1d6f5111be",
+      "report_sha256": "8b933042e46f08d5e35f7d015ed2a0155c35f9132349dc666b46bda91f0023c4",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 58,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 31
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 37
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 33
+          },
+          "2": {
+            "trials": 64,
+            "exact": 31
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 10,
+          "ranked_gold_answer": 3
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 2,
+          "reversed_both_exact": 1
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 1
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 1
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 10
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 14
+          }
+        }
+      }
+    },
+    "ce-73": {
+      "weight_sha256": "435fae8c4c7a195c08341aceac761b00e4e5ac319cacb817357e245b03a5f750",
+      "report_sha256": "010618305247ea50d644575b9e0a774338e5be5a2489a06661b29a2236c83e1d",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 22,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 14
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 40
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 32
+          },
+          "2": {
+            "trials": 64,
+            "exact": 32
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 4
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 0,
+          "reversed_both_exact": 0
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 0
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 0
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 4
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 17
+          }
+        }
+      }
+    },
+    "native-73": {
+      "weight_sha256": "e6343d31bbd2dfcfb74a0e132a5414476c3c7da45dba86a2ecb2fbd579f39dd9",
+      "report_sha256": "8ed4a64437f520f9a6b1d09a9fab94170eb150b3e83dc3e0279f25ecf34ba595",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 38,
+          "reversed_exact": 39,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 80,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 38
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 38,
+          "reversed_exact": 39,
+          "exact_in_both_orders": 25
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 42
+          },
+          "2": {
+            "trials": 64,
+            "exact": 19
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 4,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 6
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 5
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 7
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 2
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 12
+          }
+        }
+      }
+    },
+    "aligned-73": {
+      "weight_sha256": "c21df25e7c953ba4cf2f0a65daa613301de0b8483b9f463dfeda21d770807bef",
+      "report_sha256": "2d039faddf472551c272f6d29295f68df42b1dc6140b89c91f8adbde9fa013cd",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 37,
+          "reversed_exact": 38,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 80,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 37
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 37,
+          "reversed_exact": 38,
+          "exact_in_both_orders": 21
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 44
+          },
+          "2": {
+            "trials": 64,
+            "exact": 16
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 1
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 7
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 7
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 4
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 16
+          }
+        }
+      }
+    },
+    "reversed-73": {
+      "weight_sha256": "bf4aca207396a4bc908ac720d0e428047c6a7026ec43e81143ca58109eb2b726",
+      "report_sha256": "7d897c0ce458ba81b1719996acbdafb03a9b7eff9fb6d981e29251d633dd7ea8",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 38,
+          "reversed_exact": 38,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 80,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 38
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 38,
+          "reversed_exact": 38,
+          "exact_in_both_orders": 22
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 44
+          },
+          "2": {
+            "trials": 64,
+            "exact": 16
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 6,
+          "reversed_both_exact": 6
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 4
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 7
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 7
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 1
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 20
+          }
+        }
+      }
+    },
+    "reference-73": {
+      "weight_sha256": "63ffc76778e018f15082c4791a589a775d309c76333c9b9afc6073a9bdfe35b5",
+      "report_sha256": "5a65408fb13c3eb33e23e56054fb5a3b12ae58ddf354f324e3ee9f3c3801141a",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 41,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 18,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 10
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 41,
+          "exact_in_both_orders": 34
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 34
+          },
+          "2": {
+            "trials": 64,
+            "exact": 31
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 4
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 3,
+          "reversed_both_exact": 4
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 5
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 19
+          }
+        }
+      }
+    },
+    "wrong_reference-73": {
+      "weight_sha256": "3a2a44e52fcd632e3310e76084ab2872945b60a267262eb699c907d17445f555",
+      "report_sha256": "fe81bc0e8819658ecbdb9f997f2fb22ac34de98df44f5a17f66e23167919b40d",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 20,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 12
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 34
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 28
+          },
+          "2": {
+            "trials": 64,
+            "exact": 36
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 3
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 2,
+          "reversed_both_exact": 2
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 23
+          }
+        }
+      }
+    },
+    "ce-107": {
+      "weight_sha256": "59d7c30200adb02a4eef8264677e5a9d0b0c5f7ba64e6d453b676c32f5b05260",
+      "report_sha256": "8c9a058692a9136be41efda0782ee5d6a22896f4a54f80fdc2ea547c7f75a81e",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 22,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 14
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 32
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 24
+          },
+          "2": {
+            "trials": 64,
+            "exact": 40
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 4
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 4,
+          "reversed_both_exact": 4
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 4
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 17
+          }
+        }
+      }
+    },
+    "native-107": {
+      "weight_sha256": "1c05783fa93057b0744bf05d9108169777e15eaa7f998265b891cb4a0f7727ca",
+      "report_sha256": "3afffe36d630bfabd87084958f5fe8cc5f586d645ebe48ef9eaa4ee914b514f9",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 15,
+          "reversed_exact": 15,
+          "ranked_abstained": 38,
+          "reversed_abstained": 38,
+          "abstained_after_removal": 78,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 15
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 15,
+          "reversed_exact": 15,
+          "exact_in_both_orders": 12
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 18
+          },
+          "2": {
+            "trials": 64,
+            "exact": 12
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 1,
+          "reversed_both_exact": 1
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 6
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 1,
+          "positive_log_odds_shift": 6
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 1
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 1
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 14
+          }
+        }
+      }
+    },
+    "aligned-107": {
+      "weight_sha256": "489f70ace564e2a122fe3900d311bee33eec9585a3e096684dc7ce4ff09596e7",
+      "report_sha256": "aefdbd98b3389831de83d7aacf3953fabba5e971a3ec7dc4367f3011bd490f95",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 13,
+          "reversed_exact": 12,
+          "ranked_abstained": 44,
+          "reversed_abstained": 44,
+          "abstained_after_removal": 80,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 13
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 13,
+          "reversed_exact": 12,
+          "exact_in_both_orders": 10
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 15
+          },
+          "2": {
+            "trials": 64,
+            "exact": 10
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 0,
+          "reversed_both_exact": 0
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 2
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 3
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 5
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 16
+          }
+        }
+      }
+    },
+    "reversed-107": {
+      "weight_sha256": "b080acdaf2661675af5f8e103bb64ba98fbf47b729dc29fc5031b7d896fa7167",
+      "report_sha256": "58c0988cd1a8b876510731bf014f4594909f0a350b27845006a6429a971a399b",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 14,
+          "reversed_exact": 13,
+          "ranked_abstained": 39,
+          "reversed_abstained": 42,
+          "abstained_after_removal": 80,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 14
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 14,
+          "reversed_exact": 13,
+          "exact_in_both_orders": 10
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 17
+          },
+          "2": {
+            "trials": 64,
+            "exact": 10
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 16,
+          "ranked_gold_answer": 0
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 1,
+          "reversed_both_exact": 1
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 4
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 6
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 12
+          }
+        }
+      }
+    },
+    "reference-107": {
+      "weight_sha256": "d8672cd276bdbb2a7b985f0759e380c515115c180d9310f95d744f9d7b1512f6",
+      "report_sha256": "6a098aea64a7f29a8c2468955eb2c4ac695c00bca44480f1b986213367192b1f",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 39,
+          "reversed_exact": 40,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 32,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 22
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 39,
+          "reversed_exact": 40,
+          "exact_in_both_orders": 28
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 26
+          },
+          "2": {
+            "trials": 64,
+            "exact": 37
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 4
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 4,
+          "reversed_both_exact": 5
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 2
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 5
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 5
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 4
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 19
+          }
+        }
+      }
+    },
+    "wrong_reference-107": {
+      "weight_sha256": "a127bc7147bb386e835d7a8da7ef2f7ffba6215a7593403dd318b3d3bfb8cdda",
+      "report_sha256": "29698407414ce6b37e3b949f62a675be66779ff1e503555f20c3b1b1aa3183f6",
+      "summary": {
+        "retrieval": {
+          "cases": 96,
+          "cases_with_sources": 96,
+          "annotated_sources": 128,
+          "found_sources": 112,
+          "complete_cases": 80
+        },
+        "answerable": {
+          "cases": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 41,
+          "ranked_abstained": 0,
+          "reversed_abstained": 0,
+          "abstained_after_removal": 42,
+          "gold_answer_after_removal": 0,
+          "ranked_exact_and_abstained_after_removal": 27
+        },
+        "order": {
+          "cases_with_multiple_passages": 80,
+          "ranked_exact": 40,
+          "reversed_exact": 41,
+          "exact_in_both_orders": 33
+        },
+        "single_source_positions": {
+          "1": {
+            "trials": 64,
+            "exact": 27
+          },
+          "2": {
+            "trials": 64,
+            "exact": 38
+          }
+        },
+        "missing_in_top_k": {
+          "cases": 16,
+          "ranked_abstained": 8,
+          "ranked_gold_answer": 2
+        },
+        "unanswerable": {
+          "cases": 0,
+          "ranked_abstained": 0
+        },
+        "changed_answers": {
+          "eligible_pairs": 40,
+          "ranked_both_exact": 3,
+          "reversed_both_exact": 3
+        },
+        "generation": {
+          "calls": 272,
+          "length_limited": 0
+        },
+        "candidate_preferences": {
+          "ranked": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          },
+          "reversed": {
+            "scored_pairs": 40,
+            "both_preferred": 2
+          }
+        },
+        "paired_orders": {
+          "eligible_pairs": 40,
+          "generated_exact": 0,
+          "scored_pairs": 40,
+          "preferred": 0,
+          "positive_log_odds_shift": 3
+        },
+        "changed_queries": {
+          "candidate_preferences": {
+            "ranked": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            },
+            "reversed": {
+              "scored_pairs": 40,
+              "both_preferred": 0
+            }
+          },
+          "paired_orders": {
+            "eligible_pairs": 40,
+            "generated_exact": 0,
+            "scored_pairs": 40,
+            "preferred": 0,
+            "positive_log_odds_shift": 16
+          }
+        }
+      }
+    }
+  }
+}

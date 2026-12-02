@@ -1,0 +1,15 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch_allocated_peak_bytes": 2325781504,
+  "torch_reserved_peak_bytes": 2604662784,
+  "largest_python_working_set_bytes": 2764619776,
+  "process_tree_working_set_bytes": 2769551360,
+  "run": "aligned-42",
+  "updates": 40,
+  "identical_parameter_tensors": 91,
+  "teacher_trace_and_layout_identical": true,
+  "weight_sha256": "b94775575a2ae55cd573bb89132722d17dedd8cc7ddd8ace76f58008b5bc13bf",
+  "study_weight_sha256": "b94775575a2ae55cd573bb89132722d17dedd8cc7ddd8ace76f58008b5bc13bf",
+  "wall_seconds": 19.16,
+  "note": "The training-matrix peak_rss_bytes measures the polled launcher on Windows. This measurement includes its descendant that performed the fit."
+}

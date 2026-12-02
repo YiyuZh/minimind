@@ -1,0 +1,112 @@
+{
+  "generation_and_scoring_head": "e47b6fc70320851815a41d453657a3e7a4e5b562",
+  "final_head": "b3ed411cb8b39adbc358a09874fd038c4d425074",
+  "direct_gpu_replay": "native-73",
+  "direct_cases": 96,
+  "direct_generation_calls": 272,
+  "all_outputs_and_scores_identical": true,
+  "script_sha256": "03d8dc6bed38161449156ec1865068c769cb92deab541f31e1c702cf2ebefcd0",
+  "new_metric_from_all_reports": {
+    "teacher": {
+      "completed_pairs": 16,
+      "same_nonabstaining_answer": 2,
+      "always_abstained": 0
+    },
+    "student": {
+      "completed_pairs": 9,
+      "same_nonabstaining_answer": 2,
+      "always_abstained": 0
+    },
+    "ce-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "native-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "aligned-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "reversed-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "reference-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "wrong_reference-42": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "ce-73": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "native-73": {
+      "completed_pairs": 37,
+      "same_nonabstaining_answer": 36,
+      "always_abstained": 0
+    },
+    "aligned-73": {
+      "completed_pairs": 39,
+      "same_nonabstaining_answer": 38,
+      "always_abstained": 0
+    },
+    "reversed-73": {
+      "completed_pairs": 38,
+      "same_nonabstaining_answer": 38,
+      "always_abstained": 0
+    },
+    "reference-73": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 39,
+      "always_abstained": 0
+    },
+    "wrong_reference-73": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "ce-107": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "native-107": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 20,
+      "always_abstained": 18
+    },
+    "aligned-107": {
+      "completed_pairs": 39,
+      "same_nonabstaining_answer": 15,
+      "always_abstained": 20
+    },
+    "reversed-107": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 18,
+      "always_abstained": 18
+    },
+    "reference-107": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 40,
+      "always_abstained": 0
+    },
+    "wrong_reference-107": {
+      "completed_pairs": 40,
+      "same_nonabstaining_answer": 39,
+      "always_abstained": 0
+    }
+  },
+  "models_reaggregated": 20
+}

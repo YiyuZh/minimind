@@ -1,0 +1,322 @@
+{
+  "training_plan_sha256": "af468bdad5b2562d83bc266ddd52ec17ae31948d06abf51513a47e0ea8e335f2",
+  "seeds": {
+    "42": {
+      "all": {
+        "observations": 160,
+        "teacher_prefers_gold": 81,
+        "teacher_prefers_foil": 79,
+        "teacher_ties": 0,
+        "median_pair_mass": 0.0017257439176319167,
+        "mean_pair_mass": 0.0036232297333981477,
+        "median_abs_gap": 0.0007649075341760181,
+        "mean_abs_gap": 0.0018144169084962415,
+        "median_gold_conditional": 0.502379919216734,
+        "native_kl_pushes_gold_over_foil": 94,
+        "native_kl_pushes_foil_over_gold": 66,
+        "mean_native_contrast_descent": 0.028409722168299824,
+        "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.005443250725488725
+      },
+      "fields": {
+        "locker": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0022013576817698777,
+          "mean_pair_mass": 0.006323088069621008,
+          "median_abs_gap": 0.0010433902207296342,
+          "mean_abs_gap": 0.0051792973281408194,
+          "median_gold_conditional": 0.49804600898326284,
+          "native_kl_pushes_gold_over_foil": 19,
+          "native_kl_pushes_foil_over_gold": 13,
+          "mean_native_contrast_descent": 0.0366539119090703,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.015537891984422458
+        },
+        "join": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0005284054932417348,
+          "mean_pair_mass": 0.0006827863029457149,
+          "median_abs_gap": 9.944968405761756e-05,
+          "mean_abs_gap": 0.00017638274323417136,
+          "median_gold_conditional": 0.5002672803730526,
+          "native_kl_pushes_gold_over_foil": 18,
+          "native_kl_pushes_foil_over_gold": 14,
+          "mean_native_contrast_descent": -0.0005489149426409767,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0005291482297025141
+        },
+        "colour": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.001296355650993064,
+          "mean_pair_mass": 0.0016574664709878562,
+          "median_abs_gap": 0.00046852715604472905,
+          "mean_abs_gap": 0.0006569039746864291,
+          "median_gold_conditional": 0.5020017400197265,
+          "native_kl_pushes_gold_over_foil": 19,
+          "native_kl_pushes_foil_over_gold": 13,
+          "mean_native_contrast_descent": 0.035369049295923105,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0019707119240592874
+        },
+        "time": {
+          "observations": 32,
+          "teacher_prefers_gold": 17,
+          "teacher_prefers_foil": 15,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0013948134728707373,
+          "mean_pair_mass": 0.0016265069834844326,
+          "median_abs_gap": 0.0007621775512234308,
+          "mean_abs_gap": 0.0008583970729887369,
+          "median_gold_conditional": 0.5227913337403698,
+          "native_kl_pushes_gold_over_foil": 16,
+          "native_kl_pushes_foil_over_gold": 16,
+          "mean_native_contrast_descent": 0.02296033620586968,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0025751912189662107
+        },
+        "letter": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.007347965147346258,
+          "mean_pair_mass": 0.007826300839951728,
+          "median_abs_gap": 0.0021242030197754502,
+          "mean_abs_gap": 0.00220110342343105,
+          "median_gold_conditional": 0.49496648609044414,
+          "native_kl_pushes_gold_over_foil": 22,
+          "native_kl_pushes_foil_over_gold": 10,
+          "mean_native_contrast_descent": 0.047614228373277,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.00660331027029315
+        }
+      }
+    },
+    "73": {
+      "all": {
+        "observations": 160,
+        "teacher_prefers_gold": 78,
+        "teacher_prefers_foil": 82,
+        "teacher_ties": 0,
+        "median_pair_mass": 0.0017745127843227237,
+        "mean_pair_mass": 0.003579997863630524,
+        "median_abs_gap": 0.0007881588317104615,
+        "mean_abs_gap": 0.0017757372023197604,
+        "median_gold_conditional": 0.4873309587232836,
+        "native_kl_pushes_gold_over_foil": 93,
+        "native_kl_pushes_foil_over_gold": 67,
+        "mean_native_contrast_descent": 0.010493854743560859,
+        "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0053272116069592815
+      },
+      "fields": {
+        "time": {
+          "observations": 32,
+          "teacher_prefers_gold": 14,
+          "teacher_prefers_foil": 18,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0017414359681424685,
+          "mean_pair_mass": 0.0018178810905737919,
+          "median_abs_gap": 0.0009606539533706382,
+          "mean_abs_gap": 0.0010185041819568141,
+          "median_gold_conditional": 0.4677212594744168,
+          "native_kl_pushes_gold_over_foil": 19,
+          "native_kl_pushes_foil_over_gold": 13,
+          "mean_native_contrast_descent": 0.02405618847956248,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0030555125458704424
+        },
+        "locker": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.002201358205638826,
+          "mean_pair_mass": 0.006198933820996899,
+          "median_abs_gap": 0.0009835125820245594,
+          "mean_abs_gap": 0.0050557372414914425,
+          "median_gold_conditional": 0.48718671072107694,
+          "native_kl_pushes_gold_over_foil": 18,
+          "native_kl_pushes_foil_over_gold": 14,
+          "mean_native_contrast_descent": 0.0016840876537571603,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.015167211724474328
+        },
+        "letter": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.006950728478841484,
+          "mean_pair_mass": 0.007494060344470199,
+          "median_abs_gap": 0.0021242060465738177,
+          "mean_abs_gap": 0.0019405027051107027,
+          "median_gold_conditional": 0.4949665448250329,
+          "native_kl_pushes_gold_over_foil": 18,
+          "native_kl_pushes_foil_over_gold": 14,
+          "mean_native_contrast_descent": -0.0063664558801974636,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.005821508115332108
+        },
+        "colour": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0013457942695822567,
+          "mean_pair_mass": 0.0017673105403446243,
+          "median_abs_gap": 0.00046488461521221325,
+          "mean_abs_gap": 0.0007261907148858882,
+          "median_gold_conditional": 0.5025330992776903,
+          "native_kl_pushes_gold_over_foil": 17,
+          "native_kl_pushes_foil_over_gold": 15,
+          "mean_native_contrast_descent": 0.009509694042662886,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0021785721446576645
+        },
+        "join": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0005263899292913266,
+          "mean_pair_mass": 0.0006218035217671058,
+          "median_abs_gap": 8.635226913611405e-05,
+          "mean_abs_gap": 0.0001377511681539545,
+          "median_gold_conditional": 0.49783787094306853,
+          "native_kl_pushes_gold_over_foil": 21,
+          "native_kl_pushes_foil_over_gold": 11,
+          "mean_native_contrast_descent": 0.023585759422019237,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0004132535044618635
+        }
+      }
+    },
+    "107": {
+      "all": {
+        "observations": 160,
+        "teacher_prefers_gold": 79,
+        "teacher_prefers_foil": 81,
+        "teacher_ties": 0,
+        "median_pair_mass": 0.0017656661802902818,
+        "mean_pair_mass": 0.003612907006026944,
+        "median_abs_gap": 0.0007881593919591978,
+        "mean_abs_gap": 0.0017959927626179707,
+        "median_gold_conditional": 0.4905900046828681,
+        "native_kl_pushes_gold_over_foil": 90,
+        "native_kl_pushes_foil_over_gold": 70,
+        "mean_native_contrast_descent": 0.020405076555874757,
+        "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0053879782878539124
+      },
+      "fields": {
+        "letter": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.007094979344401509,
+          "mean_pair_mass": 0.007818844147550408,
+          "median_abs_gap": 0.002142992801964283,
+          "mean_abs_gap": 0.002252932252304163,
+          "median_gold_conditional": 0.49496511571981794,
+          "native_kl_pushes_gold_over_foil": 19,
+          "native_kl_pushes_foil_over_gold": 13,
+          "mean_native_contrast_descent": 0.04147917561272152,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0067587967569124885
+        },
+        "colour": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0013214978825999424,
+          "mean_pair_mass": 0.0016946892933447089,
+          "median_abs_gap": 0.0004566705320030451,
+          "mean_abs_gap": 0.0006428867823160545,
+          "median_gold_conditional": 0.5014580822247026,
+          "native_kl_pushes_gold_over_foil": 16,
+          "native_kl_pushes_foil_over_gold": 16,
+          "mean_native_contrast_descent": 0.02410898942116546,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0019286603469481634
+        },
+        "join": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.0005284040926198941,
+          "mean_pair_mass": 0.0006938794258530834,
+          "median_abs_gap": 0.00010431666669319384,
+          "mean_abs_gap": 0.00017548201367389993,
+          "median_gold_conditional": 0.49783839338091995,
+          "native_kl_pushes_gold_over_foil": 19,
+          "native_kl_pushes_foil_over_gold": 13,
+          "mean_native_contrast_descent": 0.005523927455868716,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0005264460410216998
+        },
+        "time": {
+          "observations": 32,
+          "teacher_prefers_gold": 16,
+          "teacher_prefers_foil": 16,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.001391306592267938,
+          "mean_pair_mass": 0.0015662378432352853,
+          "median_abs_gap": 0.0009606539679225534,
+          "mean_abs_gap": 0.0007896568472460785,
+          "median_gold_conditional": 0.4939702899692791,
+          "native_kl_pushes_gold_over_foil": 18,
+          "native_kl_pushes_foil_over_gold": 14,
+          "mean_native_contrast_descent": 0.008333752044336507,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.0023689705417382356
+        },
+        "locker": {
+          "observations": 32,
+          "teacher_prefers_gold": 15,
+          "teacher_prefers_foil": 17,
+          "teacher_ties": 0,
+          "median_pair_mass": 0.002231558843050152,
+          "mean_pair_mass": 0.0062908843201512354,
+          "median_abs_gap": 0.0010898636828642339,
+          "mean_abs_gap": 0.005119005917549657,
+          "median_gold_conditional": 0.48000517742929844,
+          "native_kl_pushes_gold_over_foil": 18,
+          "native_kl_pushes_foil_over_gold": 14,
+          "mean_native_contrast_descent": 0.022579538245281583,
+          "mean_aligned_minus_reversed_kl_descent_at_same_student": 0.015357017752648972
+        }
+      }
+    }
+  },
+  "reference_comparisons": {
+    "ce-42": {
+      "tensors_identical": 91,
+      "reference_sha256": "84a47e4e51cd3098aa350bc24998d6fce96a50065c948e901c5b7f7549b0d1c6",
+      "source": "previous official native training"
+    },
+    "native-42": {
+      "tensors_identical": 91,
+      "reference_sha256": "59825d258c58a49d7d491e986c0f3dda4e9f8fa80eb49842fd3d29add7b50970",
+      "source": "previous official native training"
+    },
+    "ce-73": {
+      "tensors_identical": 91,
+      "reference_sha256": "435fae8c4c7a195c08341aceac761b00e4e5ac319cacb817357e245b03a5f750",
+      "source": "previous official native training"
+    },
+    "native-73": {
+      "tensors_identical": 91,
+      "reference_sha256": "e6343d31bbd2dfcfb74a0e132a5414476c3c7da45dba86a2ecb2fbd579f39dd9",
+      "source": "previous official native training"
+    },
+    "ce-107": {
+      "tensors_identical": 91,
+      "reference_sha256": "59d7c30200adb02a4eef8264677e5a9d0b0c5f7ba64e6d453b676c32f5b05260",
+      "source": "direct native trainer"
+    },
+    "native-107": {
+      "tensors_identical": 91,
+      "reference_sha256": "1c05783fa93057b0744bf05d9108169777e15eaa7f998265b891cb4a0f7727ca",
+      "source": "direct native trainer"
+    }
+  },
+  "method": "Native full-vocabulary probability at T=1.5 on the first differing canonical answer ID; missing-source rows untouched. Per-label derivative before multiplying the KL coefficient and dividing by all active labels.",
+  "choice_position_checks": 2880,
+  "finite_difference_max_abs_error": 2.4692781153135e-10
+}
