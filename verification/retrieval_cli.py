@@ -126,6 +126,25 @@ def main():
             completed_pairs=completed_pairs,same_nonabstaining_answer=repeated,always_abstained=refusals)
         result["crossed_queries"][name] = dict(queries=2,facts=2,identical_row_order_scores=len(seen))
         report.unlink()
+    result["cited_responses"] = {}
+    for name, extra in (("native",native_args),("transformers",["--load_from",str(hf)])):
+        completed = run(tree,[*extra,"--retrieval_citations"])
+        assert completed.returncode == 0, completed.stdout
+        data = json.loads(report.read_bytes())
+        assert data["settings"]["retrieval_citations"] and "sources" in data["settings"]["instruction"]
+        grouped = data["summary"]["changed_queries"]["paired_orders"]
+        assert grouped["eligible_pairs"] == 2 and grouped["scored_pairs"] == 0
+        for mode in ("ranked","reversed","without_support"):
+            runs = [c["runs"][mode] for c in data["cases"]]
+            counts = data["summary"]["citations"][mode]
+            assert counts["conditions"] == len(runs) == 4
+            assert counts["valid_json_response"] == sum(r["citation_status"]=="valid" for r in runs)
+            assert counts["answer_and_sources_exact"] == sum(r["answer_and_sources_exact"] for r in runs)
+            assert counts["cited_unseen_source"] == sum(bool(r["unknown_source_ids"]) for r in runs)
+            assert all("raw" in r and "cited_source_ids" in r for r in runs)
+        result["cited_responses"][name] = dict(cases=len(data["cases"]),paired_denominator=grouped["eligible_pairs"],
+                                               answers_and_sources_exact=grouped["answer_and_sources_exact"])
+        report.unlink()
     print(json.dumps(result))
 
 
