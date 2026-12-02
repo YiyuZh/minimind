@@ -57,5 +57,17 @@
   "official_sha256": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
   "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
   "cuda": "12.4",
-  "disk_available_gib": 37.01
+  "disk_available_gib": 37.01,
+  "published_json_lf_sha256": {
+    "plan.json": "1a8798ff838d72de5577b3157125fa81ee183cceb0bf4686df865f9ed916d509",
+    "matrix.json": "19294937306844cfa271ec2a132764f878f8180e9099676963799f6137500316",
+    "outcomes.json": "92078e8f2ca6781be60115fbf7528c94f43a969413a964a3412522573b3e45fe",
+    "context.json": "f268b7d18f52a819a866b4bf837b6323e1272ac805cce8ef797f26ca37a48c7b",
+    "stops.json": "2d0fb9d477c3439571901cbf93ca4760133115aec5e0b1a59f86776b104f5f2d",
+    "held-documents.jsonl": "0ce4a7a415be96ca38d1dace64253749883267f1edfdd918a810dee6855b61d1",
+    "coverage.json": "3b6f1312efa7cf7d491cc52b1a184336370a8bf5ad73f358e57e84ba839bd235",
+    "windows-cli.json": "3022371c8c6c7d0c89f590aba963b6065f7c59961dab3eea1b52cb4a0c900190",
+    "unit-summary.json": "ea42beb4ddba788b8bf74b7fbf54aec3ddff3a4f15c467e586f08a986b58c245",
+    "official-stages.json": "83543d8be77378f8f5e907adb1fc1479545ac62a106fd9483753d633ff636f1d"
+  }
 }
