@@ -1,0 +1,46 @@
+{
+  "source_study": "8106771c3911b6ea806012de8513220640a4b486",
+  "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "evaluator": "c98a272779492a0f534093df92bfbafb2cc8ea16",
+  "original_plan": "65b90c67f73aa23f93d0c7f5a830d2bd29476ff2c8825f6737e87bb7e90cb4d9",
+  "question": "At width 340, does using only the question to select a window in each ranked passage improve actual grounded answers against equal-budget leading windows?",
+  "methods": [
+    "leading",
+    "query"
+  ],
+  "arms": [
+    "ce",
+    "kd_official"
+  ],
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "previous_students": [
+    "ce-73",
+    "kd_official-73",
+    "kd_adapted-73"
+  ],
+  "fit": {
+    "length": 340,
+    "epochs": 2,
+    "lr": 0.00012,
+    "batch_size": 4,
+    "updates": 192,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5
+  },
+  "training": "The same 192 frozen training questions and their 192 alternate views are used in both arms. Preserve the upstream-style document-level answer targets, even when clipping removes the supporting span. All methods must expose exactly the same assistant-token sequences and seed-specific batch order. Every fit starts from the released dense 64M checkpoint; KD uses the released 198M MoE. Target visibility is measured separately.",
+  "evaluation": "Run the native greedy CLI with a 48-token completion budget and stable A/B/C labels on both clipped views of the same held 48 question pairs. Include all 12 new students, both released weights and three previous 904-token students. For each alternative DRCD answer, require a retrieved interval to cover its annotated Unicode source interval and match its evidence text. Independently compare this to document-ID scoring on exactly the same generations. Evaluate the 39 previously adjudicated questions separately.",
+  "primary": "For each training loss, compare query-trained and query-evaluated against leading-trained and leading-evaluated. A complete success needs a reference answer with its own visible span-derived citation in both orders of the positive view and a valid empty-source refusal on the alternate view in both orders. Retain 48 in every denominator, including positives that lost all annotated spans. Require at least four additional complete pairs in two of three seeds, no decrease in any seed and no decrease exceeding four missing-view refusals at any seed.",
+  "secondary": "Report a crossed inference-only comparison on both sets of contexts for every fixed checkpoint; the subsets with evidence in both, only one, or neither; primary-span and any-alias coverage; valid JSON, joint positives, missed positives and abstentions. Repeated text outside its annotated offset is not counted as the evidence span. Independent review of cropped cases can flag semantic support beyond an extractive span.",
+  "control": "The test panels, methods, optimizer budget and scoring rule were fixed before reading any new trained weights or generated outputs.",
+  "input_hashes": {
+    "coordinates": "6d7ae217bf60d9ba6c7c67240bdb6f2f07a3fdd1faebcfac34418a88c1fb991e",
+    "converter": "af5fd11b45cd12242d2df28aee3cb85ef7155ad3decc59b9a2758e02b3432401",
+    "builder": "f0327112d7753890d4bffc97b133512a25526408008fe594ab42ee84f8e9eb2c",
+    "runner": "0068c7f303b6646ea3a0b788c63b9a2c5e193add3166dac841b88a310c5fff8c",
+    "coordinates_builder": "97dba3c6fcab78b4becbbcf66f8f48af93e0ede709a9f41a3938f1953830d9df"
+  }
+}
