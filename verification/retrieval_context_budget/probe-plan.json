@@ -1,0 +1,8 @@
+{
+  "population": "All 17 native checkpoints and all 48 held positives per window method; no selection using new student generations.",
+  "timing": "Secondary explanatory probe specified after reading the prepared evidence windows and the released dense generator's zero paired hits, before comparing any new student generations.",
+  "counterfactual": "For each ranked and reversed view rotate the A/B/C labels cyclically three times, preserving the same passage texts and order. Teacher-force the shared nonempty citation prefix. For the fixed A/B/C candidate token immediately after the shared prefix count a source selection as correct only if its logit is strictly higher than the other two.",
+  "extraction": "Separately teacher-force each of the three source labels before the identical serialized primary answer. Compare mean negative log likelihood of the answer's token positions (including a token that straddles an answer boundary) after the correct source ID against the mean of both wrong IDs. Verify identical target token IDs for each contrast. This measures teacher-forced answer probability rather than generated answer accuracy.",
+  "panels": "Report correct source in both orders before rotation and in all six conditions for each method, both the 48 document positives and the subset retaining the primary DRCD span (16 or 31). Report the mean per-question NLL advantage for primaries with the span, averaging the two orders and three renamings.",
+  "models": "Match published native evaluation receipt weight digests; HF 4.57.6 MiniMind FP16, CPU-prepared layouts, right padding and attention masks. For rotation zero the rendered prompt digest must equal the native greedy report. Numeric ties fail strict source preference."
+}
