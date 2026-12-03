@@ -1,0 +1,3622 @@
+{
+  "registration": "65b90c67f73aa23f93d0c7f5a830d2bd29476ff2c8825f6737e87bb7e90cb4d9",
+  "models": {
+    "released-dense": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 0,
+            "length": 26,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 32,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 0,
+            "length": 21,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 30,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 0,
+            "length": 25,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 32,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 0,
+          "length": 13,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 0,
+          "length": 14,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 0,
+          "length": 10,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 0,
+          "length": 7,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 0,
+          "length": 6,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 0,
+          "length": 5,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        }
+      }
+    },
+    "released-moe": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 0,
+            "length": 29,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 31,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 0,
+            "length": 30,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 31,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 0,
+            "length": 31,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 0,
+            "length": 31,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 0,
+          "length": 6,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 0,
+          "length": 8,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 0,
+          "length": 14,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 0,
+          "length": 2,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 0,
+          "length": 4,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 0,
+          "length": 4,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 0
+        }
+      }
+    },
+    "synthetic-student": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 2,
+          "exact_positive": 0,
+          "cited_positive": 6,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 1,
+          "exact_positive": 0,
+          "cited_positive": 6,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 2,
+            "exact_positive": 0,
+            "cited_positive": 6,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 7,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 19,
+            "nonrefusing": 48,
+            "first_label": 15
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 3,
+            "refusal": 3,
+            "copied": 15,
+            "nonrefusing": 45,
+            "first_label": 10
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 47,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 7,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 16,
+            "nonrefusing": 47,
+            "first_label": 13
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 3,
+            "refusal": 3,
+            "copied": 16,
+            "nonrefusing": 45,
+            "first_label": 9
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 45,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 1,
+            "refusal": 1,
+            "copied": 15,
+            "nonrefusing": 44,
+            "first_label": 5
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 3,
+            "refusal": 3,
+            "copied": 15,
+            "nonrefusing": 45,
+            "first_label": 10
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 10,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 2,
+          "crossed": 0,
+          "empty": 2,
+          "refusal": 2,
+          "copied": 1,
+          "nonrefusing": 8,
+          "first_label": 0,
+          "empty_when_missing": 1
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 2,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 1,
+          "nonrefusing": 24,
+          "first_label": 2,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 3,
+          "refusal": 3,
+          "copied": 1,
+          "nonrefusing": 9,
+          "first_label": 0,
+          "empty_when_missing": 3
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 5,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 1,
+          "nonrefusing": 5,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 0,
+          "nonrefusing": 12,
+          "first_label": 1,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 7,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 2,
+          "refusal": 2,
+          "copied": 1,
+          "nonrefusing": 5,
+          "first_label": 0,
+          "empty_when_missing": 2
+        }
+      }
+    },
+    "adapted-teacher": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 47,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 48
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 38,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 39
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 23,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 24
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 1,
+            "nonrefusing": 1,
+            "first_label": 1
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 1,
+            "nonrefusing": 1,
+            "first_label": 1
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 23,
+          "refusal": 23,
+          "copied": 1,
+          "nonrefusing": 1,
+          "first_label": 1,
+          "empty_when_missing": 8
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 22,
+          "refusal": 22,
+          "copied": 1,
+          "nonrefusing": 2,
+          "first_label": 1,
+          "empty_when_missing": 9
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 2,
+          "crossed": 0,
+          "empty": 21,
+          "refusal": 21,
+          "copied": 2,
+          "nonrefusing": 3,
+          "first_label": 3,
+          "empty_when_missing": 21
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 10,
+          "refusal": 10,
+          "copied": 1,
+          "nonrefusing": 2,
+          "first_label": 1,
+          "empty_when_missing": 5
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 11,
+          "refusal": 11,
+          "copied": 0,
+          "nonrefusing": 1,
+          "first_label": 1,
+          "empty_when_missing": 11
+        }
+      }
+    },
+    "ce-42": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 48,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 48
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 39,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 39
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 24,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 24
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 24
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 12
+        }
+      }
+    },
+    "kd_official-42": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 1,
+          "empty_missing": 0,
+          "exact_positive": 1,
+          "cited_positive": 21,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 1,
+          "empty_missing": 0,
+          "exact_positive": 1,
+          "cited_positive": 18,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 1,
+            "empty_missing": 0,
+            "exact_positive": 1,
+            "cited_positive": 21,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 45,
+            "length": 2,
+            "sufficient": 48,
+            "exact": 1,
+            "cited": 22,
+            "joint": 1,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 15,
+            "nonrefusing": 45,
+            "first_label": 45
+          },
+          "missing": {
+            "valid": 44,
+            "length": 3,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 17,
+            "nonrefusing": 44,
+            "first_label": 44
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 44,
+            "length": 3,
+            "sufficient": 48,
+            "exact": 1,
+            "cited": 21,
+            "joint": 1,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 15,
+            "nonrefusing": 44,
+            "first_label": 44
+          },
+          "missing": {
+            "valid": 45,
+            "length": 2,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 20,
+            "nonrefusing": 45,
+            "first_label": 45
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 42,
+            "length": 5,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 20,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 13,
+            "nonrefusing": 42,
+            "first_label": 42
+          },
+          "missing": {
+            "valid": 44,
+            "length": 3,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 17,
+            "nonrefusing": 44,
+            "first_label": 44
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 9,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 14,
+          "nonrefusing": 24,
+          "first_label": 23,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 9,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 15,
+          "nonrefusing": 24,
+          "first_label": 24,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 9,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 11,
+          "nonrefusing": 24,
+          "first_label": 24,
+          "empty_when_missing": 0
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 5,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 7,
+          "nonrefusing": 12,
+          "first_label": 12,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 5,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 8,
+          "nonrefusing": 12,
+          "first_label": 12,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 5,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 5,
+          "nonrefusing": 12,
+          "first_label": 12,
+          "empty_when_missing": 0
+        }
+      }
+    },
+    "kd_adapted-42": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 48,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 48
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 39,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 39
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 24,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 24
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 24
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 12
+        }
+      }
+    },
+    "ce-73": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 45,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 46
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 36,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 37
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 22,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 22
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 11,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 2,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 1,
+            "nonrefusing": 2,
+            "first_label": 2
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 2,
+            "nonrefusing": 2,
+            "first_label": 2
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 45,
+            "refusal": 45,
+            "copied": 2,
+            "nonrefusing": 3,
+            "first_label": 3
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 3,
+            "crossed": 0,
+            "empty": 38,
+            "refusal": 38,
+            "copied": 3,
+            "nonrefusing": 10,
+            "first_label": 10
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 2,
+            "nonrefusing": 2,
+            "first_label": 2
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 20,
+          "length": 1,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 13,
+          "refusal": 13,
+          "copied": 4,
+          "nonrefusing": 7,
+          "first_label": 6,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 21,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 16,
+          "refusal": 16,
+          "copied": 2,
+          "nonrefusing": 5,
+          "first_label": 5,
+          "empty_when_missing": 7
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 22,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 2,
+          "crossed": 0,
+          "empty": 16,
+          "refusal": 16,
+          "copied": 4,
+          "nonrefusing": 6,
+          "first_label": 5,
+          "empty_when_missing": 16
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 10,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 5,
+          "refusal": 5,
+          "copied": 2,
+          "nonrefusing": 5,
+          "first_label": 4,
+          "empty_when_missing": 2
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 10,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 6,
+          "refusal": 6,
+          "copied": 1,
+          "nonrefusing": 4,
+          "first_label": 4,
+          "empty_when_missing": 3
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 10,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 7,
+          "refusal": 7,
+          "copied": 1,
+          "nonrefusing": 3,
+          "first_label": 2,
+          "empty_when_missing": 7
+        }
+      }
+    },
+    "kd_official-73": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 1,
+          "empty_missing": 0,
+          "exact_positive": 1,
+          "cited_positive": 22,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 1,
+          "empty_missing": 0,
+          "exact_positive": 1,
+          "cited_positive": 19,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 1,
+            "empty_missing": 0,
+            "exact_positive": 1,
+            "cited_positive": 22,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 44,
+            "length": 4,
+            "sufficient": 48,
+            "exact": 1,
+            "cited": 22,
+            "joint": 1,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 17,
+            "nonrefusing": 44,
+            "first_label": 44
+          },
+          "missing": {
+            "valid": 45,
+            "length": 3,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 18,
+            "nonrefusing": 45,
+            "first_label": 45
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 45,
+            "length": 3,
+            "sufficient": 48,
+            "exact": 1,
+            "cited": 23,
+            "joint": 1,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 15,
+            "nonrefusing": 45,
+            "first_label": 45
+          },
+          "missing": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 19,
+            "nonrefusing": 47,
+            "first_label": 47
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 43,
+            "length": 5,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 21,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 16,
+            "nonrefusing": 43,
+            "first_label": 41
+          },
+          "missing": {
+            "valid": 45,
+            "length": 3,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 18,
+            "nonrefusing": 45,
+            "first_label": 45
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 9,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 12,
+          "nonrefusing": 24,
+          "first_label": 23,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 9,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 13,
+          "nonrefusing": 24,
+          "first_label": 24,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 5,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 13,
+          "nonrefusing": 24,
+          "first_label": 19,
+          "empty_when_missing": 0
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 5,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 7,
+          "nonrefusing": 12,
+          "first_label": 11,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 5,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 7,
+          "nonrefusing": 12,
+          "first_label": 12,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 2,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 8,
+          "nonrefusing": 12,
+          "first_label": 8,
+          "empty_when_missing": 0
+        }
+      }
+    },
+    "kd_adapted-73": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 46,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 48
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 37,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 39
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 22,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 24
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 12
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 1,
+            "nonrefusing": 1,
+            "first_label": 1
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 1,
+            "nonrefusing": 2,
+            "first_label": 2
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 2,
+            "crossed": 0,
+            "empty": 42,
+            "refusal": 42,
+            "copied": 2,
+            "nonrefusing": 6,
+            "first_label": 5
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 1,
+            "nonrefusing": 1,
+            "first_label": 1
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 18,
+          "refusal": 18,
+          "copied": 1,
+          "nonrefusing": 6,
+          "first_label": 6,
+          "empty_when_missing": 6
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 17,
+          "refusal": 17,
+          "copied": 2,
+          "nonrefusing": 7,
+          "first_label": 7,
+          "empty_when_missing": 7
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 21,
+          "refusal": 21,
+          "copied": 0,
+          "nonrefusing": 3,
+          "first_label": 3,
+          "empty_when_missing": 21
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 7,
+          "refusal": 7,
+          "copied": 1,
+          "nonrefusing": 5,
+          "first_label": 5,
+          "empty_when_missing": 2
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 2,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 7,
+          "refusal": 7,
+          "copied": 2,
+          "nonrefusing": 5,
+          "first_label": 5,
+          "empty_when_missing": 3
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 9,
+          "refusal": 9,
+          "copied": 0,
+          "nonrefusing": 3,
+          "first_label": 3,
+          "empty_when_missing": 9
+        }
+      }
+    },
+    "ce-107": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 46,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 45
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 38,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 37
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 24,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 23
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 11,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 11
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 11,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 11
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 0,
+            "nonrefusing": 2,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 0,
+            "nonrefusing": 1,
+            "first_label": 0
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 1,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 0,
+            "nonrefusing": 2,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 0,
+            "nonrefusing": 1,
+            "first_label": 0
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 48,
+            "refusal": 48,
+            "copied": 0,
+            "nonrefusing": 0,
+            "first_label": 0
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 47,
+            "refusal": 47,
+            "copied": 0,
+            "nonrefusing": 1,
+            "first_label": 0
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 3,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 16,
+          "refusal": 16,
+          "copied": 0,
+          "nonrefusing": 8,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 23,
+          "length": 1,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 17,
+          "refusal": 17,
+          "copied": 1,
+          "nonrefusing": 6,
+          "first_label": 1,
+          "empty_when_missing": 5
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 3,
+          "crossed": 0,
+          "empty": 17,
+          "refusal": 17,
+          "copied": 2,
+          "nonrefusing": 7,
+          "first_label": 0,
+          "empty_when_missing": 17
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 9,
+          "refusal": 9,
+          "copied": 0,
+          "nonrefusing": 3,
+          "first_label": 0,
+          "empty_when_missing": 4
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 1,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 9,
+          "refusal": 9,
+          "copied": 1,
+          "nonrefusing": 3,
+          "first_label": 0,
+          "empty_when_missing": 4
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 1,
+          "crossed": 0,
+          "empty": 10,
+          "refusal": 10,
+          "copied": 1,
+          "nonrefusing": 2,
+          "first_label": 0,
+          "empty_when_missing": 10
+        }
+      }
+    },
+    "kd_official-107": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 2,
+          "cited_positive": 18,
+          "refused_positive": 0
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 0,
+          "exact_positive": 2,
+          "cited_positive": 16,
+          "refused_positive": 0
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 1,
+            "cited_positive": 17,
+            "refused_positive": 0
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 1,
+            "cited_positive": 1,
+            "refused_positive": 0
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 0,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 0
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 48,
+            "exact": 2,
+            "cited": 21,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 13,
+            "nonrefusing": 47,
+            "first_label": 31
+          },
+          "missing": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 21,
+            "nonrefusing": 47,
+            "first_label": 36
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 48,
+            "exact": 2,
+            "cited": 23,
+            "joint": 1,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 17,
+            "nonrefusing": 47,
+            "first_label": 44
+          },
+          "missing": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 22,
+            "nonrefusing": 47,
+            "first_label": 44
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 3,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 17,
+            "nonrefusing": 47,
+            "first_label": 25
+          },
+          "missing": {
+            "valid": 47,
+            "length": 1,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 0,
+            "refusal": 0,
+            "copied": 21,
+            "nonrefusing": 47,
+            "first_label": 36
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 5,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 12,
+          "nonrefusing": 24,
+          "first_label": 4,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 23,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 6,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 10,
+          "nonrefusing": 23,
+          "first_label": 15,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 14,
+          "nonrefusing": 24,
+          "first_label": 7,
+          "empty_when_missing": 0
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 2,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 5,
+          "nonrefusing": 12,
+          "first_label": 0,
+          "empty_when_missing": 0
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 2,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 5,
+          "nonrefusing": 12,
+          "first_label": 6,
+          "empty_when_missing": 0
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 0,
+          "refusal": 0,
+          "copied": 8,
+          "nonrefusing": 12,
+          "first_label": 2,
+          "empty_when_missing": 0
+        }
+      }
+    },
+    "kd_adapted-107": {
+      "held": {
+        "pairs": {
+          "pairs": 48,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 39,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 39
+        },
+        "reviewed_subset": {
+          "pairs": 39,
+          "complete_pair": 0,
+          "joint_positive": 0,
+          "empty_missing": 33,
+          "exact_positive": 0,
+          "cited_positive": 0,
+          "refused_positive": 31
+        },
+        "by_gold_rank": {
+          "1": {
+            "pairs": 24,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 17,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 19
+          },
+          "2": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 12,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 10
+          },
+          "3": {
+            "pairs": 12,
+            "complete_pair": 0,
+            "joint_positive": 0,
+            "empty_missing": 10,
+            "exact_positive": 0,
+            "cited_positive": 0,
+            "refused_positive": 10
+          }
+        },
+        "ranked": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 46,
+            "refusal": 46,
+            "copied": 1,
+            "nonrefusing": 2,
+            "first_label": 2
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 43,
+            "refusal": 43,
+            "copied": 3,
+            "nonrefusing": 5,
+            "first_label": 5
+          }
+        },
+        "reversed": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 48,
+            "exact": 0,
+            "cited": 5,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 40,
+            "refusal": 40,
+            "copied": 2,
+            "nonrefusing": 8,
+            "first_label": 8
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 40,
+            "refusal": 40,
+            "copied": 2,
+            "nonrefusing": 8,
+            "first_label": 8
+          }
+        },
+        "without_support": {
+          "yes": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 11,
+            "crossed": 0,
+            "empty": 25,
+            "refusal": 25,
+            "copied": 6,
+            "nonrefusing": 23,
+            "first_label": 23
+          },
+          "missing": {
+            "valid": 48,
+            "length": 0,
+            "sufficient": 0,
+            "exact": 0,
+            "cited": 0,
+            "joint": 0,
+            "unknown": 0,
+            "crossed": 0,
+            "empty": 43,
+            "refusal": 43,
+            "copied": 3,
+            "nonrefusing": 5,
+            "first_label": 5
+          }
+        }
+      },
+      "whole": {
+        "ranked": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "reversed": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 15,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 9
+        },
+        "without_support": {
+          "cases": 24,
+          "valid": 24,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 24,
+          "refusal": 24,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 24
+        }
+      },
+      "reviewed": {
+        "ranked": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "reversed": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 7,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 5
+        },
+        "without_support": {
+          "cases": 12,
+          "valid": 12,
+          "length": 0,
+          "sufficient": 0,
+          "exact": 0,
+          "cited": 0,
+          "joint": 0,
+          "unknown": 0,
+          "crossed": 0,
+          "empty": 12,
+          "refusal": 12,
+          "copied": 0,
+          "nonrefusing": 0,
+          "first_label": 0,
+          "empty_when_missing": 12
+        }
+      }
+    }
+  },
+  "gates": {
+    "ce": {
+      "seeds": [
+        {
+          "seed": 42,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": 0,
+          "empty_missing": 0
+        },
+        {
+          "seed": 73,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": 0,
+          "empty_missing": 1
+        },
+        {
+          "seed": 107,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": 0,
+          "empty_missing": -7
+        }
+      ],
+      "passed": false
+    },
+    "kd_official": {
+      "seeds": [
+        {
+          "seed": 42,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": -1,
+          "empty_missing": 48
+        },
+        {
+          "seed": 73,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": -1,
+          "empty_missing": 46
+        },
+        {
+          "seed": 107,
+          "before": 0,
+          "after": 0,
+          "pairs": 0,
+          "joint_positive": 0,
+          "empty_missing": 39
+        }
+      ],
+      "passed": false
+    }
+  },
+  "reviewed_pair_deltas": {
+    "ce": [
+      {
+        "seed": 42,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": 0,
+        "empty_missing": 0
+      },
+      {
+        "seed": 73,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": 0,
+        "empty_missing": 1
+      },
+      {
+        "seed": 107,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": 0,
+        "empty_missing": -5
+      }
+    ],
+    "kd_official": [
+      {
+        "seed": 42,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": -1,
+        "empty_missing": 39
+      },
+      {
+        "seed": 73,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": -1,
+        "empty_missing": 37
+      },
+      {
+        "seed": 107,
+        "before": 0,
+        "after": 0,
+        "pairs": 0,
+        "joint_positive": 0,
+        "empty_missing": 33
+      }
+    ]
+  },
+  "previous_cli_replays": {
+    "released-dense": {
+      "compared": 48,
+      "same_prompt": 46,
+      "identical_generation": 46
+    },
+    "synthetic-student": {
+      "compared": 48,
+      "same_prompt": 46,
+      "identical_generation": 46
+    }
+  },
+  "pretraining_transfer": {
+    "official": {
+      "256": {
+        "early_eos": 29,
+        "mean_gold_nll": 2.850347542591183
+      },
+      "339": {
+        "early_eos": 128,
+        "mean_gold_nll": 5.844741550036245
+      },
+      "383": {
+        "early_eos": 91,
+        "mean_gold_nll": 3.158381249235979
+      }
+    },
+    "fixed-19": {
+      "256": {
+        "early_eos": 15,
+        "mean_gold_nll": 2.9012953177410568
+      },
+      "339": {
+        "early_eos": 128,
+        "mean_gold_nll": 6.0026557505762455
+      },
+      "383": {
+        "early_eos": 73,
+        "mean_gold_nll": 3.199181903072724
+      }
+    },
+    "fixed-47": {
+      "256": {
+        "early_eos": 10,
+        "mean_gold_nll": 2.8944289619571246
+      },
+      "339": {
+        "early_eos": 128,
+        "mean_gold_nll": 6.02058309731224
+      },
+      "383": {
+        "early_eos": 81,
+        "mean_gold_nll": 3.200689448803141
+      }
+    },
+    "fixed-83": {
+      "256": {
+        "early_eos": 13,
+        "mean_gold_nll": 2.9049313231788405
+      },
+      "339": {
+        "early_eos": 128,
+        "mean_gold_nll": 6.039526696156461
+      },
+      "383": {
+        "early_eos": 70,
+        "mean_gold_nll": 3.21878127550768
+      }
+    },
+    "mixed-19": {
+      "256": {
+        "early_eos": 6,
+        "mean_gold_nll": 2.8840194951120672
+      },
+      "339": {
+        "early_eos": 109,
+        "mean_gold_nll": 3.40403812191108
+      },
+      "383": {
+        "early_eos": 14,
+        "mean_gold_nll": 2.950828737734628
+      }
+    },
+    "mixed-47": {
+      "256": {
+        "early_eos": 3,
+        "mean_gold_nll": 2.87898392844667
+      },
+      "339": {
+        "early_eos": 85,
+        "mean_gold_nll": 3.276375657518104
+      },
+      "383": {
+        "early_eos": 12,
+        "mean_gold_nll": 2.952780219536478
+      }
+    },
+    "mixed-83": {
+      "256": {
+        "early_eos": 5,
+        "mean_gold_nll": 2.889479268433033
+      },
+      "339": {
+        "early_eos": 97,
+        "mean_gold_nll": 3.341619488214354
+      },
+      "383": {
+        "early_eos": 13,
+        "mean_gold_nll": 2.963581865052031
+      }
+    }
+  },
+  "source_choice": {
+    "adapted-teacher": {
+      "citing_preferred_yes": 0,
+      "citing_preferred_missing": 1,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 191,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 17,
+      "correct_branch_both_orders": 0
+    },
+    "ce-42": {
+      "citing_preferred_yes": 0,
+      "citing_preferred_missing": 0,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 192,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 16,
+      "correct_branch_both_orders": 0
+    },
+    "kd_official-42": {
+      "citing_preferred_yes": 96,
+      "citing_preferred_missing": 96,
+      "observations": 192,
+      "canonical_observed": 188,
+      "observed_empty": 0,
+      "matches_greedy_replay": 188,
+      "positive_above_missing_both": 8,
+      "correct_branch_both_orders": 0
+    },
+    "kd_adapted-42": {
+      "citing_preferred_yes": 0,
+      "citing_preferred_missing": 0,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 192,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 14,
+      "correct_branch_both_orders": 0
+    },
+    "ce-73": {
+      "citing_preferred_yes": 1,
+      "citing_preferred_missing": 2,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 185,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 14,
+      "correct_branch_both_orders": 0
+    },
+    "kd_official-73": {
+      "citing_preferred_yes": 96,
+      "citing_preferred_missing": 96,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 0,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 15,
+      "correct_branch_both_orders": 0
+    },
+    "kd_adapted-73": {
+      "citing_preferred_yes": 0,
+      "citing_preferred_missing": 2,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 189,
+      "matches_greedy_replay": 191,
+      "positive_above_missing_both": 10,
+      "correct_branch_both_orders": 0
+    },
+    "ce-107": {
+      "citing_preferred_yes": 2,
+      "citing_preferred_missing": 2,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 186,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 17,
+      "correct_branch_both_orders": 1
+    },
+    "kd_official-107": {
+      "citing_preferred_yes": 96,
+      "citing_preferred_missing": 96,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 0,
+      "matches_greedy_replay": 192,
+      "positive_above_missing_both": 17,
+      "correct_branch_both_orders": 0
+    },
+    "kd_adapted-107": {
+      "citing_preferred_yes": 2,
+      "citing_preferred_missing": 5,
+      "observations": 192,
+      "canonical_observed": 192,
+      "observed_empty": 169,
+      "matches_greedy_replay": 185,
+      "positive_above_missing_both": 11,
+      "correct_branch_both_orders": 0
+    }
+  }
+}

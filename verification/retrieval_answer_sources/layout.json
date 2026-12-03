@@ -1,0 +1,9 @@
+{
+  "rows": 384,
+  "variants": 4,
+  "max_length": 897,
+  "padded_length": 904,
+  "tokens": 39784,
+  "input_sha256": "cb5dbf9a5d36449c77fd7791639b01d20f77f9793c716ec3365b40a851ad7d95",
+  "label_sha256": "ffc6cd4a7e5182287d6dabe93aea6ebf97edfca0e0c9016daad0de7a3f41fcf7"
+}
