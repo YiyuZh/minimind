@@ -165,6 +165,33 @@ def main():
         assert all(row["runs"]["ranked"] == row["runs"]["reversed"] for row in data["cases"])
         result["matched_sufficiency"][name] = counts
         report.unlink()
+    label_file = work/"external-source-ids.jsonl"
+    sample = {"id": "lookup", "question": "Which value?", "answers": ["2"], "support_ids": ["archive/key-99"],
+              "passages": [{"id": "archive/key-07", "text": "neighbor"}, {"id": "archive/key-99", "text": "value 2"}]}
+    label_file.write_text(json.dumps(sample)+"\n", encoding="utf8")
+    base_args[2] = str(label_file)
+    result["local_citations"] = {}
+    for name, extra in (("native",native_args), ("transformers",["--load_from",str(hf)])):
+        def citation_report(*mode):
+            completed = run(tree,[*extra,"--retrieval_citations",*mode])
+            assert completed.returncode == 0, completed.stdout
+            data = json.loads(report.read_bytes())
+            report.unlink()
+            return data
+
+        original = citation_report()
+        assert original == citation_report("source")
+        data = citation_report("local")
+        row = data["cases"][0]
+        assert data["settings"]["retrieval_citation_labels"] == "local"
+        assert row["citation_labels"] == {"A":"archive/key-07","B":"archive/key-99"}
+        expected = (["[A] neighbor", "[B] value 2"], ["[B] value 2", "[A] neighbor"], ["[A] neighbor"])
+        for mode, lines in zip(("ranked","reversed","without_support"),expected,strict=True):
+            raw = row["runs"][mode]
+            assert [l for l in raw["prompt"].splitlines() if l.startswith("[")] == lines
+            assert "archive/key-" not in raw["prompt"] and "cited_labels" in raw
+        assert data["summary"]["generation"]["calls"] == original["summary"]["generation"]["calls"] == 3
+        result["local_citations"][name] = {"default_equal_to_source": True, "labels": row["citation_labels"], "conditions": 3}
     print(json.dumps(result))
 
 
