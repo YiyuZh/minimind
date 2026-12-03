@@ -1,0 +1,44 @@
+{
+  "corpus_sha256": "e236df03861ba241bd7b29628cd48b3b8e339c60137e041a4358b5320ed61928",
+  "ranked_ids_sha256": "643b3cdd044f17b583b0882cf93f4327fe17543a5e3b6de7f79f7a99dda59375",
+  "script_sha256": "bd69984c9a7b921ef73d1c2806aeb27c62f1c59f0795ac7b67797eaf6e8c0b05",
+  "selector_sha256": "4edf8a9e6d5686bb50f5282c0e29fa5f16b25b11cfedeb29ff27c9c808936fb1",
+  "articles": 383,
+  "documents": 1000,
+  "methods": {
+    "leading": {
+      "questions": 3524,
+      "with_valid_offset": 3524,
+      "document_in_top3": 3452,
+      "any_string_in_gold_excerpt": 855,
+      "any_string_in_any_excerpt": 936,
+      "any_annotated_occurrence": 645,
+      "possible_annotated_occurrence": 645,
+      "primary_occurrence": 621,
+      "multiple_possible_locations": 0,
+      "ambiguous_offset_score": 0,
+      "original_document_but_no_annotated_occurrence": 2807
+    },
+    "query": {
+      "questions": 3524,
+      "with_valid_offset": 3524,
+      "document_in_top3": 3452,
+      "any_string_in_gold_excerpt": 2131,
+      "any_string_in_any_excerpt": 2181,
+      "any_annotated_occurrence": 2044,
+      "possible_annotated_occurrence": 2044,
+      "primary_occurrence": 1991,
+      "multiple_possible_locations": 0,
+      "ambiguous_offset_score": 0,
+      "original_document_but_no_annotated_occurrence": 1408
+    }
+  },
+  "paired": {
+    "both": 399,
+    "query_only": 1645,
+    "neither": 1234,
+    "leading_only": 246
+  },
+  "records_sha256": "941ec21ee3d9f53bfd342c477c5503e91121c446bf75c9b2de2fff3d916b1a7c",
+  "scope": "All original top-three BM25 passages for DRCD dev, clipped directly from full paragraphs without the 160-character prefilter used by the training experiment. Count registered extractive evidence in the annotated parent. A duplicated substring is counted as certainly covering the annotation only when all possible locations do. These are input-coverage measurements."
+}
