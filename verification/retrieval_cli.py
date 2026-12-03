@@ -192,6 +192,30 @@ def main():
             assert "archive/key-" not in raw["prompt"] and "cited_labels" in raw
         assert data["summary"]["generation"]["calls"] == original["summary"]["generation"]["calls"] == 3
         result["local_citations"][name] = {"default_equal_to_source": True, "labels": row["citation_labels"], "conditions": 3}
+    # Only one of the accepted values has its own evidence inside top-k.
+    linked_file = work/"answer-specific-sources.jsonl"
+    linked = {"id":"links","question":"Which waterway?", "passages":sample["passages"],
+              "answer_support_sets":{"canal":[["archive/key-99"]],"absent-reference":[["archive/hidden"]]}}
+    linked_file.write_text(json.dumps(linked)+"\n",encoding="utf8")
+    base_args[2] = str(linked_file)
+    result["answer_support_sets"] = {}
+    for name, extra in (("native",native_args), ("transformers",["--load_from",str(hf)])):
+        completed = run(tree,[*extra,"--retrieval_citations","local"])
+        assert completed.returncode == 0, completed.stdout
+        data = json.loads(report.read_bytes())
+        report.unlink()
+        row = data["cases"][0]
+        assert row["answers"] == ["canal","absent-reference"] and row["found_support_ids"] == ["archive/key-99"]
+        assert row["runs"]["without_support"]["source_ids"] == ["archive/key-07"]
+        for order, trial in row["runs"].items():
+            assert "absent-reference" not in trial["prompt"] and "archive/" not in trial["prompt"]
+            can_answer = trial["answer"] == "canal" and "archive/key-99" in trial["source_ids"]
+            assert trial["answer_supported_by_passages"] == can_answer
+            assert trial["answer_and_sources_exact"] == (can_answer and trial["citations_exact"])
+            crossed = trial["exact_answer"] and trial["citations_exact"] and not trial["answer_and_sources_exact"]
+            assert data["summary"]["citations"][order]["crossed_answer_and_sources"] == int(crossed)
+        result["answer_support_sets"][name] = {"accepted":len(row["answers"]),"visible_sources":row["found_support_ids"],
+                                              "conditions":len(row["runs"])}
     print(json.dumps(result))
 
 
