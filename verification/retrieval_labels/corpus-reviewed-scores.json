@@ -1,0 +1,56 @@
+{
+  "screened": 12,
+  "additional_supported_questions": 7,
+  "additional_supporting_passages": 8,
+  "overlap_without_confirmed_alternative": 5,
+  "native_sample": {
+    "released-source": {
+      "ranked": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 0
+      },
+      "reversed": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 0
+      }
+    },
+    "released-local": {
+      "ranked": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 0
+      },
+      "reversed": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 0
+      }
+    },
+    "student-local": {
+      "ranked": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 1
+      },
+      "reversed": {
+        "conditions": 16,
+        "reviewed_evidence_visible": 10,
+        "joint_with_reviewed_evidence": 0,
+        "no_reviewed_evidence": 6,
+        "empty_refusal_without_reviewed_evidence": 0
+      }
+    }
+  }
+}

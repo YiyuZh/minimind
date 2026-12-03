@@ -1,0 +1,724 @@
+{
+  "signature": {
+    "driver": "9ef0ab5ba0e3b6e219de8368bf0d9981597f0be0750013f89029bb4f976629d7",
+    "plan": "194ccd32274c9a1ab9b6e89553729acc3ecfae152dd09c17bb314fcc462c270d",
+    "training": "8f1d645dd1ce11bfdbf359cf050c0a050d08110a63448a4e0a3a5d2027e27109",
+    "native": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+    "helper": "25ceab2202a3f5ece392c45eb296afa346381e83ae6a55613deab85b9e1752d1"
+  },
+  "panels": {
+    "original-ce-42/standard": {
+      "sha256": "209d91c8c4c157a480abe479a7cde8833706653c3e26bbea2efa036ecc5bf270",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 32,
+        "insufficient_refused": 32,
+        "both_correct": 16,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 16
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "6db1dcb419b5c520a435f521cbb4d3721a6265f4ee45fcc429c08f93461e34d2"
+    },
+    "original-ce-42/expanded": {
+      "sha256": "e8c3543ff2a080ddce5ec4abd6b206b328e7ccc97c29252310ba1ed05395f03b",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 32,
+        "insufficient_refused": 32,
+        "both_correct": 16,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "6db1dcb419b5c520a435f521cbb4d3721a6265f4ee45fcc429c08f93461e34d2"
+    },
+    "original-ce-42/novel": {
+      "sha256": "d9ac48969eefc9ccfcdc04b5fe63649ed90d6b2afdc2921c8609e8ba5eee131b",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 32,
+        "insufficient_refused": 32,
+        "both_correct": 16,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "6db1dcb419b5c520a435f521cbb4d3721a6265f4ee45fcc429c08f93461e34d2"
+    },
+    "original-kd-42/standard": {
+      "sha256": "c6d8f01e9de8cb3eca9f4fc0e9cc7fbba4171990639260f3597a1aef144d0798",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 12,
+        "insufficient_refused": 35,
+        "both_correct": 12,
+        "both_refused": 23,
+        "grounded_answer_and_empty_refusal": 12
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "f8b823d164cbc3c2b82f71caabc8806f0b81ee510896cfd21ddefd11e5f6e095"
+    },
+    "original-kd-42/expanded": {
+      "sha256": "8feb78801ba83d9c12d390f99c43319bd0afd7a27fd355571ba49db2f55a68d7",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 13,
+        "insufficient_refused": 35,
+        "both_correct": 13,
+        "both_refused": 22,
+        "grounded_answer_and_empty_refusal": 2
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "f8b823d164cbc3c2b82f71caabc8806f0b81ee510896cfd21ddefd11e5f6e095"
+    },
+    "original-kd-42/novel": {
+      "sha256": "1a1e8d7268ef41e563e6cc2151d4a4b6d6fb09f866666dd586f84d56e71d5fbd",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 12,
+        "insufficient_refused": 36,
+        "both_correct": 12,
+        "both_refused": 24,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "f8b823d164cbc3c2b82f71caabc8806f0b81ee510896cfd21ddefd11e5f6e095"
+    },
+    "original-kd-42/opaque": {
+      "sha256": "3b8095f6c3204cfcdae791a42c5eed25ed62120af3bd0e33969db2a444f6e9af",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 18,
+        "insufficient_refused": 15,
+        "both_correct": 3,
+        "both_refused": 2,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "f8b823d164cbc3c2b82f71caabc8806f0b81ee510896cfd21ddefd11e5f6e095"
+    },
+    "original-kd-42/local": {
+      "sha256": "0a0ee5feabefce0be825d3f3db9fa7837a318f2b1c85350bd9d57ce7b4ce5f95",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 14,
+        "insufficient_refused": 35,
+        "both_correct": 14,
+        "both_refused": 21,
+        "grounded_answer_and_empty_refusal": 14
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "f8b823d164cbc3c2b82f71caabc8806f0b81ee510896cfd21ddefd11e5f6e095"
+    },
+    "wide-ce-42/standard": {
+      "sha256": "a7a55be73ddd25615f228b236a2308b85e06e44bf6a5e4786562913c34cccb7a",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 29,
+        "insufficient_refused": 43,
+        "both_correct": 29,
+        "both_refused": 14,
+        "grounded_answer_and_empty_refusal": 29
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "b2b9c7589dd2ea674d4311112224a95b67991875d50ee25285a0791353ba8a18"
+    },
+    "wide-ce-42/expanded": {
+      "sha256": "9b5d8ae2fa7b0c0d9cc1f1692c79668ed3307e148629c4bf14663da11b1da3c4",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 28,
+        "insufficient_refused": 44,
+        "both_correct": 28,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 28
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "b2b9c7589dd2ea674d4311112224a95b67991875d50ee25285a0791353ba8a18"
+    },
+    "wide-ce-42/novel": {
+      "sha256": "a339762687c713ce67d338d62be7c3509cc205d3df48fd9b8b5ad0cff6fd2b3e",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 28,
+        "insufficient_refused": 44,
+        "both_correct": 28,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "b2b9c7589dd2ea674d4311112224a95b67991875d50ee25285a0791353ba8a18"
+    },
+    "wide-kd-42/standard": {
+      "sha256": "d0a577209bdccc69e69069dbd7b3d99baaa204b03116a6e464760d8da5aaec80",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 10,
+        "insufficient_refused": 40,
+        "both_correct": 3,
+        "both_refused": 37,
+        "grounded_answer_and_empty_refusal": 3
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "cc46c3742a8b84b0fb7adc2983ae6294686f4a481c67593f4ba6650c5b805785"
+    },
+    "wide-kd-42/expanded": {
+      "sha256": "eed6c4bdd39bb63c41eabfba2e26672467fb7549ac7be6af851a8a5c6dd6a0bb",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 8,
+        "insufficient_refused": 44,
+        "both_correct": 6,
+        "both_refused": 38,
+        "grounded_answer_and_empty_refusal": 5
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "cc46c3742a8b84b0fb7adc2983ae6294686f4a481c67593f4ba6650c5b805785"
+    },
+    "wide-kd-42/novel": {
+      "sha256": "7428fb3bbe7643aeb22d3a53c1ad65ee8c8183ee070220da22f2d43fdf2978dc",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 9,
+        "insufficient_refused": 42,
+        "both_correct": 4,
+        "both_refused": 38,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "cc46c3742a8b84b0fb7adc2983ae6294686f4a481c67593f4ba6650c5b805785"
+    },
+    "wide-kd-42/opaque": {
+      "sha256": "848e2933c9c9a40377f6bc7cce50352ff38cb9e21ec29a32d4aedd3d90ade48d",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "cc46c3742a8b84b0fb7adc2983ae6294686f4a481c67593f4ba6650c5b805785"
+    },
+    "wide-kd-42/local": {
+      "sha256": "88667d545de65e25b3f60bd16724b484af23cc3ab51b7414b108c51e33918f3d",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 10,
+        "insufficient_refused": 41,
+        "both_correct": 3,
+        "both_refused": 38,
+        "grounded_answer_and_empty_refusal": 3
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "cc46c3742a8b84b0fb7adc2983ae6294686f4a481c67593f4ba6650c5b805785"
+    },
+    "original-ce-73/standard": {
+      "sha256": "d8f161c9f4d2957f97ab87fc0054a34495b321a7d15bd741782e9b90a2060403",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 8,
+        "insufficient_refused": 38,
+        "both_correct": 3,
+        "both_refused": 34,
+        "grounded_answer_and_empty_refusal": 3
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "e36f1374403bcdfb507cd286a1b659d2f2a9db0c7ab2b4492d484ee462a6d4db"
+    },
+    "original-ce-73/expanded": {
+      "sha256": "24296ceaa48edca493f3469a77626d4c731cbc31a08fc258a987d0e4c288e33d",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 7,
+        "insufficient_refused": 40,
+        "both_correct": 4,
+        "both_refused": 36,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "e36f1374403bcdfb507cd286a1b659d2f2a9db0c7ab2b4492d484ee462a6d4db"
+    },
+    "original-ce-73/novel": {
+      "sha256": "9f65f29bcc1ad7b3af8139a2141fa1b017081b2ca7b69be17e45301fbb6747ca",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 4,
+        "insufficient_refused": 43,
+        "both_correct": 2,
+        "both_refused": 41,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "e36f1374403bcdfb507cd286a1b659d2f2a9db0c7ab2b4492d484ee462a6d4db"
+    },
+    "original-kd-73/standard": {
+      "sha256": "a043df659f45f14e66a8ee31e466028946f341656113254d469a52327e719771",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 32
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b"
+    },
+    "original-kd-73/expanded": {
+      "sha256": "38ca3fc5fee656bf0d1b5fd6c10a5bee0663f65d0805dbb9e79ee416915c3982",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 7
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b"
+    },
+    "original-kd-73/novel": {
+      "sha256": "f165cb441f52e33f9d07b3ac1ce406a12a2a05fac21493170eeab60992dd1a90",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b"
+    },
+    "original-kd-73/opaque": {
+      "sha256": "1dce95bdb6640d74e04ef7f4f9fe01069ffe3d7590900468f64f6327fe91a408",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 21,
+        "insufficient_refused": 32,
+        "both_correct": 15,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b"
+    },
+    "original-kd-73/local": {
+      "sha256": "2911c420c8d8dd545407f695e9fdae76df4ccfbd7aa4bb2b039f936e4eec17ca",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 32
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b"
+    },
+    "wide-ce-73/standard": {
+      "sha256": "8b6a6575dd5bf5a65730f855a6bf1fc5f9cd0c2e91a63a0733eb0d8aa08027d5",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 7,
+        "insufficient_refused": 44,
+        "both_correct": 7,
+        "both_refused": 37,
+        "grounded_answer_and_empty_refusal": 7
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "6f59fac528aad9f3ebe9f28dc42122b46cc62605e77abfdcddfa5fb16035fedb"
+    },
+    "wide-ce-73/expanded": {
+      "sha256": "f432caf78ce7da60ad0fc570f533c6ea7bdf9cae7f9e6ff7f0c434bb9d9c1921",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "6f59fac528aad9f3ebe9f28dc42122b46cc62605e77abfdcddfa5fb16035fedb"
+    },
+    "wide-ce-73/novel": {
+      "sha256": "7d31e59257141cce7fc3fde8188be0d04acb108da6e01e500ca00b3797f851d8",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "6f59fac528aad9f3ebe9f28dc42122b46cc62605e77abfdcddfa5fb16035fedb"
+    },
+    "wide-kd-73/standard": {
+      "sha256": "146c5c32598478df3e0d8782f4fb2f136347bb28c40b3869db533fe472c385eb",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "2ce3a4f115be06e8e336247e3a824f93d22f51a6d6a53fb52b2637e50df986a7"
+    },
+    "wide-kd-73/expanded": {
+      "sha256": "9199225fec1430f253857bf90aaf25b4392152e232992c463126915aef763358",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "2ce3a4f115be06e8e336247e3a824f93d22f51a6d6a53fb52b2637e50df986a7"
+    },
+    "wide-kd-73/novel": {
+      "sha256": "d0f2fc826deebde1023ea760722d242b65e71e3d9d41052af03df4b473e306e5",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "2ce3a4f115be06e8e336247e3a824f93d22f51a6d6a53fb52b2637e50df986a7"
+    },
+    "wide-kd-73/opaque": {
+      "sha256": "da0b65b53f50308cee855fd7c3f317f1f6a49356e7b0c214cfc0fb0780a062ca",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "2ce3a4f115be06e8e336247e3a824f93d22f51a6d6a53fb52b2637e50df986a7"
+    },
+    "wide-kd-73/local": {
+      "sha256": "a0b05f296202668ee3fb6c96c4868a0bc4a4ec42592e52b6ae7ba3daabd4af5c",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 0,
+        "insufficient_refused": 48,
+        "both_correct": 0,
+        "both_refused": 48,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "2ce3a4f115be06e8e336247e3a824f93d22f51a6d6a53fb52b2637e50df986a7"
+    },
+    "original-ce-107/standard": {
+      "sha256": "cc358f533e729b7ae46a1f221c3b34e19297d051842ffba59d59b9039027d94f",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 32
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "8db18b5c7cd522bd9443b86f378cac23904dcc11eb59d9fc4cb3acbd0ee77308"
+    },
+    "original-ce-107/expanded": {
+      "sha256": "e586e104817673edd8ab4497ae171fce85d27ce0ed9a4a8c9ca27a7da167498b",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 7
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "8db18b5c7cd522bd9443b86f378cac23904dcc11eb59d9fc4cb3acbd0ee77308"
+    },
+    "original-ce-107/novel": {
+      "sha256": "cf17ad468f69e5c28d494dcc8742dbbbeb3cb05bedc845c746c314cedfd64b6a",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 32,
+        "both_correct": 32,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "8db18b5c7cd522bd9443b86f378cac23904dcc11eb59d9fc4cb3acbd0ee77308"
+    },
+    "original-kd-107/standard": {
+      "sha256": "274445887dd1de2425102cf4cdbdd3ca1d225b158434f4f317ec117b515fc176",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 33,
+        "insufficient_refused": 31,
+        "both_correct": 16,
+        "both_refused": 15,
+        "grounded_answer_and_empty_refusal": 16
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "25b404abd136b11178e976872f97c5736c2e883b82d2483c06ff9be4053b8cba"
+    },
+    "original-kd-107/expanded": {
+      "sha256": "2df64efa87e491c4268250fb7ff1ab95602fedea8d75e6110a3ab903f76df62d",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 33,
+        "insufficient_refused": 32,
+        "both_correct": 17,
+        "both_refused": 15,
+        "grounded_answer_and_empty_refusal": 3
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "25b404abd136b11178e976872f97c5736c2e883b82d2483c06ff9be4053b8cba"
+    },
+    "original-kd-107/novel": {
+      "sha256": "c732eb76270bac1d2f67503c4a1cb997a0e8dde1dccc2ddfe50dc98a7a8db842",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 32,
+        "insufficient_refused": 32,
+        "both_correct": 16,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "25b404abd136b11178e976872f97c5736c2e883b82d2483c06ff9be4053b8cba"
+    },
+    "original-kd-107/opaque": {
+      "sha256": "e7c151cbf9438c0b172775fb52faf5453515e887260e0832d873a0b103c2a576",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 35,
+        "insufficient_refused": 26,
+        "both_correct": 14,
+        "both_refused": 12,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "25b404abd136b11178e976872f97c5736c2e883b82d2483c06ff9be4053b8cba"
+    },
+    "original-kd-107/local": {
+      "sha256": "6cc76d4661296cfa61b8e7b862315cad702848397a3265f37f01140003390055",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 32,
+        "insufficient_refused": 31,
+        "both_correct": 15,
+        "both_refused": 16,
+        "grounded_answer_and_empty_refusal": 15
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "25b404abd136b11178e976872f97c5736c2e883b82d2483c06ff9be4053b8cba"
+    },
+    "wide-ce-107/standard": {
+      "sha256": "2475f8a5658b67bf9b77cd888b1c90d7fd5c1776ba3ff6bcc5dd187006325e9c",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 25,
+        "both_correct": 25,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 25
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "88b1eed85cfa0ab32fa176a41bfd991cf275d5c81c8d889a86e26412bdb6f7ae"
+    },
+    "wide-ce-107/expanded": {
+      "sha256": "f1fd3bbaa1b9a291fd08b8adfa6d2c6081efaed920a4f0244645d2ef616e6481",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 26,
+        "both_correct": 26,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 26
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "88b1eed85cfa0ab32fa176a41bfd991cf275d5c81c8d889a86e26412bdb6f7ae"
+    },
+    "wide-ce-107/novel": {
+      "sha256": "f988b97eee8861357f00ad041c28e6704919c821a5552ae84baee5acfe23d675",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 25,
+        "both_correct": 25,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "88b1eed85cfa0ab32fa176a41bfd991cf275d5c81c8d889a86e26412bdb6f7ae"
+    },
+    "wide-kd-107/standard": {
+      "sha256": "6023a87e1c15f3dcc305d65f91dff6a95c7080c054f47396ea9511b45a19b3ff",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 0,
+        "both_correct": 0,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+      "weight": "12ad500eb42eeec57fb0e1bfa14cf49e876dcc6fe3b950ad92c0dc277bf021c5"
+    },
+    "wide-kd-107/expanded": {
+      "sha256": "69482b3bb23950f9ddaa7ca9e663251876fe17202417d5ee4ad68c7864e56de7",
+      "cases": 96,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 0,
+        "both_correct": 0,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+      "weight": "12ad500eb42eeec57fb0e1bfa14cf49e876dcc6fe3b950ad92c0dc277bf021c5"
+    },
+    "wide-kd-107/novel": {
+      "sha256": "fc55ab977922fa95b2cb836572219329c27ce31f1242ca2d3df91774de75782d",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 0,
+        "both_correct": 0,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+      "weight": "12ad500eb42eeec57fb0e1bfa14cf49e876dcc6fe3b950ad92c0dc277bf021c5"
+    },
+    "wide-kd-107/opaque": {
+      "sha256": "7718becd3224af2aee90f70b9ffb9b5804cff71a6f0e4cb4283d3e35339fec05",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 43,
+        "insufficient_refused": 0,
+        "both_correct": 0,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "12ad500eb42eeec57fb0e1bfa14cf49e876dcc6fe3b950ad92c0dc277bf021c5"
+    },
+    "wide-kd-107/local": {
+      "sha256": "66a5fa6bb9f0450afc7bd3b685872b0ee8c1c3dfb4aa0ccd1410176f5e5b9987",
+      "cases": 240,
+      "one": {
+        "pairs": 48,
+        "sufficient_answered": 48,
+        "insufficient_refused": 0,
+        "both_correct": 0,
+        "both_refused": 0,
+        "grounded_answer_and_empty_refusal": 0
+      },
+      "source": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+      "weight": "12ad500eb42eeec57fb0e1bfa14cf49e876dcc6fe3b950ad92c0dc277bf021c5"
+    }
+  },
+  "direct": {
+    "original-kd-73/opaque": {
+      "sha256": "6fe8dffbe650580c6425e10c6b05c174d4a4fe3a9d3c0bb0f2a94acfbd116c95",
+      "unsanitized_sha256": "c2a8aa1512ae6ec122f6c4b274a8be020c34f7e41b57481114b9b6fd280978d6",
+      "fixture": "cli-opaque.jsonl",
+      "matching": {
+        "ranked": 80,
+        "reversed": 80,
+        "without_support": 80
+      },
+      "batch_report": "1dce95bdb6640d74e04ef7f4f9fe01069ffe3d7590900468f64f6327fe91a408"
+    },
+    "original-kd-73/local": {
+      "sha256": "8252765aa273e738b959357ced63bbf3e424b6b332a510f35f8746aaa98b660d",
+      "unsanitized_sha256": "c3a8df84bdbf46b6e780b7ffe955ebb8120cb2e667c4bcbeb5edd9b51c0f26a2",
+      "fixture": "cli-opaque.jsonl",
+      "matching": {
+        "ranked": 80,
+        "reversed": 80,
+        "without_support": 80
+      },
+      "batch_report": "2911c420c8d8dd545407f695e9fdae76df4ccfbd7aa4bb2b039f936e4eec17ca"
+    },
+    "wide-kd-73/novel": {
+      "sha256": "b2f18bf6869404ad330c6cca7d328d22882c3b98637974a47b5dd096e78d6d61",
+      "unsanitized_sha256": "6212c6ef5efc21b34125850b473c09dea406197b9d86ab877980ee3b3ef024b9",
+      "fixture": "cli-novel.jsonl",
+      "matching": {
+        "ranked": 80,
+        "reversed": 80,
+        "without_support": 80
+      },
+      "batch_report": "d0f2fc826deebde1023ea760722d242b65e71e3d9d41052af03df4b473e306e5"
+    }
+  },
+  "local_prompt_sha256": {
+    "standard": "645552fd867049eba1a2420a4672121b6b2182eba676ac715e374a88167bf1e5",
+    "expanded": "645552fd867049eba1a2420a4672121b6b2182eba676ac715e374a88167bf1e5",
+    "novel": "645552fd867049eba1a2420a4672121b6b2182eba676ac715e374a88167bf1e5",
+    "opaque": "645552fd867049eba1a2420a4672121b6b2182eba676ac715e374a88167bf1e5"
+  }
+}

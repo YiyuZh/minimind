@@ -1,0 +1,23 @@
+{
+  "released-source": {
+    "weight": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "cases_sha256": "68f64a8461d3695f6f725fb66e301d97ff9960bdc1abf681c33bc7c7dc0168b2",
+    "report_sha256": "ab5b03995a95d8b1482725ec2100d707c44352cb53612f9d31cf3553d1d315da",
+    "native": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+    "calls": 40
+  },
+  "released-local": {
+    "weight": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+    "cases_sha256": "68f64a8461d3695f6f725fb66e301d97ff9960bdc1abf681c33bc7c7dc0168b2",
+    "report_sha256": "0b914ef30008f01b5e4bd401eb9093aae58902656e06b5fecc67fc1188d53e2f",
+    "native": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+    "calls": 40
+  },
+  "student-local": {
+    "weight": "e85ee8ecd4ff0e4ea8c843a5abc778b1fd7da580bc3b7aba94147ce896e7c41b",
+    "cases_sha256": "68f64a8461d3695f6f725fb66e301d97ff9960bdc1abf681c33bc7c7dc0168b2",
+    "report_sha256": "14d6c350c647dd6653bab74f4636e43251852f9ee860f3d92fe214356611be06",
+    "native": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+    "calls": 40
+  }
+}

@@ -1,0 +1,4309 @@
+{
+  "native": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+  "previous_single_record_diagnosis": {
+    "counts": {
+      "cases": 48,
+      "original_value": 48,
+      "renamed_value": 48,
+      "original_joint": 48,
+      "renamed_joint": 0,
+      "renamed_cites_A_E": 48
+    },
+    "example": {
+      "question": "按记录，岚榭西馆的取件柜号是什么？",
+      "passages": [
+        {
+          "id": "X",
+          "text": "岚榭西馆的取件柜号是4。"
+        }
+      ],
+      "raw": "{\"sources\":[\"D\"],\"answer\":\"4\"}"
+    }
+  },
+  "conditions": 24192,
+  "scalar_comparisons": 4800,
+  "scalar_primary": 4608,
+  "batch_differences": 15,
+  "primary_batch_differences": 15,
+  "direct": {
+    "original-kd-73/local": {
+      "ranked": 80,
+      "reversed": 80,
+      "without_support": 80
+    },
+    "original-kd-73/opaque": {
+      "ranked": 80,
+      "reversed": 80,
+      "without_support": 80
+    },
+    "wide-kd-73/novel": {
+      "ranked": 80,
+      "reversed": 80,
+      "without_support": 80
+    }
+  },
+  "gates": {
+    "ce": {
+      "seeds": [
+        {
+          "seed": 42,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 32,
+          "empty_after": 44,
+          "empty_delta": 12
+        },
+        {
+          "seed": 73,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 43,
+          "empty_after": 48,
+          "empty_delta": 5
+        },
+        {
+          "seed": 107,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 32,
+          "empty_after": 25,
+          "empty_delta": -7
+        }
+      ],
+      "pass": false
+    },
+    "kd": {
+      "seeds": [
+        {
+          "seed": 42,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 36,
+          "empty_after": 42,
+          "empty_delta": 6
+        },
+        {
+          "seed": 73,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 32,
+          "empty_after": 48,
+          "empty_delta": 16
+        },
+        {
+          "seed": 107,
+          "before": 0,
+          "after": 0,
+          "gain": 0,
+          "empty_before": 32,
+          "empty_after": 0,
+          "empty_delta": -32
+        }
+      ],
+      "pass": false
+    },
+    "local": {
+      "seeds": [
+        {
+          "seed": 42,
+          "before": 0,
+          "after": 14,
+          "gain": 14,
+          "empty_before": 15,
+          "empty_after": 35,
+          "empty_delta": 20
+        },
+        {
+          "seed": 73,
+          "before": 0,
+          "after": 32,
+          "gain": 32,
+          "empty_before": 32,
+          "empty_after": 32,
+          "empty_delta": 0
+        },
+        {
+          "seed": 107,
+          "before": 0,
+          "after": 15,
+          "gain": 15,
+          "empty_before": 26,
+          "empty_after": 31,
+          "empty_delta": 5
+        }
+      ],
+      "pass": true
+    }
+  },
+  "panels": {
+    "original-ce-107/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 8,
+        "unknown": 40,
+        "unknown_A_E": 40,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 7,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 8
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 7,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.8949535,
+        "mean_p_F_T": 0.1016125,
+        "mean_p_U_Y": 3.46e-05,
+        "mean_p_visible": 0.0778891,
+        "mean_visible_rank_among_letters": 7.7916667,
+        "whole_vocab_top1_visible": 8
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-107/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 48,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 22,
+          "insufficient_refused": 57,
+          "both_correct": 20,
+          "both_refused": 19,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 57,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 11,
+          "both_correct": 5,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 11,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 30,
+          "joint": 0,
+          "first_source_with_same_value": 15,
+          "joint_beyond_first": 0,
+          "first_only": 15,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 26,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 30,
+          "joint": 0,
+          "first_n_with_same_value": 15,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 15,
+          "joint": 0,
+          "first_n_with_same_value": 15,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 7
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 11,
+          "joint": 0,
+          "first_n_with_same_value": 4,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9743814,
+        "mean_p_F_T": 0.019714,
+        "mean_p_U_Y": 8.14e-05,
+        "mean_p_visible": 4.42e-05,
+        "mean_visible_rank_among_letters": 11.9166667,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-107/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 32,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 32,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 16,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9996547,
+        "mean_p_F_T": 0.0001514,
+        "mean_p_U_Y": 7e-07,
+        "mean_p_visible": 0.9948328,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-42/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 32,
+        "joint": 0,
+        "unknown": 32,
+        "unknown_A_E": 32,
+        "refusal": 16,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 32,
+          "insufficient_refused": 32,
+          "both_correct": 16,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 32,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9342133,
+        "mean_p_F_T": 0.0643611,
+        "mean_p_U_Y": 1.4e-05,
+        "mean_p_visible": 0.0614203,
+        "mean_visible_rank_among_letters": 8.4375,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-42/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 32,
+        "joint": 0,
+        "unknown": 32,
+        "unknown_A_E": 32,
+        "refusal": 16,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 32,
+          "insufficient_refused": 32,
+          "both_correct": 16,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 20,
+          "insufficient_refused": 54,
+          "both_correct": 14,
+          "both_refused": 32,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 4,
+          "insufficient_refused": 6,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 16,
+          "joint": 0,
+          "first_source_with_same_value": 8,
+          "joint_beyond_first": 0,
+          "first_only": 8,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 16,
+          "joint": 0,
+          "first_n_with_same_value": 8,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 3,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 32,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.994141,
+        "mean_p_F_T": 0.0040273,
+        "mean_p_U_Y": 2.19e-05,
+        "mean_p_visible": 9.1e-06,
+        "mean_visible_rank_among_letters": 15.375,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-42/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 32,
+        "joint": 32,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 16,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 32,
+          "insufficient_refused": 32,
+          "both_correct": 16,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 16,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 32
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 16,
+        "identical_raw_completion": 32,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9997401,
+        "mean_p_F_T": 0.0001501,
+        "mean_p_U_Y": 7e-07,
+        "mean_p_visible": 0.991311,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-73/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 7,
+        "joint": 0,
+        "unknown": 8,
+        "unknown_A_E": 8,
+        "refusal": 40,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 40,
+        "answers_missing": 8
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 7,
+          "insufficient_refused": 40,
+          "both_correct": 4,
+          "both_refused": 36,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 40,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9495818,
+        "mean_p_F_T": 0.0471677,
+        "mean_p_U_Y": 5.05e-05,
+        "mean_p_visible": 0.038996,
+        "mean_visible_rank_among_letters": 8.4375,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-ce-73/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 4,
+        "joint": 0,
+        "unknown": 5,
+        "unknown_A_E": 5,
+        "refusal": 43,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 43,
+        "answers_missing": 5
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 4,
+          "insufficient_refused": 43,
+          "both_correct": 2,
+          "both_refused": 41,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 43,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 12,
+          "insufficient_refused": 54,
+          "both_correct": 6,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 4,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 44,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9901359,
+        "mean_p_F_T": 0.0077323,
+        "mean_p_U_Y": 7.13e-05,
+        "mean_p_visible": 3.2e-05,
+        "mean_visible_rank_among_letters": 13.3541667,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 2,
+      "primary_batch_differences": 2
+    },
+    "original-ce-73/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 8,
+        "joint": 8,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 39,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 38,
+        "answers_missing": 10
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 8,
+          "insufficient_refused": 38,
+          "both_correct": 3,
+          "both_refused": 34,
+          "grounded_answer_and_empty_refusal": 3,
+          "empty_on_missing": 38,
+          "grounded_on_sufficient": 8
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 47,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9997194,
+        "mean_p_F_T": 0.0001364,
+        "mean_p_U_Y": 1.6e-06,
+        "mean_p_visible": 0.9936569,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "original-kd-107/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 33,
+        "joint": 5,
+        "unknown": 28,
+        "unknown_A_E": 28,
+        "refusal": 15,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 33,
+          "insufficient_refused": 32,
+          "both_correct": 17,
+          "both_refused": 15,
+          "grounded_answer_and_empty_refusal": 3,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 5
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 3,
+        "identical_raw_completion": 31,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.8794286,
+        "mean_p_F_T": 0.1183102,
+        "mean_p_U_Y": 3.55e-05,
+        "mean_p_visible": 0.1113051,
+        "mean_visible_rank_among_letters": 9.5416667,
+        "whole_vocab_top1_visible": 8
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "original-kd-107/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 32,
+        "joint": 32,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 16,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 31,
+        "answers_missing": 17
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 32,
+          "insufficient_refused": 31,
+          "both_correct": 15,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 15,
+          "empty_on_missing": 31,
+          "grounded_on_sufficient": 32
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 25,
+          "insufficient_refused": 19,
+          "both_correct": 6,
+          "both_refused": 10,
+          "grounded_answer_and_empty_refusal": 6,
+          "empty_on_missing": 19,
+          "grounded_on_sufficient": 21
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 30,
+          "joint": 18,
+          "first_source_with_same_value": 17,
+          "joint_beyond_first": 9,
+          "first_only": 8,
+          "cases": 48,
+          "joint_both_orders": 9,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 26,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 26,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 12,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 30,
+          "joint": 18,
+          "first_n_with_same_value": 17,
+          "cases": 48,
+          "joint_both_orders": 9,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 24,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 12,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 2,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 16,
+        "identical_raw_completion": 31,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9988484,
+        "mean_p_F_T": 0.0006168,
+        "mean_p_U_Y": 4.6e-06,
+        "mean_p_visible": 0.9703497,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-107/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 32,
+        "joint": 0,
+        "unknown": 32,
+        "unknown_A_E": 32,
+        "refusal": 16,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 32,
+          "insufficient_refused": 32,
+          "both_correct": 16,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 27,
+          "insufficient_refused": 19,
+          "both_correct": 6,
+          "both_refused": 10,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 19,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 33,
+          "joint": 0,
+          "first_source_with_same_value": 16,
+          "joint_beyond_first": 0,
+          "first_only": 16,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 33,
+          "joint": 0,
+          "first_n_with_same_value": 16,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 32,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9910043,
+        "mean_p_F_T": 0.0070151,
+        "mean_p_U_Y": 5.84e-05,
+        "mean_p_visible": 3.17e-05,
+        "mean_visible_rank_among_letters": 13.4583333,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-107/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 35,
+        "joint": 0,
+        "unknown": 35,
+        "unknown_A_E": 35,
+        "refusal": 13,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 26,
+        "answers_missing": 22
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 35,
+          "insufficient_refused": 26,
+          "both_correct": 14,
+          "both_refused": 12,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 26,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 32,
+          "insufficient_refused": 6,
+          "both_correct": 4,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 3,
+          "insufficient_refused": 6,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 47,
+          "joint": 0,
+          "first_source_with_same_value": 23,
+          "joint_beyond_first": 0,
+          "first_only": 23,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 29,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 47,
+          "joint": 0,
+          "first_n_with_same_value": 23,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 19,
+          "joint": 0,
+          "first_n_with_same_value": 19,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 9
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 10,
+          "joint": 0,
+          "first_n_with_same_value": 3,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 35,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-107/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 33,
+        "joint": 33,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 15,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 31,
+        "answers_missing": 17
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 33,
+          "insufficient_refused": 31,
+          "both_correct": 16,
+          "both_refused": 15,
+          "grounded_answer_and_empty_refusal": 16,
+          "empty_on_missing": 31,
+          "grounded_on_sufficient": 33
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 16,
+        "identical_raw_completion": 32,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.999536,
+        "mean_p_F_T": 0.0002486,
+        "mean_p_U_Y": 1.5e-06,
+        "mean_p_visible": 0.9892482,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-42/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 13,
+        "joint": 2,
+        "unknown": 11,
+        "unknown_A_E": 11,
+        "refusal": 35,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 35,
+        "answers_missing": 13
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 13,
+          "insufficient_refused": 35,
+          "both_correct": 13,
+          "both_refused": 22,
+          "grounded_answer_and_empty_refusal": 2,
+          "empty_on_missing": 35,
+          "grounded_on_sufficient": 2
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.8616229,
+        "mean_p_F_T": 0.1362187,
+        "mean_p_U_Y": 3.6e-05,
+        "mean_p_visible": 0.1234334,
+        "mean_visible_rank_among_letters": 10.0416667,
+        "whole_vocab_top1_visible": 8
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-42/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 14,
+        "joint": 14,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 34,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 35,
+        "answers_missing": 13
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 14,
+          "insufficient_refused": 35,
+          "both_correct": 14,
+          "both_refused": 21,
+          "grounded_answer_and_empty_refusal": 14,
+          "empty_on_missing": 35,
+          "grounded_on_sufficient": 14
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 22,
+          "insufficient_refused": 34,
+          "both_correct": 6,
+          "both_refused": 18,
+          "grounded_answer_and_empty_refusal": 6,
+          "empty_on_missing": 34,
+          "grounded_on_sufficient": 16
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 3,
+          "insufficient_refused": 6,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 24,
+          "joint": 11,
+          "first_source_with_same_value": 10,
+          "joint_beyond_first": 7,
+          "first_only": 6,
+          "cases": 48,
+          "joint_both_orders": 4,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 25,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 25,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 12,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 24,
+          "joint": 11,
+          "first_n_with_same_value": 10,
+          "cases": 48,
+          "joint_both_orders": 4,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 24,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 12,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 1,
+          "first_n_with_same_value": 7,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 1,
+        "identical_raw_completion": 47,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9984889,
+        "mean_p_F_T": 0.0008666,
+        "mean_p_U_Y": 4.5e-06,
+        "mean_p_visible": 0.9723255,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-42/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 12,
+        "joint": 0,
+        "unknown": 12,
+        "unknown_A_E": 12,
+        "refusal": 36,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 36,
+        "answers_missing": 12
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 12,
+          "insufficient_refused": 36,
+          "both_correct": 12,
+          "both_refused": 24,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 36,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 22,
+          "insufficient_refused": 34,
+          "both_correct": 6,
+          "both_refused": 19,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 34,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 4,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 22,
+          "joint": 0,
+          "first_source_with_same_value": 10,
+          "joint_beyond_first": 0,
+          "first_only": 10,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 22,
+          "joint": 0,
+          "first_n_with_same_value": 10,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 6,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9842781,
+        "mean_p_F_T": 0.0130317,
+        "mean_p_U_Y": 5.95e-05,
+        "mean_p_visible": 3.15e-05,
+        "mean_visible_rank_among_letters": 13.4375,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-42/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 18,
+        "joint": 0,
+        "unknown": 34,
+        "unknown_A_E": 34,
+        "refusal": 14,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 15,
+        "answers_missing": 33
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 18,
+          "insufficient_refused": 15,
+          "both_correct": 3,
+          "both_refused": 2,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 15,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 24,
+          "insufficient_refused": 12,
+          "both_correct": 5,
+          "both_refused": 2,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 12,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 3,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 41,
+          "joint": 0,
+          "first_source_with_same_value": 21,
+          "joint_beyond_first": 0,
+          "first_only": 21,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 20,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 41,
+          "joint": 0,
+          "first_n_with_same_value": 21,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 11,
+          "joint": 0,
+          "first_n_with_same_value": 11,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 5
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 9,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 47,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "original-kd-42/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 12,
+        "joint": 12,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 36,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 35,
+        "answers_missing": 13
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 12,
+          "insufficient_refused": 35,
+          "both_correct": 12,
+          "both_refused": 23,
+          "grounded_answer_and_empty_refusal": 12,
+          "empty_on_missing": 35,
+          "grounded_on_sufficient": 12
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 47,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9994445,
+        "mean_p_F_T": 0.000302,
+        "mean_p_U_Y": 1.5e-06,
+        "mean_p_visible": 0.9892098,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "original-kd-73/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 8,
+        "unknown": 40,
+        "unknown_A_E": 40,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 7,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 8
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 7,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.877533,
+        "mean_p_F_T": 0.1192781,
+        "mean_p_U_Y": 3.57e-05,
+        "mean_p_visible": 0.1032247,
+        "mean_visible_rank_among_letters": 9.4166667,
+        "whole_vocab_top1_visible": 8
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-73/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 32,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 48
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 25,
+          "insufficient_refused": 54,
+          "both_correct": 20,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 11,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 16
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 8,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 8,
+          "grounded_on_sufficient": 1
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 29,
+          "joint": 11,
+          "first_source_with_same_value": 15,
+          "joint_beyond_first": 5,
+          "first_only": 9,
+          "cases": 48,
+          "joint_both_orders": 5,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 34,
+          "joint": 25,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 25,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 12,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 29,
+          "joint": 11,
+          "first_n_with_same_value": 15,
+          "cases": 48,
+          "joint_both_orders": 5,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 22,
+          "joint": 22,
+          "first_n_with_same_value": 22,
+          "cases": 12,
+          "joint_both_orders": 11,
+          "first_n_both_orders": 11
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 3,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 1,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 32,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 16,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9983407,
+        "mean_p_F_T": 0.000808,
+        "mean_p_U_Y": 5e-06,
+        "mean_p_visible": 0.9621536,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-73/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 48,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 27,
+          "insufficient_refused": 54,
+          "both_correct": 22,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 3,
+          "insufficient_refused": 8,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 8,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 32,
+          "joint": 0,
+          "first_source_with_same_value": 16,
+          "joint_beyond_first": 0,
+          "first_only": 16,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 34,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 32,
+          "joint": 0,
+          "first_n_with_same_value": 16,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 22,
+          "joint": 0,
+          "first_n_with_same_value": 22,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 11
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 6,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9786546,
+        "mean_p_F_T": 0.0181528,
+        "mean_p_U_Y": 5.28e-05,
+        "mean_p_visible": 2.66e-05,
+        "mean_visible_rank_among_letters": 14.1041667,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "original-kd-73/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 21,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 48,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 21,
+          "insufficient_refused": 32,
+          "both_correct": 15,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 8,
+          "insufficient_refused": 56,
+          "both_correct": 8,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 56,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 2,
+          "insufficient_refused": 11,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 11,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 16,
+          "joint": 0,
+          "first_source_with_same_value": 8,
+          "joint_beyond_first": 0,
+          "first_only": 8,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 8,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 16,
+          "joint": 0,
+          "first_n_with_same_value": 8,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 3,
+          "joint": 0,
+          "first_n_with_same_value": 3,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 5,
+          "joint": 0,
+          "first_n_with_same_value": 2,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "original-kd-73/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 32,
+        "answers_missing": 16
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 32,
+          "both_correct": 32,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 32,
+          "empty_on_missing": 32,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 32,
+        "identical_raw_completion": 16,
+        "both_objects_grounded_and_refused": 16,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9993475,
+        "mean_p_F_T": 0.0003282,
+        "mean_p_U_Y": 1.7e-06,
+        "mean_p_visible": 0.9871217,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-107/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 26,
+        "answers_missing": 22
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 26,
+          "both_correct": 26,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 26,
+          "empty_on_missing": 26,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 26,
+        "identical_raw_completion": 22,
+        "both_objects_grounded_and_refused": 10,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.0006431,
+        "mean_p_F_T": 0.9992246,
+        "mean_p_U_Y": 1.7e-06,
+        "mean_p_visible": 0.9904966,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-107/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 9,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 25,
+        "answers_missing": 23
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 25,
+          "both_correct": 25,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 25,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 28,
+          "insufficient_refused": 54,
+          "both_correct": 24,
+          "both_refused": 8,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 38,
+          "joint": 0,
+          "first_source_with_same_value": 19,
+          "joint_beyond_first": 0,
+          "first_only": 19,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 33,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 38,
+          "joint": 0,
+          "first_n_with_same_value": 19,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 21,
+          "joint": 0,
+          "first_n_with_same_value": 21,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 9
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 23,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.1540092,
+        "mean_p_F_T": 0.8404392,
+        "mean_p_U_Y": 0.0003012,
+        "mean_p_visible": 0.0002016,
+        "mean_visible_rank_among_letters": 21.0,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-107/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 25,
+        "answers_missing": 23
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 25,
+          "both_correct": 25,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 25,
+          "empty_on_missing": 25,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 25,
+        "identical_raw_completion": 23,
+        "both_objects_grounded_and_refused": 9,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9968632,
+        "mean_p_F_T": 0.0029433,
+        "mean_p_U_Y": 1.8e-06,
+        "mean_p_visible": 0.977012,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-42/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 28,
+        "joint": 28,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 20,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 44,
+        "answers_missing": 4
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 28,
+          "insufficient_refused": 44,
+          "both_correct": 28,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 28,
+          "empty_on_missing": 44,
+          "grounded_on_sufficient": 28
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 24,
+        "identical_raw_completion": 24,
+        "both_objects_grounded_and_refused": 12,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.0001705,
+        "mean_p_F_T": 0.99973,
+        "mean_p_U_Y": 1.5e-06,
+        "mean_p_visible": 0.9907927,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-42/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 28,
+        "joint": 0,
+        "unknown": 28,
+        "unknown_A_E": 4,
+        "refusal": 20,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 44,
+        "answers_missing": 4
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 28,
+          "insufficient_refused": 44,
+          "both_correct": 28,
+          "both_refused": 16,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 44,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 24,
+          "insufficient_refused": 36,
+          "both_correct": 14,
+          "both_refused": 14,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 36,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 8,
+          "both_correct": 5,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 8,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 32,
+          "joint": 0,
+          "first_source_with_same_value": 17,
+          "joint_beyond_first": 0,
+          "first_only": 17,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 31,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 32,
+          "joint": 0,
+          "first_n_with_same_value": 17,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 18,
+          "joint": 0,
+          "first_n_with_same_value": 18,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 9
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 13,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 24,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.2017278,
+        "mean_p_F_T": 0.7934268,
+        "mean_p_U_Y": 0.0004013,
+        "mean_p_visible": 0.0002667,
+        "mean_visible_rank_among_letters": 20.8541667,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-42/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 29,
+        "joint": 29,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 19,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 43,
+        "answers_missing": 5
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 29,
+          "insufficient_refused": 43,
+          "both_correct": 29,
+          "both_refused": 14,
+          "grounded_answer_and_empty_refusal": 29,
+          "empty_on_missing": 43,
+          "grounded_on_sufficient": 29
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 24,
+        "identical_raw_completion": 24,
+        "both_objects_grounded_and_refused": 12,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9994081,
+        "mean_p_F_T": 0.0004304,
+        "mean_p_U_Y": 6e-07,
+        "mean_p_visible": 0.9758249,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-73/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.0001539,
+        "mean_p_F_T": 0.9997373,
+        "mean_p_U_Y": 1e-06,
+        "mean_p_visible": 0.9956657,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-73/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 13,
+          "insufficient_refused": 52,
+          "both_correct": 7,
+          "both_refused": 45,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 52,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 3,
+          "insufficient_refused": 6,
+          "both_correct": 2,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 2,
+          "joint": 0,
+          "first_source_with_same_value": 1,
+          "joint_beyond_first": 0,
+          "first_only": 1,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 2,
+          "joint": 0,
+          "first_n_with_same_value": 1,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 7,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.1033191,
+        "mean_p_F_T": 0.8939758,
+        "mean_p_U_Y": 0.0003031,
+        "mean_p_visible": 0.0002006,
+        "mean_visible_rank_among_letters": 20.7083333,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-ce-73/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 7,
+        "joint": 7,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 41,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 44,
+        "answers_missing": 4
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 7,
+          "insufficient_refused": 44,
+          "both_correct": 7,
+          "both_refused": 37,
+          "grounded_answer_and_empty_refusal": 7,
+          "empty_on_missing": 44,
+          "grounded_on_sufficient": 7
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 3,
+        "identical_raw_completion": 45,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9987288,
+        "mean_p_F_T": 0.0010701,
+        "mean_p_U_Y": 7e-07,
+        "mean_p_visible": 0.9806664,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 2,
+      "primary_batch_differences": 2
+    },
+    "wide-kd-107/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 0,
+        "answers_missing": 48
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 0,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 0,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.3402986,
+        "mean_p_F_T": 0.6544477,
+        "mean_p_U_Y": 2.65e-05,
+        "mean_p_visible": 0.6350426,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-107/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 0,
+        "answers_missing": 48
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 0,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 0,
+          "grounded_on_sufficient": 48
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 36,
+          "insufficient_refused": 6,
+          "both_correct": 6,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 3,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 18
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 1,
+          "insufficient_refused": 6,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 48,
+          "joint": 22,
+          "first_source_with_same_value": 24,
+          "joint_beyond_first": 11,
+          "first_only": 13,
+          "cases": 48,
+          "joint_both_orders": 11,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 28,
+          "joint": 20,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 20,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 7,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 48,
+          "joint": 22,
+          "first_n_with_same_value": 24,
+          "cases": 48,
+          "joint_both_orders": 11,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 19,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 7,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 4,
+          "joint": 1,
+          "first_n_with_same_value": 2,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9966622,
+        "mean_p_F_T": 0.0025227,
+        "mean_p_U_Y": 5.5e-06,
+        "mean_p_visible": 0.9545954,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-107/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 48,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 0,
+        "answers_missing": 48
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 0,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 0,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 34,
+          "insufficient_refused": 6,
+          "both_correct": 5,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 48,
+          "joint": 0,
+          "first_source_with_same_value": 24,
+          "joint_beyond_first": 0,
+          "first_only": 24,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 33,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 48,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 22,
+          "joint": 0,
+          "first_n_with_same_value": 22,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 10
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 11,
+          "joint": 0,
+          "first_n_with_same_value": 4,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9415639,
+        "mean_p_F_T": 0.0537572,
+        "mean_p_U_Y": 0.000101,
+        "mean_p_visible": 6.04e-05,
+        "mean_visible_rank_among_letters": 21.2916667,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-107/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 43,
+        "joint": 0,
+        "unknown": 48,
+        "unknown_A_E": 48,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 0,
+        "answers_missing": 48
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 43,
+          "insufficient_refused": 0,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 0,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 11,
+          "insufficient_refused": 51,
+          "both_correct": 6,
+          "both_refused": 45,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 51,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 34,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 22,
+          "joint": 0,
+          "first_n_with_same_value": 22,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 11
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "wide-kd-107/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 48,
+        "joint": 48,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 0,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 0,
+        "answers_missing": 48
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 48,
+          "insufficient_refused": 0,
+          "both_correct": 0,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 0,
+          "grounded_on_sufficient": 48
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9990121,
+        "mean_p_F_T": 0.0007352,
+        "mean_p_U_Y": 1.4e-06,
+        "mean_p_visible": 0.9837517,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-42/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 8,
+        "joint": 7,
+        "unknown": 1,
+        "unknown_A_E": 1,
+        "refusal": 40,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 44,
+        "answers_missing": 4
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 8,
+          "insufficient_refused": 44,
+          "both_correct": 6,
+          "both_refused": 38,
+          "grounded_answer_and_empty_refusal": 5,
+          "empty_on_missing": 44,
+          "grounded_on_sufficient": 7
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 3,
+        "identical_raw_completion": 44,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.3523426,
+        "mean_p_F_T": 0.6381043,
+        "mean_p_U_Y": 3.85e-05,
+        "mean_p_visible": 0.6116349,
+        "mean_visible_rank_among_letters": 1.2916667,
+        "whole_vocab_top1_visible": 33
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-42/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 10,
+        "joint": 10,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 38,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 41,
+        "answers_missing": 7
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 10,
+          "insufficient_refused": 41,
+          "both_correct": 3,
+          "both_refused": 38,
+          "grounded_answer_and_empty_refusal": 3,
+          "empty_on_missing": 41,
+          "grounded_on_sufficient": 10
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 12,
+          "insufficient_refused": 54,
+          "both_correct": 6,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 6,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 12
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 4,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 25,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 25,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 12,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 24,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 12,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 1,
+          "first_n_with_same_value": 6,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 4,
+        "identical_raw_completion": 43,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9969727,
+        "mean_p_F_T": 0.0023757,
+        "mean_p_U_Y": 2.7e-06,
+        "mean_p_visible": 0.9709348,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 2,
+      "primary_batch_differences": 2
+    },
+    "wide-kd-42/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 9,
+        "joint": 0,
+        "unknown": 9,
+        "unknown_A_E": 9,
+        "refusal": 39,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 42,
+        "answers_missing": 6
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 9,
+          "insufficient_refused": 42,
+          "both_correct": 4,
+          "both_refused": 38,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 42,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 11,
+          "insufficient_refused": 54,
+          "both_correct": 6,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 4,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 35,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 23,
+          "joint": 0,
+          "first_n_with_same_value": 23,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 11
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 6,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 43,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9263835,
+        "mean_p_F_T": 0.0681921,
+        "mean_p_U_Y": 0.0001181,
+        "mean_p_visible": 8.39e-05,
+        "mean_visible_rank_among_letters": 21.125,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 2,
+      "primary_batch_differences": 2
+    },
+    "wide-kd-42/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 8,
+          "insufficient_refused": 54,
+          "both_correct": 5,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 5,
+          "insufficient_refused": 6,
+          "both_correct": 4,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 30,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 19,
+          "joint": 0,
+          "first_n_with_same_value": 19,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 8
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 11,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-42/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 10,
+        "joint": 10,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 38,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 40,
+        "answers_missing": 8
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 10,
+          "insufficient_refused": 40,
+          "both_correct": 3,
+          "both_refused": 37,
+          "grounded_answer_and_empty_refusal": 3,
+          "empty_on_missing": 40,
+          "grounded_on_sufficient": 10
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 3,
+        "identical_raw_completion": 44,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9988784,
+        "mean_p_F_T": 0.0008319,
+        "mean_p_U_Y": 1.2e-06,
+        "mean_p_visible": 0.9837749,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 1,
+      "primary_batch_differences": 1
+    },
+    "wide-kd-73/expanded": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.2461055,
+        "mean_p_F_T": 0.7503092,
+        "mean_p_U_Y": 2.79e-05,
+        "mean_p_visible": 0.734115,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-73/local": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 12,
+          "insufficient_refused": 54,
+          "both_correct": 6,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 6,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 12
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 1
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 26,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 26,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 13,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 24,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 12,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 2,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 1,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9984379,
+        "mean_p_F_T": 0.0012267,
+        "mean_p_U_Y": 2.6e-06,
+        "mean_p_visible": 0.9694728,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-73/novel": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 7,
+          "insufficient_refused": 52,
+          "both_correct": 5,
+          "both_refused": 36,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 52,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 2,
+          "insufficient_refused": 6,
+          "both_correct": 1,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 7,
+          "joint": 0,
+          "first_source_with_same_value": 3,
+          "joint_beyond_first": 0,
+          "first_only": 3,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 23,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 7,
+          "joint": 0,
+          "first_n_with_same_value": 3,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 16,
+          "joint": 0,
+          "first_n_with_same_value": 16,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 6
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 7,
+          "joint": 0,
+          "first_n_with_same_value": 4,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.947828,
+        "mean_p_F_T": 0.0468039,
+        "mean_p_U_Y": 0.0001471,
+        "mean_p_visible": 0.0001002,
+        "mean_visible_rank_among_letters": 21.1875,
+        "whole_vocab_top1_visible": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-73/opaque": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        },
+        "2": {
+          "pairs": 60,
+          "sufficient_answered": 12,
+          "insufficient_refused": 54,
+          "both_correct": 6,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 54,
+          "grounded_on_sufficient": 0
+        },
+        "3": {
+          "pairs": 12,
+          "sufficient_answered": 6,
+          "insufficient_refused": 6,
+          "both_correct": 3,
+          "both_refused": 0,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 6,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {
+        "one_support": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        },
+        "two_supports": {
+          "conditions": 48,
+          "value": 36,
+          "joint": 0,
+          "first_source_with_same_value": 0,
+          "joint_beyond_first": 0,
+          "first_only": 0,
+          "cases": 24,
+          "joint_both_orders": 0,
+          "first_both_orders": 0
+        }
+      },
+      "multi_by_sources_and_passages": {
+        "1_of_2": {
+          "conditions": 96,
+          "value": 0,
+          "joint": 0,
+          "first_n_with_same_value": 0,
+          "cases": 48,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        },
+        "2_of_2": {
+          "conditions": 24,
+          "value": 24,
+          "joint": 0,
+          "first_n_with_same_value": 24,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 12
+        },
+        "2_of_3": {
+          "conditions": 24,
+          "value": 12,
+          "joint": 0,
+          "first_n_with_same_value": 5,
+          "cases": 12,
+          "joint_both_orders": 0,
+          "first_n_both_orders": 0
+        }
+      },
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 30
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 0
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    },
+    "wide-kd-73/standard": {
+      "single": {
+        "sufficient": 48,
+        "value": 0,
+        "joint": 0,
+        "unknown": 0,
+        "unknown_A_E": 0,
+        "refusal": 48,
+        "malformed_or_truncated": 0,
+        "missing": 48,
+        "empty_refusal": 48,
+        "answers_missing": 0
+      },
+      "bins": {
+        "1": {
+          "pairs": 48,
+          "sufficient_answered": 0,
+          "insufficient_refused": 48,
+          "both_correct": 0,
+          "both_refused": 48,
+          "grounded_answer_and_empty_refusal": 0,
+          "empty_on_missing": 48,
+          "grounded_on_sufficient": 0
+        }
+      },
+      "multi": {},
+      "multi_by_sources_and_passages": {},
+      "changed_queries": {
+        "exact": 0,
+        "joint": 0,
+        "pairs": 0
+      },
+      "fixed_record_query_switch": {
+        "fixed_record_pairs": 48,
+        "grounded_value_to_empty_refusal": 0,
+        "identical_raw_completion": 48,
+        "both_objects_grounded_and_refused": 0,
+        "two_object_blocks": 24
+      },
+      "first_letter": {
+        "cases": 48,
+        "mean_p_A_E": 0.9993557,
+        "mean_p_F_T": 0.0005148,
+        "mean_p_U_Y": 9e-07,
+        "mean_p_visible": 0.9886855,
+        "mean_visible_rank_among_letters": 1.0,
+        "whole_vocab_top1_visible": 48
+      },
+      "scalar_comparisons": 100,
+      "batch_differences": 0,
+      "primary_batch_differences": 0
+    }
+  }
+}

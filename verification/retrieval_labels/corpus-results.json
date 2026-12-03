@@ -1,0 +1,65 @@
+{
+  "file_sha256": "e236df03861ba241bd7b29628cd48b3b8e339c60137e041a4358b5320ed61928",
+  "version": "1.3",
+  "articles": 383,
+  "passages": 1000,
+  "questions": 3524,
+  "questions_with_verbatim_span": 3524,
+  "recall": {
+    "1": {
+      "questions": 3524,
+      "annotated_paragraph": 3310,
+      "annotated_missing": 214,
+      "answer_text_with_annotated_missing": 38,
+      "fewer_than_k": 0
+    },
+    "3": {
+      "questions": 3524,
+      "annotated_paragraph": 3452,
+      "annotated_missing": 72,
+      "answer_text_with_annotated_missing": 12,
+      "fewer_than_k": 0
+    },
+    "10": {
+      "questions": 3524,
+      "annotated_paragraph": 3508,
+      "annotated_missing": 16,
+      "answer_text_with_annotated_missing": 4,
+      "fewer_than_k": 1
+    }
+  },
+  "ranked_ids_sha256": "643b3cdd044f17b583b0882cf93f4327fe17543a5e3b6de7f79f7a99dda59375",
+  "top3_strata": {
+    "rank_1": 3310,
+    "rank_2_3": 142,
+    "missing_string_present": 12,
+    "missing_string_absent": 60
+  },
+  "native_sample": {
+    "rank_1": [
+      "5725-25-1",
+      "2489-7-1",
+      "3213-37-4",
+      "2475-4-2"
+    ],
+    "rank_2_3": [
+      "2496-9-2",
+      "6373-22-3",
+      "1196-7-3",
+      "4941-31-3"
+    ],
+    "missing_string_present": [
+      "6015-2-1",
+      "1196-6-3",
+      "3456-4-4",
+      "2496-9-1"
+    ],
+    "missing_string_absent": [
+      "3521-8-4",
+      "4887-2-2",
+      "1190-32-3",
+      "1156-3-2"
+    ]
+  },
+  "native_fixture_sha256": "68f64a8461d3695f6f725fb66e301d97ff9960bdc1abf681c33bc7c7dc0168b2"
+}

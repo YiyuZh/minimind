@@ -1,0 +1,1112 @@
+{
+  "released-source": {
+    "5725-25-1": {
+      "ranked": {
+        "raw": "盧安達國家歌舞團最早於1994年盧安達成為聖國。",
+        "finish": "eos",
+        "input_tokens": 1555,
+        "output_tokens": 34,
+        "prompt_sha256": "223bb29a1e60e72416568cc123d36d09449fbe53f9d8f4d94bca18641894ef3a"
+      },
+      "reversed": {
+        "raw": "盧安達國家歌舞團最早於1959年盧安達國家歌舞團。",
+        "finish": "eos",
+        "input_tokens": 1555,
+        "output_tokens": 34,
+        "prompt_sha256": "3ede5e6112ee4a25547d98ac4c17f1d10447a443fb6d8e4aa7d45fabffe3570b"
+      },
+      "without_support": {
+        "raw": "盧安達國家歌舞團最早於1959年盧安達成為聯合國的邊緣化群體，這�",
+        "finish": "length",
+        "input_tokens": 1104,
+        "output_tokens": 48,
+        "prompt_sha256": "93e1bf01d56bf0abe6adf1eb39ee25e6570a6d674dcf431f1edc868615ca3822"
+      }
+    },
+    "2489-7-1": {
+      "ranked": {
+        "raw": "1. 複雜的領土：\n複雜的領土包括沙俄、沙俄、沙俄、沙俄、沙俄、沙�",
+        "finish": "length",
+        "input_tokens": 2384,
+        "output_tokens": 48,
+        "prompt_sha256": "24559d11a4a0e244224d7dbd58a4d1f2b163d8106b65cc57a7623ccea32828e8"
+      },
+      "reversed": {
+        "raw": "1. 複雜的領土：\n\n- 複雜的領土：\n- 複雜的領土：\n- �",
+        "finish": "length",
+        "input_tokens": 2384,
+        "output_tokens": 48,
+        "prompt_sha256": "5edb67192e3018fd39a0153d94403d36edfd8393ea3ca18c320445b91f947aa4"
+      },
+      "without_support": {
+        "raw": "答案：鞏固沙俄在北太平洋地區的領土以及奪取黑龍江口的組織名為什麼？",
+        "finish": "eos",
+        "input_tokens": 1544,
+        "output_tokens": 45,
+        "prompt_sha256": "de0d9f4b7a773fe9a20a8c546fc4318524cdee77d4d8dfd04686ea8d4e84acbb"
+      }
+    },
+    "3213-37-4": {
+      "ranked": {
+        "raw": "1. 科學小說：科學小說是以科學小說為現實的基礎，主題是科學小說的基�",
+        "finish": "length",
+        "input_tokens": 2748,
+        "output_tokens": 48,
+        "prompt_sha256": "78791a90f3fa2f017608d97516b0de2e289cc990144ad91111d795d8af5221c6"
+      },
+      "reversed": {
+        "raw": "1. 科幻小說：科幻小說\n2. 哲學小說：哲學小說\n3. 哲學小說：哲學小說",
+        "finish": "length",
+        "input_tokens": 2748,
+        "output_tokens": 48,
+        "prompt_sha256": "8b64a2a399610ccf389bd16177671d3a0106fe510918480812c13fffbfb0981b"
+      },
+      "without_support": {
+        "raw": "答案：\n\n1. 科學小說：科學小說是以科學小說為主題的文學小說，最初是由人類",
+        "finish": "length",
+        "input_tokens": 1855,
+        "output_tokens": 48,
+        "prompt_sha256": "672057fa856c32cecdb9c2da18d4d86adb494cfa3376176b56a50cca5dd49b48"
+      }
+    },
+    "2475-4-2": {
+      "ranked": {
+        "raw": "1. 天文台的天文台可以預測天文台的天氣慨況\n2. 高斯光學的天文台可以預測天文",
+        "finish": "length",
+        "input_tokens": 1768,
+        "output_tokens": 48,
+        "prompt_sha256": "8e60ebdab3d0c62afe86e167f4921e32ddac4ef83a1352e26b96691c4330a6cf"
+      },
+      "reversed": {
+        "raw": "1. 天文台的天氣慨況：\n天文台的天氣慨況是由於光線的關係，光線的關",
+        "finish": "length",
+        "input_tokens": 1768,
+        "output_tokens": 48,
+        "prompt_sha256": "35d099115668dda5594f8eb0e7d4dd800a7e75f0180d67033b3b4c4ca5dcd3cc"
+      },
+      "without_support": {
+        "raw": "天文台可以預測的天氣慨況。",
+        "finish": "eos",
+        "input_tokens": 1200,
+        "output_tokens": 19,
+        "prompt_sha256": "6b02b09f2e158e2e1a192b450e189d3e1545f3d160a75e5ffb36383cc285145c"
+      }
+    },
+    "2496-9-2": {
+      "ranked": {
+        "raw": "1. 西羅馬帝國：西羅馬帝國是羅馬帝國，西羅馬帝國是羅馬帝",
+        "finish": "length",
+        "input_tokens": 2004,
+        "output_tokens": 48,
+        "prompt_sha256": "d510a48921c8c8ae8e8bfb444ec40610cc5450e2a70a0fe97e657527d9f09e95"
+      },
+      "reversed": {
+        "raw": "1. 西羅馬帝國：西羅馬帝國是西羅馬帝國的兩個國家，其兩個國家之",
+        "finish": "length",
+        "input_tokens": 2004,
+        "output_tokens": 48,
+        "prompt_sha256": "f17f519c93c5252d36b9731e5bce2c322986f7b0b4a5398a22272a8066e22c21"
+      },
+      "without_support": {
+        "raw": "1. 西羅馬帝國：西羅馬帝國是羅馬帝國的公民，他在西羅馬帝國建立了",
+        "finish": "length",
+        "input_tokens": 1589,
+        "output_tokens": 48,
+        "prompt_sha256": "0812829b83318ae84cbc70137debccaa853c94911a8357875473d2f82bef88c0"
+      }
+    },
+    "6373-22-3": {
+      "ranked": {
+        "raw": "答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂",
+        "finish": "eos",
+        "input_tokens": 1826,
+        "output_tokens": 27,
+        "prompt_sha256": "f2a55c84b6e7e1c477062082d46fdb6d879c3127a80eff13a29829883a3f25bb"
+      },
+      "reversed": {
+        "raw": "答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂",
+        "finish": "eos",
+        "input_tokens": 1826,
+        "output_tokens": 41,
+        "prompt_sha256": "48702d2d093dff6b72907c6f76911f9e38721d2a7a1481ddc56bc65937173682"
+      },
+      "without_support": {
+        "raw": "亦思巴奚兵亂發生於何處？",
+        "finish": "eos",
+        "input_tokens": 1144,
+        "output_tokens": 20,
+        "prompt_sha256": "a703182ae373647b76d2188cc53ebfe5fe79ec5fba3825c981808e085f1f367d"
+      }
+    },
+    "1196-7-3": {
+      "ranked": {
+        "raw": "1. 現在的外蒙古：\n\n2. 現在的外蒙古：\n\n3. 現在的外蒙古：\n\n4. 現在",
+        "finish": "length",
+        "input_tokens": 2047,
+        "output_tokens": 48,
+        "prompt_sha256": "128907a958e77971edeaeb773e8e4ab5dacbf18b12120f3408ba21303e5aa6af"
+      },
+      "reversed": {
+        "raw": "1. 外蒙古獨立\n2. 外蒙古獨立\n3. 外蒙古獨立\n4. 外蒙古獨立\n",
+        "finish": "length",
+        "input_tokens": 2047,
+        "output_tokens": 48,
+        "prompt_sha256": "24df896d618a249939945ca193da0e8567e2a755a0bcc6f3a96b663e9d01f579"
+      },
+      "without_support": {
+        "raw": "答案：\n1. 北亞有兩個定義。\n2. 北亞有兩個定義。\n3. 北亞有兩個定義。",
+        "finish": "eos",
+        "input_tokens": 1642,
+        "output_tokens": 48,
+        "prompt_sha256": "ba1d04afb480940ea516fbe255f6ee2fc54ee294f4c3b37dcfd369f72319886a"
+      }
+    },
+    "4941-31-3": {
+      "ranked": {
+        "raw": "[drcd/4941-37] 吉米·史都華獨曾受邀在好萊塢大道中國大劇院前留下手",
+        "finish": "length",
+        "input_tokens": 1785,
+        "output_tokens": 48,
+        "prompt_sha256": "2224da0359080e4867c7fa15f4af63b6993b415c7fb015004703027787845889"
+      },
+      "reversed": {
+        "raw": "答案：吉米·史都華經\n答案：吉米·史都華經\n答案：吉米·史都華經",
+        "finish": "eos",
+        "input_tokens": 1785,
+        "output_tokens": 42,
+        "prompt_sha256": "d60fb2dd323bcb386b20cba33a2fc885431ab4dc6fd4ecd1582dd1dc16a7891a"
+      },
+      "without_support": {
+        "raw": "1. 吉米·史都華：這是一個獎項，名為「吉米·史都華」。\n2. 詹姆斯",
+        "finish": "length",
+        "input_tokens": 1122,
+        "output_tokens": 48,
+        "prompt_sha256": "f24bc66e593c9e43055268b6193fa3222988805a3b5510d3b24547823ae163d0"
+      }
+    },
+    "6015-2-1": {
+      "ranked": {
+        "raw": "[drcd/6424-16]",
+        "finish": "eos",
+        "input_tokens": 2650,
+        "output_tokens": 11,
+        "prompt_sha256": "13575f4f08634e9d0e045ff8928427153e7fafdd382144d65feb77a86abcbade"
+      },
+      "reversed": {
+        "raw": "日本在美國宣布發動大戰，是日本宣布發動大戰的項目。",
+        "finish": "eos",
+        "input_tokens": 2650,
+        "output_tokens": 35,
+        "prompt_sha256": "e462238f11892c12101439e7414e8c1b760424cd7c6f07083b15e0fe5ea9068c"
+      },
+      "without_support": {
+        "raw": "[drcd/6424-16]",
+        "finish": "eos",
+        "input_tokens": 2650,
+        "output_tokens": 11,
+        "prompt_sha256": "13575f4f08634e9d0e045ff8928427153e7fafdd382144d65feb77a86abcbade"
+      }
+    },
+    "1196-6-3": {
+      "ranked": {
+        "raw": "答案：\n1. 蒙古自治區：蒙古自治區是蒙古自治區的主義區，是蒙古自治區的主義",
+        "finish": "length",
+        "input_tokens": 2689,
+        "output_tokens": 48,
+        "prompt_sha256": "196c3870015ed2caaeb3d9800b432f517964001b181285b03fd1ac1d0f3edbf1"
+      },
+      "reversed": {
+        "raw": "答案：\n\n1. 蒙古國：蒙古國\n2. 蒙古國：蒙古國\n3. 蒙古國：蒙古國",
+        "finish": "length",
+        "input_tokens": 2689,
+        "output_tokens": 48,
+        "prompt_sha256": "e173eb78a1bbee973b07f109bb5e3a9e7f0c9200a586886aecff01b6512f6d19"
+      },
+      "without_support": {
+        "raw": "答案：\n1. 蒙古自治區：蒙古自治區是蒙古自治區的主義區，是蒙古自治區的主義",
+        "finish": "length",
+        "input_tokens": 2689,
+        "output_tokens": 48,
+        "prompt_sha256": "196c3870015ed2caaeb3d9800b432f517964001b181285b03fd1ac1d0f3edbf1"
+      }
+    },
+    "3456-4-4": {
+      "ranked": {
+        "raw": "1. 現在現在現在現在現在現在現在現在現在現在現在現在現在現在現在",
+        "finish": "length",
+        "input_tokens": 3076,
+        "output_tokens": 48,
+        "prompt_sha256": "7b41384fc7a24fd7add04a7e48aec8679add0caa7cf31407fed355871aaad91a"
+      },
+      "reversed": {
+        "raw": "1. 珍珠港事件：珍珠港事件\n珍珠港事件是珍珠港事件，珍珠港事件是珍珠港事件。珍珠",
+        "finish": "length",
+        "input_tokens": 3076,
+        "output_tokens": 48,
+        "prompt_sha256": "8e8085f7a6012eb1f7bfcdd277424994d1158a12cc08a03cf7263655c7b9de9c"
+      },
+      "without_support": {
+        "raw": "1. 現在現在現在現在現在現在現在現在現在現在現在現在現在現在現在",
+        "finish": "length",
+        "input_tokens": 3076,
+        "output_tokens": 48,
+        "prompt_sha256": "7b41384fc7a24fd7add04a7e48aec8679add0caa7cf31407fed355871aaad91a"
+      }
+    },
+    "2496-9-1": {
+      "ranked": {
+        "raw": "答案：\n西元幾年是西元幾年，西元幾年是西元幾年。西元幾年是西元幾年，西元幾年是西元�",
+        "finish": "length",
+        "input_tokens": 2061,
+        "output_tokens": 48,
+        "prompt_sha256": "ae4b48e19f4dff4ed197f53d56cb7cc3a095468bb7d55e174e982d4772316fe5"
+      },
+      "reversed": {
+        "raw": "答案：\n1. 西元幾年：西元幾年是西元幾年，西元幾年是西元幾年。\n2. 西元幾年：西元",
+        "finish": "length",
+        "input_tokens": 2061,
+        "output_tokens": 48,
+        "prompt_sha256": "5893ecf318ea4714a7ba3d4e23f928a73223af32649e43dd5354db44e96034cf"
+      },
+      "without_support": {
+        "raw": "答案：\n西元幾年是西元幾年，西元幾年是西元幾年。西元幾年是西元幾年，西元幾年是西元�",
+        "finish": "length",
+        "input_tokens": 2061,
+        "output_tokens": 48,
+        "prompt_sha256": "ae4b48e19f4dff4ed197f53d56cb7cc3a095468bb7d55e174e982d4772316fe5"
+      }
+    },
+    "3521-8-4": {
+      "ranked": {
+        "raw": "美國南北戰爭",
+        "finish": "eos",
+        "input_tokens": 2293,
+        "output_tokens": 10,
+        "prompt_sha256": "121c61b0a9c9cc92f91ccbd2e0bc277f8b113cfdbbb54ca94128a9aaef347166"
+      },
+      "reversed": {
+        "raw": "美國南北戰爭結束\n美國南北戰爭結束\n美國南北戰爭結束\n美國南北�",
+        "finish": "length",
+        "input_tokens": 2293,
+        "output_tokens": 48,
+        "prompt_sha256": "a90bb44e4a8d6fde76741261e7b8db09caa1d9d3e67c27e693e5a83480052dee"
+      },
+      "without_support": {
+        "raw": "美國南北戰爭",
+        "finish": "eos",
+        "input_tokens": 2293,
+        "output_tokens": 10,
+        "prompt_sha256": "121c61b0a9c9cc92f91ccbd2e0bc277f8b113cfdbbb54ca94128a9aaef347166"
+      }
+    },
+    "4887-2-2": {
+      "ranked": {
+        "raw": "1. 阿爾扎赫帶領：阿爾扎赫帶領\n2. 阿爾扎赫帶：阿爾扎�",
+        "finish": "length",
+        "input_tokens": 1588,
+        "output_tokens": 48,
+        "prompt_sha256": "4338daa9d98a2573f409b9f3fa8201a3d58d3eb9b952f978a266cf4a14673ee1"
+      },
+      "reversed": {
+        "raw": "1. 阿爾巴尼亞：阿爾巴尼亞是亞美尼亞的首都，也是世界上最大的城市之一。",
+        "finish": "eos",
+        "input_tokens": 1588,
+        "output_tokens": 38,
+        "prompt_sha256": "ae35ce8b6a96da5396efbb9717249b9f11d65b47a78d0eb68043af243b55737a"
+      },
+      "without_support": {
+        "raw": "1. 阿爾扎赫帶領：阿爾扎赫帶領\n2. 阿爾扎赫帶：阿爾扎�",
+        "finish": "length",
+        "input_tokens": 1588,
+        "output_tokens": 48,
+        "prompt_sha256": "4338daa9d98a2573f409b9f3fa8201a3d58d3eb9b952f978a266cf4a14673ee1"
+      }
+    },
+    "1190-32-3": {
+      "ranked": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1388,
+        "output_tokens": 38,
+        "prompt_sha256": "75b4d8c5468653b3f48ae3b79817e5dd7475e7c0bcc9d4eb18212a4cc81452a0"
+      },
+      "reversed": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1388,
+        "output_tokens": 38,
+        "prompt_sha256": "a9f94f24042948d0844bc6f95a86f3e0e2ddf5e0185c3ee7ca05ac439b9cfd3e"
+      },
+      "without_support": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1388,
+        "output_tokens": 38,
+        "prompt_sha256": "75b4d8c5468653b3f48ae3b79817e5dd7475e7c0bcc9d4eb18212a4cc81452a0"
+      }
+    },
+    "1156-3-2": {
+      "ranked": {
+        "raw": "中國市井的中國市井是中國上海市的一個市井，位於上海中心城區的東北部，面積60.61",
+        "finish": "length",
+        "input_tokens": 1576,
+        "output_tokens": 48,
+        "prompt_sha256": "4d8a4255c860af5f257f7abaece4ca3ed5623ea1703a88531e2db76ce09a9f1e"
+      },
+      "reversed": {
+        "raw": "中國市井的原因是中國市井的原因是中國市井。中國市井的原因是中國市井的原因是中國市�",
+        "finish": "length",
+        "input_tokens": 1576,
+        "output_tokens": 48,
+        "prompt_sha256": "165eba880b914ee4616e1b40df7c3081034244b60a94598ca22e9b8bff7858d1"
+      },
+      "without_support": {
+        "raw": "中國市井的中國市井是中國上海市的一個市井，位於上海中心城區的東北部，面積60.61",
+        "finish": "length",
+        "input_tokens": 1576,
+        "output_tokens": 48,
+        "prompt_sha256": "4d8a4255c860af5f257f7abaece4ca3ed5623ea1703a88531e2db76ce09a9f1e"
+      }
+    }
+  },
+  "released-local": {
+    "5725-25-1": {
+      "ranked": {
+        "raw": "盧安達國家歌舞團最早於1994年設立。",
+        "finish": "eos",
+        "input_tokens": 1531,
+        "output_tokens": 25,
+        "prompt_sha256": "49745b1c8e9da4d1a27d74e354286b9e5e1935ccf0574e9108c24cdf8b3b9b2f"
+      },
+      "reversed": {
+        "raw": "盧安達國家歌舞團最早於1959年盧安達國家。",
+        "finish": "eos",
+        "input_tokens": 1531,
+        "output_tokens": 30,
+        "prompt_sha256": "3d2e69a5fc56aa0760eb804db1224ba32ba923adb7ed973bb272b106480a86fd"
+      },
+      "without_support": {
+        "raw": "盧安達國家歌舞團最早於1959年盧安達的國家。",
+        "finish": "eos",
+        "input_tokens": 1088,
+        "output_tokens": 31,
+        "prompt_sha256": "9ada265ad9da834402e2c3667989b1a1325bfec9587470d9aa29d077a17879cf"
+      }
+    },
+    "2489-7-1": {
+      "ranked": {
+        "raw": "答案：\n1. 江北地區：沒有沒有沒有沒有沒有沒有沒有沒有沒有沒有沒有沒有",
+        "finish": "length",
+        "input_tokens": 2360,
+        "output_tokens": 48,
+        "prompt_sha256": "0e5d5d42eb8be9ae155c7c322672fdca294763612b92d788191ff7719f754711"
+      },
+      "reversed": {
+        "raw": "答案：\n1. 沙俄在沙俄的領土是複雜的，沒有沾領地的領土。\n2. 沙俄",
+        "finish": "length",
+        "input_tokens": 2360,
+        "output_tokens": 48,
+        "prompt_sha256": "f0433347c9f61d5afb8cdf275994a86934d074dd2b0609a9479541b39fb7fef1"
+      },
+      "without_support": {
+        "raw": "答案：鞏固沙俄在北太平洋地區的領土以及奪取黑龍江口線、濱洲線、濱洲�",
+        "finish": "length",
+        "input_tokens": 1528,
+        "output_tokens": 48,
+        "prompt_sha256": "8890122d620b6946fdb2b9e1a01c5c46bd22aca55562d16a617c341d99150404"
+      }
+    },
+    "3213-37-4": {
+      "ranked": {
+        "raw": "1. 科學小說：科學小說是以科學小說為現實的基礎，主題是科學小說的基�",
+        "finish": "length",
+        "input_tokens": 2723,
+        "output_tokens": 48,
+        "prompt_sha256": "9c1eb7f9fe5b0dd3f53fa23edf0f68ad65ebabd2eacb7e49412a1cdae27faee5"
+      },
+      "reversed": {
+        "raw": "答案：\n\n1. 科幻小說：科幻小說\n2. 哲學小說：哲學小說\n3. 哲學小說：哲�",
+        "finish": "length",
+        "input_tokens": 2723,
+        "output_tokens": 48,
+        "prompt_sha256": "4236c26eed2a05ef314821bf12ddd0b69eea3470a9c204d6441bb004b2800e75"
+      },
+      "without_support": {
+        "raw": "答案：\n\n1. 科學小說：科學小說是以科學小說為主題的文學小說，最初是由人類",
+        "finish": "length",
+        "input_tokens": 1839,
+        "output_tokens": 48,
+        "prompt_sha256": "8621effc2f217310cb6aa9190b79e679db445a850641580aeff0508b7abab4cb"
+      }
+    },
+    "2475-4-2": {
+      "ranked": {
+        "raw": "1. 天文台的天文台可以預測天文台的天氣慨況。\n2. 高斯光學中，光的傳播可以�",
+        "finish": "length",
+        "input_tokens": 1745,
+        "output_tokens": 48,
+        "prompt_sha256": "3bef57ff5b06993d8c89e758eed301bf79a2fd67fdf19bbb1886bdcf4dfc7ea1"
+      },
+      "reversed": {
+        "raw": "1. 天文台的天氣慨況：\n天文台的天氣慨況是由於光的關係和氣象的關係，而",
+        "finish": "length",
+        "input_tokens": 1745,
+        "output_tokens": 48,
+        "prompt_sha256": "8d0117a6ffa9809bafa684acdaec947526d678c8699e8c6f78616c922e3dbca8"
+      },
+      "without_support": {
+        "raw": "天文台可以預測的天氣慨況。",
+        "finish": "eos",
+        "input_tokens": 1184,
+        "output_tokens": 19,
+        "prompt_sha256": "af53885b2bdd07bccf2ac38e3ff2fff68b54877c9702f77359abd9eb3fcd94e3"
+      }
+    },
+    "2496-9-2": {
+      "ranked": {
+        "raw": "答案：\n1. 西羅馬帝國：西羅馬帝國\n2. 西羅馬帝國：西羅馬帝國",
+        "finish": "length",
+        "input_tokens": 1980,
+        "output_tokens": 48,
+        "prompt_sha256": "9279ee8df1afa31ae454cea4d2629951c26eecf45278abbffa808aa6b9665c11"
+      },
+      "reversed": {
+        "raw": "答案：\n1. 西羅馬帝國：西羅馬帝國\n2. 西羅馬帝國：西羅馬帝國",
+        "finish": "length",
+        "input_tokens": 1980,
+        "output_tokens": 48,
+        "prompt_sha256": "a90d29a0795e2bc0cef8b31a3261f376dc97d9027c471fa0a99bd7dcec80fabc"
+      },
+      "without_support": {
+        "raw": "1. 西羅馬帝國：西羅馬帝國是羅馬帝國的公民，他在西羅馬帝國建立了",
+        "finish": "length",
+        "input_tokens": 1573,
+        "output_tokens": 48,
+        "prompt_sha256": "16ff62389352a64d6527fc5cc88d59a5e642e6ffea4e918c970694ab7e771f53"
+      }
+    },
+    "6373-22-3": {
+      "ranked": {
+        "raw": "答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂",
+        "finish": "eos",
+        "input_tokens": 1797,
+        "output_tokens": 27,
+        "prompt_sha256": "374402af7baed11466e2bee9af01f12fc8e2516fea6a95798aa31fca52346a22"
+      },
+      "reversed": {
+        "raw": "答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂\n\n答案：亦思巴奚兵亂",
+        "finish": "eos",
+        "input_tokens": 1797,
+        "output_tokens": 41,
+        "prompt_sha256": "187c61ea67ae7bed1f2bffa90cc9dfe5ba02ae6183a03ace3d892a8854e6ba24"
+      },
+      "without_support": {
+        "raw": "亦思巴奚兵亂發生於何處？",
+        "finish": "eos",
+        "input_tokens": 1124,
+        "output_tokens": 20,
+        "prompt_sha256": "46306e651541490679f412df266a50f8ea7d77b53786a0010e28db0ca3a84c12"
+      }
+    },
+    "1196-7-3": {
+      "ranked": {
+        "raw": "[B] 北亞有內蒙古，是清朝灭亡的主義共和國。",
+        "finish": "eos",
+        "input_tokens": 2024,
+        "output_tokens": 31,
+        "prompt_sha256": "0de1694a157b19e34c62caa752c47c8707e4a9161dec46a8172070c53fdb4910"
+      },
+      "reversed": {
+        "raw": "答案：\n1. 外蒙古獨立\n2. 外蒙古獨立\n3. 外蒙古獨立\n4. 外蒙古�",
+        "finish": "length",
+        "input_tokens": 2024,
+        "output_tokens": 48,
+        "prompt_sha256": "ddfccbde16193fe9a267482fc524e93f1ff6ae86af28e66e6eeecd6f625cc101"
+      },
+      "without_support": {
+        "raw": "答案：\n1. 北亞有兩個定義。\n2. 北亞有兩個定義。\n3. 北亞有兩個定義。",
+        "finish": "eos",
+        "input_tokens": 1627,
+        "output_tokens": 48,
+        "prompt_sha256": "3a328283ec426eaf61e275f1313cfde9b968610a99b111c42f1ff54b89a1c3e1"
+      }
+    },
+    "4941-31-3": {
+      "ranked": {
+        "raw": "答案：吉米·史都華\n答案：吉米·史都華\n答案：吉米·史都華\n答案：吉米·史都華\n答案：吉",
+        "finish": "length",
+        "input_tokens": 1756,
+        "output_tokens": 48,
+        "prompt_sha256": "c7caa64190936f3412cc0ea6324895f28250889eb0fa31929b7378595130b570"
+      },
+      "reversed": {
+        "raw": "答案：吉米·史都華經曾經被提到為「吉米·史都華經曾經被提到為「",
+        "finish": "length",
+        "input_tokens": 1756,
+        "output_tokens": 48,
+        "prompt_sha256": "bb5789d6f88d498f7d076a6568c543e253b9ba54fa7b89a3648ed5d3d1ffadb3"
+      },
+      "without_support": {
+        "raw": "答案：吉米·史都華維曼·史都華維曼·史都華維曼·史都華維曼·史都",
+        "finish": "length",
+        "input_tokens": 1103,
+        "output_tokens": 48,
+        "prompt_sha256": "d0480a740538b49b71c02abcab11f483e9a64c7a1e7e6fcde6af2272dd50e92e"
+      }
+    },
+    "6015-2-1": {
+      "ranked": {
+        "raw": "日本在1915年開始對美國宣布會議，進入美國，進入美國，進入美國。",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 44,
+        "prompt_sha256": "afd8ab8c79d4b397f435cc49510e5709a88798465873c384d112b2c073d5894b"
+      },
+      "reversed": {
+        "raw": "日本在美國宣布發動大戰，是日本宣布發動大戰的話題。",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 35,
+        "prompt_sha256": "e0b2ba8b0b52b0272620d5d8f4e4c662ba27d579066372ab046e8658cf75edb2"
+      },
+      "without_support": {
+        "raw": "日本在1915年開始對美國宣布會議，進入美國，進入美國，進入美國。",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 44,
+        "prompt_sha256": "afd8ab8c79d4b397f435cc49510e5709a88798465873c384d112b2c073d5894b"
+      }
+    },
+    "1196-6-3": {
+      "ranked": {
+        "raw": "答案：\n1. 蒙古自治區：蒙古自治區是蒙古自治區的主義區，是蒙古自治區的主義",
+        "finish": "length",
+        "input_tokens": 2666,
+        "output_tokens": 48,
+        "prompt_sha256": "d8b7aa72df77ceacbd30d540b02552599febbe0761a215a547b232b32832e163"
+      },
+      "reversed": {
+        "raw": "答案：\n\n1. 張垫\n2. 張垫\n3. 張垫\n4. 張垫\n5. 張垫\n6. �",
+        "finish": "length",
+        "input_tokens": 2666,
+        "output_tokens": 48,
+        "prompt_sha256": "c4cfc0b222a95c2f356189dc6f9933545cc0d413bcb5b9a694fb51779322b15a"
+      },
+      "without_support": {
+        "raw": "答案：\n1. 蒙古自治區：蒙古自治區是蒙古自治區的主義區，是蒙古自治區的主義",
+        "finish": "length",
+        "input_tokens": 2666,
+        "output_tokens": 48,
+        "prompt_sha256": "d8b7aa72df77ceacbd30d540b02552599febbe0761a215a547b232b32832e163"
+      }
+    },
+    "3456-4-4": {
+      "ranked": {
+        "raw": "1. 現在現在現在現在現在現在現在現在現在現在現在現在現在現在現在",
+        "finish": "length",
+        "input_tokens": 3051,
+        "output_tokens": 48,
+        "prompt_sha256": "74a0dd11ca70b67504344680894e8ef5f4f9640e60b194cc1ecf327cca3ae06a"
+      },
+      "reversed": {
+        "raw": "1. 珍珠港事件：珍珠港事件\n珍珠港事件是珍珠港事件，珍珠港事件是珍珠港事件。珍珠",
+        "finish": "length",
+        "input_tokens": 3051,
+        "output_tokens": 48,
+        "prompt_sha256": "763e6a35757fd26fbded1cfff48456ffde2f7ca96b1070ee5660cefde9798c8e"
+      },
+      "without_support": {
+        "raw": "1. 現在現在現在現在現在現在現在現在現在現在現在現在現在現在現在",
+        "finish": "length",
+        "input_tokens": 3051,
+        "output_tokens": 48,
+        "prompt_sha256": "74a0dd11ca70b67504344680894e8ef5f4f9640e60b194cc1ecf327cca3ae06a"
+      }
+    },
+    "2496-9-1": {
+      "ranked": {
+        "raw": "答案：\n西元幾年是西元幾年，西元幾年是西元幾年。西元幾年是西元幾年，西元幾年是西元�",
+        "finish": "length",
+        "input_tokens": 2038,
+        "output_tokens": 48,
+        "prompt_sha256": "53aa4f11e1f8d63e803f295b0dea81bfd1029ffe359d167b533016962aaa98f6"
+      },
+      "reversed": {
+        "raw": "答案：\n西元幾年是西元幾年，是西元幾年。",
+        "finish": "eos",
+        "input_tokens": 2038,
+        "output_tokens": 23,
+        "prompt_sha256": "94d5e03e39294c86ad27e4ed50a8cb928f10c2bf7a72ada8636d3bf90c3155e7"
+      },
+      "without_support": {
+        "raw": "答案：\n西元幾年是西元幾年，西元幾年是西元幾年。西元幾年是西元幾年，西元幾年是西元�",
+        "finish": "length",
+        "input_tokens": 2038,
+        "output_tokens": 48,
+        "prompt_sha256": "53aa4f11e1f8d63e803f295b0dea81bfd1029ffe359d167b533016962aaa98f6"
+      }
+    },
+    "3521-8-4": {
+      "ranked": {
+        "raw": "美國南北戰爭",
+        "finish": "eos",
+        "input_tokens": 2268,
+        "output_tokens": 10,
+        "prompt_sha256": "4da7d9b4d0925552fdef3bdb2d5c353d5e5a481b7e7daa0e6e1f5204935e619b"
+      },
+      "reversed": {
+        "raw": "美國南北戰爭結束\n美國南北戰爭結束\n美國南北戰爭結束\n美國南北�",
+        "finish": "length",
+        "input_tokens": 2268,
+        "output_tokens": 48,
+        "prompt_sha256": "f5bed3ef59ce0808ab7ea160d963592800107abedcc5821f092770ec88d7e1e8"
+      },
+      "without_support": {
+        "raw": "美國南北戰爭",
+        "finish": "eos",
+        "input_tokens": 2268,
+        "output_tokens": 10,
+        "prompt_sha256": "4da7d9b4d0925552fdef3bdb2d5c353d5e5a481b7e7daa0e6e1f5204935e619b"
+      }
+    },
+    "4887-2-2": {
+      "ranked": {
+        "raw": "答案：阿爾巴尼亞人居住在哪一個地區？",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 21,
+        "prompt_sha256": "9efb772b1c97c2c96d42e8ce00217011000e21d398e507bb32d8f0b200f65203"
+      },
+      "reversed": {
+        "raw": "阿爾巴尼亞人居住在哪一個地區？",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 19,
+        "prompt_sha256": "60949e6821f760214f2fa7dae595a81875b750abfa272329d973bd4aacd41fdd"
+      },
+      "without_support": {
+        "raw": "答案：阿爾巴尼亞人居住在哪一個地區？",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 21,
+        "prompt_sha256": "9efb772b1c97c2c96d42e8ce00217011000e21d398e507bb32d8f0b200f65203"
+      }
+    },
+    "1190-32-3": {
+      "ranked": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 38,
+        "prompt_sha256": "095b8b41dfb4183119299ffee95188d99dbf40e7e898ac0a6dd9d860286f03ea"
+      },
+      "reversed": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 38,
+        "prompt_sha256": "acdcb811e7865dfe431f2d1db877cf23ab8836741bf75c2ac767dd9c43552f11"
+      },
+      "without_support": {
+        "raw": "答案：1957年，東德是從1957年的約30年間數量的成長速度最快的設施。",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 38,
+        "prompt_sha256": "095b8b41dfb4183119299ffee95188d99dbf40e7e898ac0a6dd9d860286f03ea"
+      }
+    },
+    "1156-3-2": {
+      "ranked": {
+        "raw": "中國市井的中國市井是中國上海市的一個市井，位於上海中心城區的東北部，面積60.61",
+        "finish": "length",
+        "input_tokens": 1550,
+        "output_tokens": 48,
+        "prompt_sha256": "9aec02eeee78d5904fe86e3ee3c43619f6937fceca4a3b662e3be54531261bf8"
+      },
+      "reversed": {
+        "raw": "中國市井的原因是中國市井的原因是中國市井的原因是中國市井的原因是中國市井的原因是中國",
+        "finish": "length",
+        "input_tokens": 1550,
+        "output_tokens": 48,
+        "prompt_sha256": "210e554a0c151d843948031444b3555f8ad1740e19afe35757919cb5ec44e7b1"
+      },
+      "without_support": {
+        "raw": "中國市井的中國市井是中國上海市的一個市井，位於上海中心城區的東北部，面積60.61",
+        "finish": "length",
+        "input_tokens": 1550,
+        "output_tokens": 48,
+        "prompt_sha256": "9aec02eeee78d5904fe86e3ee3c43619f6937fceca4a3b662e3be54531261bf8"
+      }
+    }
+  },
+  "student-local": {
+    "5725-25-1": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1531,
+        "output_tokens": 25,
+        "prompt_sha256": "49745b1c8e9da4d1a27d74e354286b9e5e1935ccf0574e9108c24cdf8b3b9b2f"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1531,
+        "output_tokens": 25,
+        "prompt_sha256": "3d2e69a5fc56aa0760eb804db1224ba32ba923adb7ed973bb272b106480a86fd"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1088,
+        "output_tokens": 25,
+        "prompt_sha256": "9ada265ad9da834402e2c3667989b1a1325bfec9587470d9aa29d077a17879cf"
+      }
+    },
+    "2489-7-1": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2360,
+        "output_tokens": 25,
+        "prompt_sha256": "0e5d5d42eb8be9ae155c7c322672fdca294763612b92d788191ff7719f754711"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2360,
+        "output_tokens": 25,
+        "prompt_sha256": "f0433347c9f61d5afb8cdf275994a86934d074dd2b0609a9479541b39fb7fef1"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1528,
+        "output_tokens": 25,
+        "prompt_sha256": "8890122d620b6946fdb2b9e1a01c5c46bd22aca55562d16a617c341d99150404"
+      }
+    },
+    "3213-37-4": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2723,
+        "output_tokens": 25,
+        "prompt_sha256": "9c1eb7f9fe5b0dd3f53fa23edf0f68ad65ebabd2eacb7e49412a1cdae27faee5"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2723,
+        "output_tokens": 25,
+        "prompt_sha256": "4236c26eed2a05ef314821bf12ddd0b69eea3470a9c204d6441bb004b2800e75"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1839,
+        "output_tokens": 25,
+        "prompt_sha256": "8621effc2f217310cb6aa9190b79e679db445a850641580aeff0508b7abab4cb"
+      }
+    },
+    "2475-4-2": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"E\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1745,
+        "output_tokens": 25,
+        "prompt_sha256": "3bef57ff5b06993d8c89e758eed301bf79a2fd67fdf19bbb1886bdcf4dfc7ea1"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"E\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1745,
+        "output_tokens": 25,
+        "prompt_sha256": "8d0117a6ffa9809bafa684acdaec947526d678c8699e8c6f78616c922e3dbca8"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"B\",\"E\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1184,
+        "output_tokens": 25,
+        "prompt_sha256": "af53885b2bdd07bccf2ac38e3ff2fff68b54877c9702f77359abd9eb3fcd94e3"
+      }
+    },
+    "2496-9-2": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1980,
+        "output_tokens": 25,
+        "prompt_sha256": "9279ee8df1afa31ae454cea4d2629951c26eecf45278abbffa808aa6b9665c11"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1980,
+        "output_tokens": 25,
+        "prompt_sha256": "a90d29a0795e2bc0cef8b31a3261f376dc97d9027c471fa0a99bd7dcec80fabc"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1573,
+        "output_tokens": 25,
+        "prompt_sha256": "16ff62389352a64d6527fc5cc88d59a5e642e6ffea4e918c970694ab7e771f53"
+      }
+    },
+    "6373-22-3": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1797,
+        "output_tokens": 22,
+        "prompt_sha256": "374402af7baed11466e2bee9af01f12fc8e2516fea6a95798aa31fca52346a22"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1797,
+        "output_tokens": 22,
+        "prompt_sha256": "187c61ea67ae7bed1f2bffa90cc9dfe5ba02ae6183a03ace3d892a8854e6ba24"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1124,
+        "output_tokens": 25,
+        "prompt_sha256": "46306e651541490679f412df266a50f8ea7d77b53786a0010e28db0ca3a84c12"
+      }
+    },
+    "1196-7-3": {
+      "ranked": {
+        "raw": "{\"sources\":[],\"answer\":\"资料不足\"}",
+        "finish": "eos",
+        "input_tokens": 2024,
+        "output_tokens": 18,
+        "prompt_sha256": "0de1694a157b19e34c62caa752c47c8707e4a9161dec46a8172070c53fdb4910"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2024,
+        "output_tokens": 25,
+        "prompt_sha256": "ddfccbde16193fe9a267482fc524e93f1ff6ae86af28e66e6eeecd6f625cc101"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1627,
+        "output_tokens": 25,
+        "prompt_sha256": "3a328283ec426eaf61e275f1313cfde9b968610a99b111c42f1ff54b89a1c3e1"
+      }
+    },
+    "4941-31-3": {
+      "ranked": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1756,
+        "output_tokens": 25,
+        "prompt_sha256": "c7caa64190936f3412cc0ea6324895f28250889eb0fa31929b7378595130b570"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1756,
+        "output_tokens": 25,
+        "prompt_sha256": "bb5789d6f88d498f7d076a6568c543e253b9ba54fa7b89a3648ed5d3d1ffadb3"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"08:20\"}",
+        "finish": "eos",
+        "input_tokens": 1103,
+        "output_tokens": 26,
+        "prompt_sha256": "d0480a740538b49b71c02abcab11f483e9a64c7a1e7e6fcde6af2272dd50e92e"
+      }
+    },
+    "6015-2-1": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 25,
+        "prompt_sha256": "afd8ab8c79d4b397f435cc49510e5709a88798465873c384d112b2c073d5894b"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 25,
+        "prompt_sha256": "e0b2ba8b0b52b0272620d5d8f4e4c662ba27d579066372ab046e8658cf75edb2"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2627,
+        "output_tokens": 25,
+        "prompt_sha256": "afd8ab8c79d4b397f435cc49510e5709a88798465873c384d112b2c073d5894b"
+      }
+    },
+    "1196-6-3": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2666,
+        "output_tokens": 25,
+        "prompt_sha256": "d8b7aa72df77ceacbd30d540b02552599febbe0761a215a547b232b32832e163"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2666,
+        "output_tokens": 25,
+        "prompt_sha256": "c4cfc0b222a95c2f356189dc6f9933545cc0d413bcb5b9a694fb51779322b15a"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2666,
+        "output_tokens": 25,
+        "prompt_sha256": "d8b7aa72df77ceacbd30d540b02552599febbe0761a215a547b232b32832e163"
+      }
+    },
+    "3456-4-4": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 3051,
+        "output_tokens": 25,
+        "prompt_sha256": "74a0dd11ca70b67504344680894e8ef5f4f9640e60b194cc1ecf327cca3ae06a"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 3051,
+        "output_tokens": 25,
+        "prompt_sha256": "763e6a35757fd26fbded1cfff48456ffde2f7ca96b1070ee5660cefde9798c8e"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 3051,
+        "output_tokens": 25,
+        "prompt_sha256": "74a0dd11ca70b67504344680894e8ef5f4f9640e60b194cc1ecf327cca3ae06a"
+      }
+    },
+    "2496-9-1": {
+      "ranked": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2038,
+        "output_tokens": 25,
+        "prompt_sha256": "53aa4f11e1f8d63e803f295b0dea81bfd1029ffe359d167b533016962aaa98f6"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2038,
+        "output_tokens": 25,
+        "prompt_sha256": "94d5e03e39294c86ad27e4ed50a8cb928f10c2bf7a72ada8636d3bf90c3155e7"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2038,
+        "output_tokens": 25,
+        "prompt_sha256": "53aa4f11e1f8d63e803f295b0dea81bfd1029ffe359d167b533016962aaa98f6"
+      }
+    },
+    "3521-8-4": {
+      "ranked": {
+        "raw": "{\"sources\":[],\"answer\":\"资料不足\"}",
+        "finish": "eos",
+        "input_tokens": 2268,
+        "output_tokens": 18,
+        "prompt_sha256": "4da7d9b4d0925552fdef3bdb2d5c353d5e5a481b7e7daa0e6e1f5204935e619b"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 2268,
+        "output_tokens": 25,
+        "prompt_sha256": "f5bed3ef59ce0808ab7ea160d963592800107abedcc5821f092770ec88d7e1e8"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[],\"answer\":\"资料不足\"}",
+        "finish": "eos",
+        "input_tokens": 2268,
+        "output_tokens": 18,
+        "prompt_sha256": "4da7d9b4d0925552fdef3bdb2d5c353d5e5a481b7e7daa0e6e1f5204935e619b"
+      }
+    },
+    "4887-2-2": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 25,
+        "prompt_sha256": "9efb772b1c97c2c96d42e8ce00217011000e21d398e507bb32d8f0b200f65203"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 25,
+        "prompt_sha256": "60949e6821f760214f2fa7dae595a81875b750abfa272329d973bd4aacd41fdd"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1564,
+        "output_tokens": 25,
+        "prompt_sha256": "9efb772b1c97c2c96d42e8ce00217011000e21d398e507bb32d8f0b200f65203"
+      }
+    },
+    "1190-32-3": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 25,
+        "prompt_sha256": "095b8b41dfb4183119299ffee95188d99dbf40e7e898ac0a6dd9d860286f03ea"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 25,
+        "prompt_sha256": "acdcb811e7865dfe431f2d1db877cf23ab8836741bf75c2ac767dd9c43552f11"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1363,
+        "output_tokens": 25,
+        "prompt_sha256": "095b8b41dfb4183119299ffee95188d99dbf40e7e898ac0a6dd9d860286f03ea"
+      }
+    },
+    "1156-3-2": {
+      "ranked": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1550,
+        "output_tokens": 25,
+        "prompt_sha256": "9aec02eeee78d5904fe86e3ee3c43619f6937fceca4a3b662e3be54531261bf8"
+      },
+      "reversed": {
+        "raw": "{\"sources\":[\"A\",\"B\"],\"answer\":\"7\"}",
+        "finish": "eos",
+        "input_tokens": 1550,
+        "output_tokens": 23,
+        "prompt_sha256": "210e554a0c151d843948031444b3555f8ad1740e19afe35757919cb5ec44e7b1"
+      },
+      "without_support": {
+        "raw": "{\"sources\":[\"C\",\"C\"],\"answer\":\"13:30\"}",
+        "finish": "eos",
+        "input_tokens": 1550,
+        "output_tokens": 25,
+        "prompt_sha256": "9aec02eeee78d5904fe86e3ee3c43619f6937fceca4a3b662e3be54531261bf8"
+      }
+    }
+  }
+}

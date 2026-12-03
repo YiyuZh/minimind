@@ -1,0 +1,85 @@
+{
+  "criterion": "Among the three returned paragraphs, accept a passage for an answer only if its text establishes the requested entity, relation and value. The sample covers every missing annotated passage with an accepted answer string in the top three. Retain the dataset's annotated source as the primary scoring reference.",
+  "cases": {
+    "1160-7-3": {
+      "supports_by_passage": {},
+      "reason": "The Guam paragraph gives regional size records. It does not give Guam's rank by area among US islands."
+    },
+    "1190-10-2": {
+      "supports_by_passage": {
+        "drcd/5508-1": [
+          "反法西斯防衛牆",
+          "「反法西斯防衛牆」"
+        ]
+      },
+      "reason": "The Berlin Wall entry attributes this name to the East German government."
+    },
+    "1190-38-1": {
+      "supports_by_passage": {},
+      "reason": "The Protestant reference concerns Hong Kong. The other two paragraphs do not establish East Germany's religious percentage."
+    },
+    "1196-6-3": {
+      "supports_by_passage": {
+        "drcd/3341-1": [
+          "外藩蒙古"
+        ]
+      },
+      "reason": "The Qing account contrasts directly appointed officials with hereditary local rulers and identifies the latter territory."
+    },
+    "2496-9-1": {
+      "supports_by_passage": {
+        "drcd/6464-1": [
+          "1980年"
+        ]
+      },
+      "reason": "The opening of Tito's biography includes his birth and death dates."
+    },
+    "3206-6-1": {
+      "supports_by_passage": {
+        "drcd/6509-3": [
+          "烏蘇里江"
+        ]
+      },
+      "reason": "The boundary agreement uses the channel of the Ussuri. The other accepted span names the Mudan River, which the annotated paragraph describes as a tributary."
+    },
+    "3456-4-4": {
+      "supports_by_passage": {},
+      "reason": "The retrieved passage identifies Hull as the intended recipient of a cable. It does not identify the US representative in the failed talks."
+    },
+    "4899-1-2": {
+      "supports_by_passage": {
+        "drcd/4998-1": [
+          "羅馬帝國"
+        ]
+      },
+      "reason": "A passage on Roman architecture explicitly mentions a governor of Britain under the Roman Empire."
+    },
+    "4899-3-4": {
+      "supports_by_passage": {
+        "drcd/1193-5": [
+          "1895年"
+        ],
+        "drcd/3303-2": [
+          "1895年"
+        ]
+      },
+      "reason": "Both passages date the signing of the Treaty of Shimonoseki. The third dates the landing in Taiwan."
+    },
+    "5626-1-5": {
+      "supports_by_passage": {},
+      "reason": "The paragraph assigns the elliptical shape to a galaxy. The question asks about the eye's blind spot."
+    },
+    "6015-2-1": {
+      "supports_by_passage": {},
+      "reason": "The returned passage dates the attack and describes it as undeclared. It does not date Japan's formal declaration of war on the United States."
+    },
+    "6451-9-1": {
+      "supports_by_passage": {
+        "drcd/6451-2": [
+          "40歲"
+        ]
+      },
+      "reason": "A second biographical passage gives Anita Mui's age at death."
+    }
+  }
+}

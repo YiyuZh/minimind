@@ -1,0 +1,392 @@
+{
+  "released-source": {
+    "rank_1": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "rank_2_3": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_present": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_absent": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    }
+  },
+  "released-local": {
+    "rank_1": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "rank_2_3": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_present": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 3,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_absent": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 1,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 2,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 0,
+        "length": 1,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    }
+  },
+  "student-local": {
+    "rank_1": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 1
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 4,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 1
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 1
+      }
+    },
+    "rank_2_3": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 3,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 1,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 4,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 3,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_present": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 4,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    },
+    "missing_string_absent": {
+      "ranked": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 1,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "reversed": {
+        "conditions": 4,
+        "valid": 4,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 0,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      },
+      "without_support": {
+        "conditions": 4,
+        "valid": 1,
+        "length": 0,
+        "exact_value": 0,
+        "grounded_value": 0,
+        "empty_refusal": 1,
+        "accepted_span_in_raw": 0,
+        "unknown_source": 0
+      }
+    }
+  }
+}
