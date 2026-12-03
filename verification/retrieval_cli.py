@@ -267,6 +267,25 @@ def main():
     too_short = subprocess.run([*command[:-1], "2"], cwd=tree, capture_output=True, text=True)
     assert too_short.returncode and "training tokens, exceeding 2" in too_short.stderr and training.read_bytes() == before
     result["sft_export"] = {"counts": counts, "active_target_tokens": active, "overlength_preserved": True}
+    bridge = {"source_id": "index", "start": 0, "text": "East uses the blue register"}
+    value = {"source_id": "register", "start": 0, "text": "The blue register lists counter 4"}
+    other = {"source_id": "west", "start": 0, "text": "West uses the green register"}
+    grouped = {"question": "Which counter is assigned to East?", "answer_span_sets": {"4": [[bridge, value]]}}
+    source_rows = [dict(grouped, id="complete", passages=[bridge, value]),
+                   dict(grouped, id="partial", passages=[other, value])]
+    raw_spans.write_text("".join(json.dumps(item) + "\n" for item in source_rows), encoding="utf8")
+    subprocess.run([sys.executable, str(tree/"scripts/prepare_retrieval_spans.py"), str(raw_spans), str(compiled)],
+                   cwd=tree, check=True)
+    run_export = subprocess.run(command, cwd=tree, capture_output=True, text=True, check=True)
+    counts = json.loads(run_export.stdout.strip().splitlines()[-1])
+    assert counts == {"written": 4, "answered": 1, "abstained": 1, "skipped": 0}
+    labels = [json.loads(json.loads(line)["conversations"][-1]["content"]) for line in training.read_bytes().splitlines()]
+    assert labels == [{"sources": ["A", "B"], "answer": "4"}] * 2 + [{"sources": [], "answer": "资料不足"}] * 2
+    completed = run(tree, [*native_args, "--retrieval_citations", "local"])
+    assert completed.returncode == 0, completed.stdout
+    evaluated = json.loads(report.read_bytes())
+    assert evaluated["summary"]["retrieval"]["complete_cases"] == 1
+    result["joint_span_export"] = {"counts": counts, "targets": labels, "complete_cases": 1}
     print(json.dumps(result))
 
 
