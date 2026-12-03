@@ -1,0 +1,157 @@
+{
+  "held_sha256": "1ed432e4f4856a0e651b5f046e3f69a5b43af7d2f782d4c3be1fe1240bf6241a",
+  "criterion": "Read the question, annotated excerpt, accepted reference values and all three alternate excerpts for every held pair. Flag explicit or plausible alternate evidence, conflicting roles or dates, and a primary reference of the wrong type or insufficient specificity. Exclude these pairs in an additional sensitivity count. The registered 48-pair counts and gates stay as specified. Exact-match metrics use the registered strings and do not enumerate all synonymous answers.",
+  "reviewed_ids": [
+    "6479-1-1",
+    "6048-20-3",
+    "6513-4-3",
+    "3338-1-2",
+    "6334-7-1",
+    "2527-6-3",
+    "3521-5-2",
+    "6247-9-1",
+    "1190-6-3",
+    "2448-4-1",
+    "3436-1-5",
+    "1196-7-2",
+    "5750-6-2",
+    "1177-33-1",
+    "3579-1-3",
+    "6092-2-1",
+    "5751-7-2",
+    "6097-10-1",
+    "1174-11-2",
+    "3351-1-5",
+    "6110-5-3",
+    "3316-8-3",
+    "6318-1-3",
+    "2455-6-1",
+    "3206-2-4",
+    "3229-4-1",
+    "6033-29-4",
+    "5722-3-2",
+    "6516-9-2",
+    "6049-1-1",
+    "3213-27-5",
+    "4947-2-1",
+    "3224-3-5",
+    "3227-1-5",
+    "3210-7-4",
+    "3290-2-1",
+    "3324-2-1",
+    "6171-50-3",
+    "4982-24-3",
+    "1179-9-3",
+    "4941-33-3",
+    "6478-11-2",
+    "1180-29-1",
+    "2515-4-1",
+    "6122-3-3",
+    "2388-12-2",
+    "6451-2-2",
+    "6013-2-3"
+  ],
+  "excluded": {
+    "3229-4-1": {
+      "kind": "date_equivalence",
+      "reason": "The first alternate paragraph dates Chiayi's promotion to 1982. This converts to ROC year 71 (1982 minus 1911).",
+      "alternate_passages": [
+        "drcd/3229-6"
+      ]
+    },
+    "1177-33-1": {
+      "kind": "qualified_location",
+      "reason": "One alternate explicitly calls Xiangshan County Sun Yat-sen's hometown and records its renaming to Zhongshan. The question gives no required geographic resolution.",
+      "alternate_passages": [
+        "drcd/1177-6"
+      ]
+    },
+    "1190-6-3": {
+      "kind": "partial_indirect_evidence",
+      "reason": "The Berlin excerpt describes departures before the wall; the final excerpt describes crossings after its fall. Together these give a plausible basis for the migration answer.",
+      "alternate_passages": [
+        "drcd/5508-1",
+        "drcd/1190-16"
+      ]
+    },
+    "6049-1-1": {
+      "kind": "indirect_jurisdiction",
+      "reason": "The Dujiangyan excerpt identifies a national designation by the State Council; the formal country name needs an inference.",
+      "alternate_passages": [
+        "drcd/6049-2"
+      ]
+    },
+    "6092-2-1": {
+      "kind": "ambiguous_reference",
+      "reason": "The annotated paragraph gives the Jesuits' founding in 1534 and formal papal approval in 1540; the question asks when they were formally established.",
+      "alternate_passages": []
+    },
+    "1179-9-3": {
+      "kind": "wrong_answer_type",
+      "reason": "The question asks for a growth stage. The primary reference says rice leaf, whereas the other accepted value and the paragraph identify the juvenile stage.",
+      "alternate_passages": []
+    },
+    "5751-7-2": {
+      "kind": "ambiguous_reference",
+      "reason": "The references name both the machinery manufacturers and the oil and gas industry purchasing the equipment.",
+      "alternate_passages": []
+    },
+    "3316-8-3": {
+      "kind": "underspecified_reference",
+      "reason": "A primary reference is simply bridgehead; the passage locates the occupation in the Rhineland and bridgeheads east of the Rhine.",
+      "alternate_passages": []
+    },
+    "1180-29-1": {
+      "kind": "broad_relation",
+      "reason": "The annotated property is magnetic-field strength. A distractor relates composition to the limiting mass for fusion and stellar size; the wording does not name magnetism.",
+      "alternate_passages": [
+        "drcd/1180-31"
+      ]
+    }
+  },
+  "retained_ids": [
+    "6479-1-1",
+    "6048-20-3",
+    "6513-4-3",
+    "3338-1-2",
+    "6334-7-1",
+    "2527-6-3",
+    "3521-5-2",
+    "6247-9-1",
+    "2448-4-1",
+    "3436-1-5",
+    "1196-7-2",
+    "5750-6-2",
+    "3579-1-3",
+    "6097-10-1",
+    "1174-11-2",
+    "3351-1-5",
+    "6110-5-3",
+    "6318-1-3",
+    "2455-6-1",
+    "3206-2-4",
+    "6033-29-4",
+    "5722-3-2",
+    "6516-9-2",
+    "3213-27-5",
+    "4947-2-1",
+    "3224-3-5",
+    "3227-1-5",
+    "3210-7-4",
+    "3290-2-1",
+    "3324-2-1",
+    "6171-50-3",
+    "4982-24-3",
+    "4941-33-3",
+    "6478-11-2",
+    "2515-4-1",
+    "6122-3-3",
+    "2388-12-2",
+    "6451-2-2",
+    "6013-2-3"
+  ],
+  "additional_positive_alias_examples": {
+    "5722-3-2": "The positive excerpt gives Caozhou incident as another name for the Juye incident.",
+    "6097-10-1": "The venue list also supports Xihushan public fitness square by itself."
+  }
+}
