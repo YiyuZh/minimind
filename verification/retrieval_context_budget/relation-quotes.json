@@ -1,0 +1,474 @@
+{
+  "corpus": "DRCD dev at b944790de5af02c5fbb7cd9cb1473d27d169eebf",
+  "scope": "Secondary coverage of one manually identified, contiguous clause per previously adjudicated question. The clause names the answer and the relation asked for. More distant antecedents or dates are included when needed. Alternatives and independent inferences from other passages are not exhaustively labeled. This annotation was completed before inspecting any new model generations.",
+  "questions": {
+    "6479-1-1": {
+      "quote": {
+        "source_id": "drcd/6479-1",
+        "start": 0,
+        "text": "欽察是古代中亞地區的突厥語民族之一"
+      },
+      "primary": "突厥語民族",
+      "covers": {
+        "leading": true,
+        "query": false
+      }
+    },
+    "6048-20-3": {
+      "quote": {
+        "source_id": "drcd/6048-20",
+        "start": 381,
+        "text": "1870年9月2日，他在色當會戰中被普軍俘虜。兩日後，拿破崙戰敗的消息傳到巴黎，第二帝國覆亡"
+      },
+      "primary": "1870年",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6513-4-3": {
+      "quote": {
+        "source_id": "drcd/6513-4",
+        "start": 261,
+        "text": "《心理學原理》中於1890年出版，其中有許多鋪墊性問題，為後續科學家提供了方向"
+      },
+      "primary": "鋪墊性問題",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3338-1-2": {
+      "quote": {
+        "source_id": "drcd/3338-1",
+        "start": 181,
+        "text": "影射宋仁宗；自古以來，其在包公劇中亦樹立明君之形象"
+      },
+      "primary": "宋仁宗",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6334-7-1": {
+      "quote": {
+        "source_id": "drcd/6334-7",
+        "start": 0,
+        "text": "中華民國採用國父孫中山"
+      },
+      "primary": "孫中山",
+      "covers": {
+        "leading": true,
+        "query": true
+      }
+    },
+    "2527-6-3": {
+      "quote": {
+        "source_id": "drcd/2527-6",
+        "start": 173,
+        "text": "項城到濟南的邊荒國界維持了長達四十三年"
+      },
+      "primary": "四十三年",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3521-5-2": {
+      "quote": {
+        "source_id": "drcd/3521-5",
+        "start": 4,
+        "text": "溫菲爾德·史考特訂定蟒蛇計劃"
+      },
+      "primary": "溫菲爾德·史考特",
+      "covers": {
+        "leading": true,
+        "query": false
+      }
+    },
+    "6247-9-1": {
+      "quote": {
+        "source_id": "drcd/6247-9",
+        "start": 21,
+        "text": "由人民選舉國會下議院議員"
+      },
+      "primary": "人民選舉",
+      "covers": {
+        "leading": true,
+        "query": true
+      }
+    },
+    "2448-4-1": {
+      "quote": {
+        "source_id": "drcd/2448-4",
+        "start": 55,
+        "text": "在蘇聯時期，伊爾庫茨克州有兩條河川做為水力發電的基礎"
+      },
+      "primary": "蘇聯時期",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "3436-1-5": {
+      "quote": {
+        "source_id": "drcd/3436-1",
+        "start": 177,
+        "text": "受英國大學制度影響，多倫多大學"
+      },
+      "primary": "英國",
+      "covers": {
+        "leading": true,
+        "query": true
+      }
+    },
+    "1196-7-2": {
+      "quote": {
+        "source_id": "drcd/1196-7",
+        "start": 96,
+        "text": "又被稱為內蒙古，於天命至康熙初年陸續歸附清朝。乾隆以後定為二十四部，共四十九旗"
+      },
+      "primary": "四十九旗",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "5750-6-2": {
+      "quote": {
+        "source_id": "drcd/5750-6",
+        "start": 67,
+        "text": "1964年，學校進行了學科調整，將原有的12個系簡併為數學系、物理系、近代化學系、近代物理系、近代力學系、無線電電子學系6個系。當年，學校學生總數超過3000人"
+      },
+      "primary": "3000人",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "3579-1-3": {
+      "quote": {
+        "source_id": "drcd/3579-1",
+        "start": 186,
+        "text": "伽利略被譽為現代觀測天文學之父、現代物理學之父、科學之父"
+      },
+      "primary": "伽利略",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6097-10-1": {
+      "quote": {
+        "source_id": "drcd/6097-10",
+        "start": 0,
+        "text": "潮州市現有各類體育場地設施770處，晨練站點200多處。主要場館有潮州體育館"
+      },
+      "primary": "潮州體育館",
+      "covers": {
+        "leading": true,
+        "query": false
+      }
+    },
+    "1174-11-2": {
+      "quote": {
+        "source_id": "drcd/1174-11",
+        "start": 133,
+        "text": "砂石和鐵礦的開採和利用方面，下薩克森邦在德國仍然處於領先地位"
+      },
+      "primary": "下薩克森邦",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3351-1-5": {
+      "quote": {
+        "source_id": "drcd/3351-1",
+        "start": 484,
+        "text": "羅馬人還為瑞士引入地中海沿岸的農作物和亞平寧半島的生活方式，隨之而來的還有基督教"
+      },
+      "primary": "基督教",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6110-5-3": {
+      "quote": {
+        "source_id": "drcd/6110-5",
+        "start": 219,
+        "text": "總部設在匹茲堡，如美國鋼鐵公司、西屋電氣公司"
+      },
+      "primary": "匹茲堡",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6318-1-3": {
+      "quote": {
+        "source_id": "drcd/6318-1",
+        "start": 175,
+        "text": "潛江境內有全國十大油田之一的江漢油田和由16 個國有農場組成的農場群。1994 年被列為省直管市。境內地勢平坦，地面海拔在26米至31米之間，全境都是平原，屬亞熱帶季風性濕潤氣候"
+      },
+      "primary": "亞熱帶季風性濕潤氣候",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "2455-6-1": {
+      "quote": {
+        "source_id": "drcd/2455-6",
+        "start": 44,
+        "text": "中世紀的奧斯陸城市規模達到了頂峰"
+      },
+      "primary": "中世紀",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3206-2-4": {
+      "quote": {
+        "source_id": "drcd/3206-2",
+        "start": 527,
+        "text": "清初將這裡作為自己的起源禁地，禁止漢人入內"
+      },
+      "primary": "漢人",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "6033-29-4": {
+      "quote": {
+        "source_id": "drcd/6033-29",
+        "start": 720,
+        "text": "2009年7月31日，中共中央政治局委員、中共廣東省委書記汪洋"
+      },
+      "primary": "汪洋",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "5722-3-2": {
+      "quote": {
+        "source_id": "drcd/5722-3",
+        "start": 252,
+        "text": "「巨野教案」或「曹州教案」。由於此地的天主教聖言會受德國庇護，因此，在11月6日德國以此衝突為藉口出兵山東"
+      },
+      "primary": "巨野教案",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6516-9-2": {
+      "quote": {
+        "source_id": "drcd/6516-9",
+        "start": 53,
+        "text": "回鶻汗國的回鶻字母"
+      },
+      "primary": "回鶻汗國",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3213-27-5": {
+      "quote": {
+        "source_id": "drcd/3213-27",
+        "start": 0,
+        "text": "1211年，尼西亞帝國擊敗拉丁帝國和突厥人的聯軍"
+      },
+      "primary": "突厥人",
+      "covers": {
+        "leading": true,
+        "query": true
+      }
+    },
+    "4947-2-1": {
+      "quote": {
+        "source_id": "drcd/4947-2",
+        "start": 32,
+        "text": "每隔一個月對患者進行一次血壓計測量，並重複三次"
+      },
+      "primary": "一個月",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3224-3-5": {
+      "quote": {
+        "source_id": "drcd/3224-3",
+        "start": 178,
+        "text": "崇禎十七年三月，闖王李自成攻破北京，崇禎帝自縊於煤山"
+      },
+      "primary": "李自成",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3227-1-5": {
+      "quote": {
+        "source_id": "drcd/3227-1",
+        "start": 485,
+        "text": "孫文就任中華民國臨時大總統後，宣布將黃帝紀元4609年11月13日作為中華民國元年元旦"
+      },
+      "primary": "孫文",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "3210-7-4": {
+      "quote": {
+        "source_id": "drcd/3210-7",
+        "start": 403,
+        "text": "最主要的有兩大系列：基地系列和機器人系列"
+      },
+      "primary": "機器人系列",
+      "covers": {
+        "leading": true,
+        "query": false
+      }
+    },
+    "3290-2-1": {
+      "quote": {
+        "source_id": "drcd/3290-2",
+        "start": 207,
+        "text": "專欄作家西德尼·斯科爾斯基在他的文章中第一次公開使用了奧斯卡這個稱謂"
+      },
+      "primary": "西德尼·斯科爾斯基",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "3324-2-1": {
+      "quote": {
+        "source_id": "drcd/3324-2",
+        "start": 0,
+        "text": "1937年12月，實業部改組為經濟部"
+      },
+      "primary": "1937年12月",
+      "covers": {
+        "leading": true,
+        "query": false
+      }
+    },
+    "6171-50-3": {
+      "quote": {
+        "source_id": "drcd/6171-50",
+        "start": 215,
+        "text": "於1995年創立的臺灣文化基金會"
+      },
+      "primary": "1995年",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "4982-24-3": {
+      "quote": {
+        "source_id": "drcd/4982-24",
+        "start": 390,
+        "text": "法顯著有《佛國記》"
+      },
+      "primary": "法顯",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "4941-33-3": {
+      "quote": {
+        "source_id": "drcd/4941-33",
+        "start": 281,
+        "text": "美國空軍在當天舉行飛行表演"
+      },
+      "primary": "美國空軍",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6478-11-2": {
+      "quote": {
+        "source_id": "drcd/6478-11",
+        "start": 135,
+        "text": "姚萇自立，建國後秦"
+      },
+      "primary": "姚萇",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "2515-4-1": {
+      "quote": {
+        "source_id": "drcd/2515-4",
+        "start": 47,
+        "text": "生產關係的研究對政治經濟學非常重要"
+      },
+      "primary": "生產關係",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "6122-3-3": {
+      "quote": {
+        "source_id": "drcd/6122-3",
+        "start": 326,
+        "text": "1947年1月17日，法國軍艦「東京號」到西沙群島；1月18日，中國駐法國大使錢泰發表聲明：西沙群島屬於中國。1月19日，法國軍艦在西沙群島登陸；外交部長王世杰約見法國駐華大使梅里靄，就法國軍艦「東京號」在西沙群島登陸一事，鄭重表示西沙群島之主權屬於中國。1月21日，國防部長白崇禧"
+      },
+      "primary": "白崇禧",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "2388-12-2": {
+      "quote": {
+        "source_id": "drcd/2388-12",
+        "start": 35,
+        "text": "此設施因非常接近民居而惹來了一些爭議"
+      },
+      "primary": "非常接近民居",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    },
+    "6451-2-2": {
+      "quote": {
+        "source_id": "drcd/6451-2",
+        "start": 0,
+        "text": "2003年，梅艷芳因子宮頸癌併發肺衰竭病逝，終年40歲。離世前對事業上的輝煌與感情生活上跌跌撞撞時有所憾。同年香港演藝巨星張國榮和名填詞人林振強也遺憾辭世，無數人哀痛「一個時代的終結」"
+      },
+      "primary": "2003年",
+      "covers": {
+        "leading": false,
+        "query": false
+      }
+    },
+    "6013-2-3": {
+      "quote": {
+        "source_id": "drcd/6013-2",
+        "start": 320,
+        "text": "稱作多利的羊成為了全球焦點，甚至被《科學美國人》雜誌稱作「可能是全世界最出名的羊」"
+      },
+      "primary": "多利",
+      "covers": {
+        "leading": false,
+        "query": true
+      }
+    }
+  }
+}
