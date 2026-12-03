@@ -1,0 +1,126 @@
+{
+  "generator": "a1490d06e007f4c865e00b297bf8a1351b0ebae6edecaf6bdfccb430ace1b4de",
+  "baseline_plan": "45fdc309506085ade221b01c94b96bc3a6b78e553a6f21cae98f84d1d15a1581",
+  "old_generator": "a6a782e185cada1e554a1af200120b0a2fbfa6ccf3becafb7da3f05ed32de92d",
+  "fit": {
+    "epochs": 3,
+    "updates": 360,
+    "batch_size": 8,
+    "length": 256,
+    "lr": 0.00012,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5,
+    "aux_mix": 0.25
+  },
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "sites": [
+    "澄渡",
+    "霁埭",
+    "菱埠",
+    "迭汀",
+    "椿塘",
+    "砾园"
+  ],
+  "bands": [
+    "ABCDE",
+    "FGHIJ",
+    "KLMNO",
+    "PQRST"
+  ],
+  "train": [
+    {
+      "rows": 960,
+      "sha256": "1a6896ee13957fbd6cfa0568d99753029906301bff3185569f71459da7883041",
+      "source_targets": {
+        "A": 37,
+        "B": 23,
+        "C": 30,
+        "D": 28,
+        "E": 26,
+        "F": 40,
+        "G": 26,
+        "H": 23,
+        "I": 27,
+        "J": 28,
+        "K": 25,
+        "L": 29,
+        "M": 31,
+        "N": 31,
+        "O": 28,
+        "P": 23,
+        "Q": 25,
+        "R": 38,
+        "S": 33,
+        "T": 25
+      }
+    },
+    {
+      "rows": 960,
+      "sha256": "31e33ac66d8d94a55c4d8f9f092b282775ab2d6f7ef6f92274318eeec21c7c8a",
+      "source_targets": {
+        "A": 25,
+        "B": 23,
+        "C": 25,
+        "D": 38,
+        "E": 33,
+        "F": 26,
+        "G": 37,
+        "H": 23,
+        "I": 30,
+        "J": 28,
+        "K": 28,
+        "L": 40,
+        "M": 26,
+        "N": 23,
+        "O": 27,
+        "P": 28,
+        "Q": 25,
+        "R": 29,
+        "S": 31,
+        "T": 31
+      }
+    },
+    {
+      "rows": 960,
+      "sha256": "67090e4c888e8a3fe5fad35a646989015e4ac7fd87bb5b7d76bde8dffe26ed66",
+      "source_targets": {
+        "A": 31,
+        "B": 28,
+        "C": 25,
+        "D": 29,
+        "E": 31,
+        "F": 33,
+        "G": 25,
+        "H": 23,
+        "I": 25,
+        "J": 38,
+        "K": 28,
+        "L": 26,
+        "M": 37,
+        "N": 23,
+        "O": 30,
+        "P": 27,
+        "Q": 28,
+        "R": 40,
+        "S": 26,
+        "T": 23
+      }
+    }
+  ],
+  "files": {
+    "held-standard.jsonl": "95d9b35ccfe4049e6feeab8de5e7f7317bce436a8605bd4404f820d7da6f557f",
+    "held-expanded.jsonl": "a99d485eaa7364f7bf39d921771c66903b669052769ad7cb8b8776e8f3897877",
+    "held-novel.jsonl": "092fe0bf02ff2690793993da77132219f7f68f2b1fa908be9fe39b5ef726c79f",
+    "cli-novel.jsonl": "faef847e849b8c872dd2cd0b6a78875db02828182da8c558d0ef73d698f120d4",
+    "held-opaque.jsonl": "90f390577e9881a9fa9c66f727ec974ae1c9b00c97725f56700fefcc691da62d",
+    "cli-opaque.jsonl": "64024f919e2afd94b0fef72a83e7b19e0e952bf7cafd5c6e7cf000747d04ad49"
+  },
+  "design": "Matched dense CE and same-teacher KD at seeds 42, 73 and 107. Retain the 24 training stems, target/refusal balance, 360 native updates, optimizer, block order, empty-thought choices and known trained teacher. Only the source labels change, from A-E to four disjoint alphabets ending at T. Check each native input length, the loss mask and every replaced input/target position against the original. Replay the original KD-73 tensors and trace.",
+  "test": "Six new stems, 48 complete/insufficient single-record pairs, 60 two-record pairs and 12 three-record pairs. Use all 240 rows on native U-Y for all 12 original and new students. All 12 also see the 96 one-record rows with A-E and F-J. On the six KD students, compare the 240 rows with opaque database keys to the same records with local A, B, ... labels determined by original rank. Local prompts must be identical under every external naming scheme. Keep labels stable under reverse and withdrawal, and decode only labels on the currently visible documents.",
+  "primary": "Register separately for CE and KD: on raw U-Y, require expanded training to improve grounded-answer-plus-empty-refusal in at least two paired seeds by >=8/48, no negative change, and <=4 fewer correct missing-row empty refusals in each seed. Apply the same rule to raw opaque keys vs prompt-local aliases on the three original KD checkpoints. Values and sources both count. Report all seeds even when the rule fails.",
+  "secondary": "Report raw value accuracy, unknown citations, correct empty refusals, identical-record query switches, multi-record exact value and selected sources under both orders, codebook transfer F-J, and the first source token probabilities conditional on the correct JSON opening. Keep one-record decoding scalar for every primary case. Multi-record choice requires actual generated sources. Separately measure the source baseline obtained by naming the first displayed document with the model's value. Local labels change presentation; they do not update weights or retrieve documents."
+}
