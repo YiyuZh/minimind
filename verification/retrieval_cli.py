@@ -245,6 +245,28 @@ def main():
         result["offset_citations"][name] = {"complete": data["summary"]["retrieval"]["complete_cases"],
                                             "unanswerable": data["summary"]["unanswerable"]["cases"],
                                             "pairs": data["summary"]["sufficiency_pairs"]["eligible_pairs"]}
+    training = work / "sft-grounded.jsonl"
+    exporter = tree / "scripts/prepare_retrieval_sft.py"
+    command = [sys.executable, str(exporter), str(compiled), str(training), "--order", "both",
+               "--missing", "abstain", "--max-seq-len", "340"]
+    created = subprocess.run(command, cwd=tree, capture_output=True, text=True, check=True)
+    counts = json.loads(created.stdout.strip().splitlines()[-1])
+    assert counts == {"written": 3, "answered": 1, "abstained": 2, "skipped": 0}
+    target_rows = [json.loads(line)["conversations"][-1]["content"] for line in training.read_bytes().splitlines()]
+    assert [json.loads(t) for t in target_rows] == [
+        {"sources": ["A"], "answer": "4"}, {"sources": [], "answer": "资料不足"}, {"sources": [], "answer": "资料不足"}]
+    from dataset.lm_dataset import SFTDataset
+    ds = SFTDataset(str(training), tok, max_length=340)
+    active = []
+    for i, target in enumerate(target_rows):
+        _, labels = ds[i]
+        tokens = labels[labels != -100].tolist()
+        assert target in tok.decode(tokens) and tokens[-len(ds.eos_id):] == ds.eos_id
+        active.append(len(tokens))
+    before = training.read_bytes()
+    too_short = subprocess.run([*command[:-1], "2"], cwd=tree, capture_output=True, text=True)
+    assert too_short.returncode and "training tokens, exceeding 2" in too_short.stderr and training.read_bytes() == before
+    result["sft_export"] = {"counts": counts, "active_target_tokens": active, "overlength_preserved": True}
     print(json.dumps(result))
 
 
