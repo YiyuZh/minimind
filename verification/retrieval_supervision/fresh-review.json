@@ -1,0 +1,223 @@
+{
+  "registered_rank_targets": {
+    "1": 16,
+    "2": 5,
+    "3": 3
+  },
+  "actual": {
+    "1": 16,
+    "2": 8,
+    "3": 0
+  },
+  "rank_3": "No eligible candidate remained after the frozen exclusions, source-position, budget and negative-answer checks.",
+  "source": "e236df03861ba241bd7b29628cd48b3b8e339c60137e041a4358b5320ed61928",
+  "admitted": {
+    "6520-2-3": {
+      "article": "6520",
+      "rank": 2,
+      "candidate_number": 1,
+      "source": "drcd/6520-2@229-274",
+      "supporting_quote": "美國高音質獨立廠牌Chesky",
+      "source_character_start": 254
+    },
+    "3341-8-5": {
+      "article": "3341",
+      "rank": 2,
+      "candidate_number": 4,
+      "source": "drcd/3341-8@479-511",
+      "supporting_quote": "同意蘇聯出兵擊敗日本後，三個月內撤完",
+      "source_character_start": 491
+    },
+    "5724-12-1": {
+      "article": "5724",
+      "rank": 2,
+      "candidate_number": 5,
+      "source": "drcd/5724-12@0-53",
+      "supporting_quote": "金正恩是金正日和第四任夫人高容姬所生的第二個兒子",
+      "source_character_start": 0
+    },
+    "3562-3-3": {
+      "article": "3562",
+      "rank": 2,
+      "candidate_number": 7,
+      "source": "drcd/3562-3@461-502",
+      "supporting_quote": "1941年9月，張季鸞去世",
+      "source_character_start": 486
+    },
+    "1193-16-3": {
+      "article": "1193",
+      "rank": 2,
+      "candidate_number": 11,
+      "source": "drcd/1193-16@107-151",
+      "supporting_quote": "工業原料主要依靠進口，自給率僅為10%",
+      "source_character_start": 110
+    },
+    "1147-5-2": {
+      "article": "1147",
+      "rank": 2,
+      "candidate_number": 12,
+      "source": "drcd/1147-5@31-74",
+      "supporting_quote": "瓊斯發現印歐語系，也要歸功於對梵語的研究",
+      "source_character_start": 32
+    },
+    "1194-2-1": {
+      "article": "1194",
+      "rank": 2,
+      "candidate_number": 13,
+      "source": "drcd/1194-2@0-48",
+      "supporting_quote": "多倫多證券交易所是世界第七大交易所",
+      "source_character_start": 0
+    },
+    "4997-1-1": {
+      "article": "4997",
+      "rank": 2,
+      "candidate_number": 17,
+      "source": "drcd/4997-1@0-47",
+      "supporting_quote": "南斯拉夫王國是一個位於巴爾幹半島的君主制國家",
+      "source_character_start": 0
+    },
+    "6159-9-2": {
+      "article": "6159",
+      "rank": 1,
+      "candidate_number": 1,
+      "source": "drcd/6159-9@150-190",
+      "supporting_quote": "岳飛被南宋皇帝趙構十二道金牌招回，又被以「莫須有」的罪名處死",
+      "source_character_start": 158
+    },
+    "4949-1-3": {
+      "article": "4949",
+      "rank": 1,
+      "candidate_number": 2,
+      "source": "drcd/4949-1@247-302",
+      "supporting_quote": "直到2008年6月6日，日本才首次承認阿伊努人為原住民",
+      "source_character_start": 262
+    },
+    "5597-14-3": {
+      "article": "5597",
+      "rank": 1,
+      "candidate_number": 3,
+      "source": "drcd/5597-14@279-322",
+      "supporting_quote": "在1998-99賽季和1999-00賽季，阿森納於舊溫布利球場比賽",
+      "source_character_start": 284
+    },
+    "6135-1-1": {
+      "article": "6135",
+      "rank": 1,
+      "candidate_number": 4,
+      "source": "drcd/6135-1@0-43",
+      "supporting_quote": "是明清兩朝帝王祭天、祈穀和祈雨的場所",
+      "source_character_start": 13
+    },
+    "3417-2-2": {
+      "article": "3417",
+      "rank": 1,
+      "candidate_number": 5,
+      "source": "drcd/3417-2@30-72",
+      "supporting_quote": "光線會在兩種不同介質的界面改變傳播方向",
+      "source_character_start": 36
+    },
+    "5723-1-1": {
+      "article": "5723",
+      "rank": 1,
+      "candidate_number": 6,
+      "source": "drcd/5723-1@18-57",
+      "supporting_quote": "當一個物種的個體少於30隻時",
+      "source_character_start": 18
+    },
+    "3447-2-1": {
+      "article": "3447",
+      "rank": 1,
+      "candidate_number": 7,
+      "source": "drcd/3447-2@31-65",
+      "supporting_quote": "戰國時燕昭王擊東胡，闢地千里，遼寧地區始歸華夏",
+      "source_character_start": 40
+    },
+    "5689-3-1": {
+      "article": "5689",
+      "rank": 1,
+      "candidate_number": 8,
+      "source": "drcd/5689-3@0-51",
+      "supporting_quote": "1923年，9月1日，關東地震，植物系及植物園受到地震損害",
+      "source_character_start": 0
+    },
+    "3299-3-2": {
+      "article": "3299",
+      "rank": 1,
+      "candidate_number": 9,
+      "source": "drcd/3299-3@142-180",
+      "supporting_quote": "在蒙古境內戈壁沙漠深處，發現一段保存相對完好的長城遺址",
+      "source_character_start": 153
+    },
+    "2501-1-1": {
+      "article": "2501",
+      "rank": 1,
+      "candidate_number": 13,
+      "source": "drcd/2501-1@0-40",
+      "supporting_quote": "麥金塔電腦，是個人電腦系列產品，由蘋果公司設計、開發和銷售",
+      "source_character_start": 0
+    },
+    "6175-6-1": {
+      "article": "6175",
+      "rank": 1,
+      "candidate_number": 14,
+      "source": "drcd/6175-6@29-73",
+      "supporting_quote": "鴿子和烏鴉就在全世界很多城市的市區過度繁殖，成為困擾各大都市的一個公共衛生問題",
+      "source_character_start": 29
+    },
+    "6429-1-1": {
+      "article": "6429",
+      "rank": 1,
+      "candidate_number": 15,
+      "source": "drcd/6429-1@0-36",
+      "supporting_quote": "畸形龍屬意為「怪異的蜥蜴」，是種巨型草食性恐龍",
+      "source_character_start": 0
+    },
+    "2487-4-2": {
+      "article": "2487",
+      "rank": 1,
+      "candidate_number": 16,
+      "source": "drcd/2487-4@85-129",
+      "supporting_quote": "到了1000年，卡臣王朝宣布成立阿爾扎赫王國，並由約翰西尼切里布擔任首任統治者",
+      "source_character_start": 88
+    },
+    "2478-2-4": {
+      "article": "2478",
+      "rank": 1,
+      "candidate_number": 18,
+      "source": "drcd/2478-2@227-275",
+      "supporting_quote": "1958年，巴西於瑞典得到了歷史上第一個的冠軍",
+      "source_character_start": 230
+    },
+    "2454-1-3": {
+      "article": "2454",
+      "rank": 1,
+      "candidate_number": 19,
+      "source": "drcd/2454-1@188-232",
+      "supporting_quote": "峨眉山位於市境西北。樂山",
+      "source_character_start": 220
+    },
+    "6491-5-2": {
+      "article": "6491",
+      "rank": 1,
+      "candidate_number": 20,
+      "source": "drcd/6491-5@106-156",
+      "supporting_quote": "世界第一部自然保護法，1869年的《海鳥保護法》通過",
+      "source_character_start": 111
+    }
+  },
+  "excluded_in_order": {
+    "2.2": "The chair is named but the relevant year is missing.",
+    "2.3": "The alternate identifies the mountain's city and its historical region; province is indirectly recoverable.",
+    "2.6": "The positive has the chemical form but omits the element being described.",
+    "2.8": "An earlier selected question uses the same article.",
+    "2.9": "The alternate repeats the event and the nearly complete name.",
+    "2.10": "The two Pacers records conflict without a season in the question.",
+    "2.14": "Impact on the named industry is explicit; receiving a benefit is not established.",
+    "2.15": "The excerpt associates a named item with a country but does not specify its manufacture.",
+    "2.16": "The university name follows a second ranking; the first sentence loses its subject.",
+    "1.10": "Age of the institution need not be the construction date.",
+    "1.11": "The positive omits which campaign ended.",
+    "1.12": "An earlier selected question uses the same article.",
+    "1.17": "An earlier selected question uses the same article."
+  }
+}
