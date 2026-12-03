@@ -156,7 +156,7 @@ def main(trainfile, devfile, output):
               train_articles_total=len(tr),train_articles_after_dev_exclusion=len(disjoint),train=tm,held=dm,
               external_full_ids=sorted(sample|checked),previous_sample_ids=sorted(sample),reviewed_ids=sorted(checked),window_characters=CAP,
               files={n:sha(output/n) for n in ("train.jsonl","held.jsonl","full.jsonl")},
-              fit=dict(epochs=2,updates=192,batch_size=4,length=768,lr=.00012,warmup_ratio=.05,temperature=1.5),
+              fit=dict(epochs=2,updates=192,batch_size=4,length=904,lr=.00012,warmup_ratio=.05,temperature=1.5),
               seeds=SEEDS,teacher_seed=42,
               design="Train one real-passage CE MoE teacher. Compare dense CE, KD from the released MoE, and KD from the adapted teacher with identical student starts, questions, chat tokens, targets, batches, seeds and update budgets. Each question contributes one real ranked top-three positive and its three highest other paragraphs. Missing examples have no accepted answer string in any of the three full paragraphs. The 160-character excerpts maximize query-term IDF overlap before inspecting answers. Select a positive only when its primary answer is still present. Training articles, paragraphs and questions are disjoint from dev.",
               primary="On 48 held questions require the exact value with its own sources in both document orders, and empty-source refusal on the matched missing case in both orders. For adapted KD against official KD, and separately against CE, require at least four more complete pairs in two of three seeds, no negative change, and at most four fewer correct positive cases or empty refusals in any seed.",

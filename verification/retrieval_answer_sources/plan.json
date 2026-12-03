@@ -2,7 +2,7 @@
   "source": "DRCKnowledgeTeam/DRCD@b944790de5af02c5fbb7cd9cb1473d27d169eebf",
   "train_sha256": "5e6268091ab98f0bb858f03c77fba85e23b31e49a91638e4f22d0d8ec703f79a",
   "dev_sha256": "e236df03861ba241bd7b29628cd48b3b8e339c60137e041a4358b5320ed61928",
-  "generator_sha256": "0bd9870d9368571e7f10483110e655a494053cead05be42bbdbffbd8cb9af482",
+  "generator_sha256": "eb1729449f963ba012726f8fc334fc39e8b3cfbb5175532273a7f4e8a4d55046",
   "ranker_sha256": "1892d3089b44c964bdbe1f952ac6df6a1fc94383d0479748225b582a1c3d9e42",
   "review_sha256": "affdbf7c6986f16935f48d6b1e7fa7c783dea3993f73513664b5936b4e3d4344",
   "train_articles_total": 1960,
@@ -1299,7 +1299,7 @@
     "epochs": 2,
     "updates": 192,
     "batch_size": 4,
-    "length": 768,
+    "length": 904,
     "lr": 0.00012,
     "warmup_ratio": 0.05,
     "temperature": 1.5
