@@ -1,0 +1,14 @@
+{
+  "rows": 1728,
+  "conditions": 576,
+  "max_tokens": 328,
+  "choice_token_ids": [
+    [
+      68,
+      69,
+      70
+    ]
+  ],
+  "min_answer_tokens": 2,
+  "max_answer_tokens": 18
+}

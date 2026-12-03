@@ -1,0 +1,83 @@
+{
+  "training_sha256": "29f20477dfc431595bdc660b74f254474713c33784299f1557f2dbd33f3d88ba",
+  "script": "e4ba17964133022663636124cc24f9d2dd5222f2c8618d55cfabd578c2e70bea",
+  "definitions": "Count active native labels across the actual two-epoch seed-specific batches. A token which overlaps serialized answer content is counted as answer. A remaining token touching the source list is counted as source_list (including empty brackets). Other includes JSON fields, turn markers and thinking tokens. Coverage refers to the primary DRCD occurrence in the named displayed excerpt.",
+  "by_window": {
+    "leading": {
+      "42": {
+        "effective_labels": 18410,
+        "alternate_refusal_other": 6174,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_covered_other": 1824,
+        "positive_covered_source_list": 560,
+        "positive_covered_answer": 764,
+        "positive_cropped_other": 4344,
+        "positive_cropped_source_list": 1360,
+        "positive_cropped_answer": 1848
+      },
+      "73": {
+        "effective_labels": 18518,
+        "positive_cropped_other": 4398,
+        "positive_cropped_source_list": 1360,
+        "positive_cropped_answer": 1848,
+        "alternate_refusal_other": 6240,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_covered_other": 1812,
+        "positive_covered_source_list": 560,
+        "positive_covered_answer": 764
+      },
+      "107": {
+        "effective_labels": 18536,
+        "positive_cropped_other": 4404,
+        "positive_cropped_source_list": 1360,
+        "positive_cropped_answer": 1848,
+        "alternate_refusal_other": 6228,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_covered_other": 1836,
+        "positive_covered_source_list": 560,
+        "positive_covered_answer": 764
+      }
+    },
+    "query": {
+      "42": {
+        "effective_labels": 18410,
+        "alternate_refusal_other": 6174,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_covered_other": 4284,
+        "positive_covered_source_list": 1340,
+        "positive_covered_answer": 1636,
+        "positive_cropped_other": 1884,
+        "positive_cropped_source_list": 580,
+        "positive_cropped_answer": 976
+      },
+      "73": {
+        "effective_labels": 18518,
+        "positive_covered_other": 4314,
+        "positive_covered_source_list": 1340,
+        "positive_covered_answer": 1636,
+        "alternate_refusal_other": 6240,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_cropped_other": 1896,
+        "positive_cropped_source_list": 580,
+        "positive_cropped_answer": 976
+      },
+      "107": {
+        "effective_labels": 18536,
+        "positive_covered_other": 4332,
+        "positive_covered_source_list": 1340,
+        "positive_covered_answer": 1636,
+        "alternate_refusal_other": 6228,
+        "alternate_refusal_source_list": 768,
+        "alternate_refusal_answer": 768,
+        "positive_cropped_other": 1908,
+        "positive_cropped_source_list": 580,
+        "positive_cropped_answer": 976
+      }
+    }
+  }
+}
