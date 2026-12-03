@@ -1,0 +1,977 @@
+{
+  "models": {
+    "document-ce-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "reviewed-ce-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-ce-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 18,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 47,
+        "cited_positive": 48,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 47
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 15,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 38,
+        "cited_positive": 39,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 38
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 16,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 24,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 24
+      }
+    },
+    "document-kd_official-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 15,
+        "right_answer": 0,
+        "valid_positive": 46,
+        "valid_negative": 47,
+        "cited_positive": 46,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 47
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 12,
+        "right_answer": 0,
+        "valid_positive": 37,
+        "valid_negative": 38,
+        "cited_positive": 37,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 38
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 15,
+        "right_answer": 0,
+        "valid_positive": 23,
+        "valid_negative": 24,
+        "cited_positive": 23,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 24
+      }
+    },
+    "reviewed-kd_official-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 2,
+        "refused_positive": 1,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 46,
+        "valid_negative": 47,
+        "cited_positive": 0,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 2,
+        "refused_positive": 1,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 38,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 3,
+        "refused_positive": 2,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 21,
+        "valid_negative": 23,
+        "cited_positive": 0,
+        "unwarranted_refusal": 2,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-kd_official-42": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 1,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 15,
+        "right_answer": 1,
+        "valid_positive": 41,
+        "valid_negative": 36,
+        "cited_positive": 41,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 36
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 1,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 12,
+        "right_answer": 1,
+        "valid_positive": 34,
+        "valid_negative": 28,
+        "cited_positive": 34,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 28
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 13,
+        "right_answer": 0,
+        "valid_positive": 20,
+        "valid_negative": 20,
+        "cited_positive": 20,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 20
+      }
+    },
+    "document-ce-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 18,
+        "refused_positive": 19,
+        "right_source": 3,
+        "right_answer": 0,
+        "valid_positive": 46,
+        "valid_negative": 47,
+        "cited_positive": 12,
+        "unwarranted_refusal": 11,
+        "wrong_nonempty_missing": 9
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 13,
+        "refused_positive": 15,
+        "right_source": 2,
+        "right_answer": 0,
+        "valid_positive": 37,
+        "valid_negative": 38,
+        "cited_positive": 11,
+        "unwarranted_refusal": 10,
+        "wrong_nonempty_missing": 8
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 5,
+        "refused_positive": 4,
+        "right_source": 5,
+        "right_answer": 0,
+        "valid_positive": 23,
+        "valid_negative": 24,
+        "cited_positive": 9,
+        "unwarranted_refusal": 4,
+        "wrong_nonempty_missing": 13
+      }
+    },
+    "reviewed-ce-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-ce-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "document-kd_official-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 1,
+        "refused_missing": 0,
+        "refused_positive": 1,
+        "right_source": 16,
+        "right_answer": 1,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 46,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 46
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 1,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 14,
+        "right_answer": 1,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 38,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 38
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 15,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 23,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 23
+      }
+    },
+    "reviewed-kd_official-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 37,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 23,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 32,
+        "refused_positive": 30,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 20,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 18,
+        "refused_positive": 19,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 19,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-kd_official-73": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 0,
+        "right_answer": 1,
+        "valid_positive": 47,
+        "valid_negative": 48,
+        "cited_positive": 47,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 48
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 0,
+        "right_answer": 1,
+        "valid_positive": 38,
+        "valid_negative": 39,
+        "cited_positive": 38,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 39
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 23,
+        "cited_positive": 24,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 23
+      }
+    },
+    "document-ce-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 2,
+        "refused_positive": 1,
+        "right_source": 8,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 47,
+        "cited_positive": 46,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 44
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 2,
+        "refused_positive": 1,
+        "right_source": 7,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 38,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 36
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 1,
+        "refused_positive": 1,
+        "right_source": 9,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 23,
+        "cited_positive": 23,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 21
+      }
+    },
+    "reviewed-ce-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-ce-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "document-kd_official-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 11,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 48,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 48
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 9,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 39,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 39
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 1,
+        "refused_missing": 0,
+        "refused_positive": 0,
+        "right_source": 14,
+        "right_answer": 2,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 24,
+        "unwarranted_refusal": 0,
+        "wrong_nonempty_missing": 24
+      }
+    },
+    "reviewed-kd_official-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 48,
+        "refused_positive": 48,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 48,
+        "valid_negative": 48,
+        "cited_positive": 0,
+        "unwarranted_refusal": 31,
+        "wrong_nonempty_missing": 0
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 39,
+        "refused_positive": 39,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 39,
+        "cited_positive": 0,
+        "unwarranted_refusal": 26,
+        "wrong_nonempty_missing": 0
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 24,
+        "refused_positive": 24,
+        "right_source": 0,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 0,
+        "unwarranted_refusal": 24,
+        "wrong_nonempty_missing": 0
+      }
+    },
+    "shuffled-kd_official-107": {
+      "old48": {
+        "questions": 48,
+        "positive_visible": 31,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 1,
+        "refused_positive": 1,
+        "right_source": 3,
+        "right_answer": 0,
+        "valid_positive": 47,
+        "valid_negative": 45,
+        "cited_positive": 10,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 9
+      },
+      "old39": {
+        "questions": 39,
+        "positive_visible": 26,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 1,
+        "refused_positive": 1,
+        "right_source": 2,
+        "right_answer": 0,
+        "valid_positive": 39,
+        "valid_negative": 37,
+        "cited_positive": 9,
+        "unwarranted_refusal": 1,
+        "wrong_nonempty_missing": 8
+      },
+      "fresh24": {
+        "questions": 24,
+        "positive_visible": 24,
+        "complete": 0,
+        "grounded": 0,
+        "refused_missing": 1,
+        "refused_positive": 2,
+        "right_source": 7,
+        "right_answer": 0,
+        "valid_positive": 24,
+        "valid_negative": 24,
+        "cited_positive": 8,
+        "unwarranted_refusal": 2,
+        "wrong_nonempty_missing": 7
+      }
+    }
+  },
+  "gates": {
+    "ce": {
+      "passed": false,
+      "changes": [
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 0,
+            "old_grounded": 0
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 24,
+            "old_grounded": 0
+          }
+        },
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 19,
+            "old_grounded": 0
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 0,
+            "old_grounded": 0
+          }
+        },
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 23,
+            "old_grounded": 0
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 0,
+            "old_grounded": 0
+          }
+        }
+      ]
+    },
+    "kd_official": {
+      "passed": false,
+      "changes": [
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 3,
+            "old_grounded": 0
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 3,
+            "old_grounded": -1
+          }
+        },
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 18,
+            "old_grounded": -1
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 18,
+            "old_grounded": 0
+          }
+        },
+        {
+          "document": {
+            "fresh_complete": 0,
+            "fresh_grounded": -1,
+            "fresh_refusal": 24,
+            "old_grounded": 0
+          },
+          "shuffled": {
+            "fresh_complete": 0,
+            "fresh_grounded": 0,
+            "fresh_refusal": 23,
+            "old_grounded": 0
+          }
+        }
+      ]
+    }
+  },
+  "new_calls": 4836,
+  "reused_rows": 576,
+  "distinct_case_orders": 432,
+  "fresh_overlap": {
+    "all_training_passages": {
+      "question": [],
+      "accepted_answer": [
+        "fresh/6491-5-2-yes"
+      ],
+      "gold_article": [],
+      "gold_paragraph": [],
+      "gold_excerpt": []
+    },
+    "old_evaluation_passages": {
+      "question": [],
+      "accepted_answer": [],
+      "gold_article": [
+        "fresh/3341-8-5-yes",
+        "fresh/1193-16-3-yes",
+        "fresh/1194-2-1-yes",
+        "fresh/3447-2-1-yes",
+        "fresh/3299-3-2-yes"
+      ],
+      "gold_paragraph": [
+        "fresh/1194-2-1-yes",
+        "fresh/3447-2-1-yes",
+        "fresh/3299-3-2-yes"
+      ],
+      "gold_excerpt": []
+    }
+  }
+}

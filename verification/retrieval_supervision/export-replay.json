@@ -1,0 +1,90 @@
+{
+  "skip": {
+    "cases": {
+      "written": 268,
+      "answered": 134,
+      "abstained": 0,
+      "skipped": 250
+    },
+    "turns": {
+      "correct_cited_answer": 268,
+      "empty_refusal": 0,
+      "reviewed_none": 0,
+      "reviewed_keep": 0,
+      "reviewed_defer": 0
+    },
+    "export_sha256": "27da4f870536dad778a894b46aa6f649fc966934a2c57ef9c12f1cacec80dacc"
+  },
+  "abstain": {
+    "cases": {
+      "written": 768,
+      "answered": 134,
+      "abstained": 250,
+      "skipped": 0
+    },
+    "turns": {
+      "correct_cited_answer": 268,
+      "empty_refusal": 500,
+      "reviewed_none": 74,
+      "reviewed_keep": 10,
+      "reviewed_defer": 32
+    },
+    "export_sha256": "66afac126f1650f43478b7ce00b5fed469534a8e4d619c4b15dc0f51ae572226"
+  },
+  "fitted_layouts": {
+    "document-ranked": {
+      "counts": {
+        "written": 384,
+        "answered": 192,
+        "abstained": 192,
+        "skipped": 0
+      },
+      "sha256": "8e45f3a65e672464c4735661198c1e667704c254cb6b18b4ed517d3147b7cf37"
+    },
+    "document-reversed": {
+      "counts": {
+        "written": 384,
+        "answered": 192,
+        "abstained": 192,
+        "skipped": 0
+      },
+      "sha256": "c7c727e2e7ec33547ae276b29c4fed59d5cdf341a3bb48bb6ffecac1016d24e7"
+    },
+    "reviewed-ranked": {
+      "counts": {
+        "written": 384,
+        "answered": 155,
+        "abstained": 229,
+        "skipped": 0
+      },
+      "sha256": "62a7c6487632d447d21115d03a2a4fb850f8a539cf2b932d17085dab1382987c"
+    },
+    "reviewed-reversed": {
+      "counts": {
+        "written": 384,
+        "answered": 155,
+        "abstained": 229,
+        "skipped": 0
+      },
+      "sha256": "b31537580ad6e21ec429c649376d8eedd140876961896ff15e01b2baa8116808"
+    },
+    "shuffled-ranked": {
+      "counts": {
+        "written": 384,
+        "answered": 155,
+        "abstained": 229,
+        "skipped": 0
+      },
+      "sha256": "067fcb4168ec4272312f597dd0231952c607a0462cdf07c853a6a9cb68ad30b9"
+    },
+    "shuffled-reversed": {
+      "counts": {
+        "written": 384,
+        "answered": 155,
+        "abstained": 229,
+        "skipped": 0
+      },
+      "sha256": "32d9ec159a9a3e2d225224077cd41991521e339d2ccb78eb352db88a99a4986f"
+    }
+  }
+}

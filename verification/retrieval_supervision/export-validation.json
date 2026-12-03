@@ -1,0 +1,87 @@
+{
+  "product_head": "a6a37dc6cf4dd45ea2a672c2f82397d10e77c2f2",
+  "fitted_exporter_sha256": "1da579d5a91fa7a1d7f60c69b04fc663406d7884b677ec1ab0b7a7f8b367e217",
+  "shipped_exporter_git_sha256": "472e2b63034988ca0fefc9ed35f6e868a4758ce02a6748b1547f5c402dc6216e",
+  "windows": {
+    "suite": 39,
+    "validated_exports": {
+      "document-ranked": {
+        "counts": {
+          "written": 384,
+          "answered": 192,
+          "abstained": 192,
+          "skipped": 0
+        },
+        "sha256": "8e45f3a65e672464c4735661198c1e667704c254cb6b18b4ed517d3147b7cf37"
+      },
+      "document-reversed": {
+        "counts": {
+          "written": 384,
+          "answered": 192,
+          "abstained": 192,
+          "skipped": 0
+        },
+        "sha256": "c7c727e2e7ec33547ae276b29c4fed59d5cdf341a3bb48bb6ffecac1016d24e7"
+      },
+      "reviewed-ranked": {
+        "counts": {
+          "written": 384,
+          "answered": 155,
+          "abstained": 229,
+          "skipped": 0
+        },
+        "sha256": "62a7c6487632d447d21115d03a2a4fb850f8a539cf2b932d17085dab1382987c"
+      },
+      "reviewed-reversed": {
+        "counts": {
+          "written": 384,
+          "answered": 155,
+          "abstained": 229,
+          "skipped": 0
+        },
+        "sha256": "b31537580ad6e21ec429c649376d8eedd140876961896ff15e01b2baa8116808"
+      },
+      "shuffled-ranked": {
+        "counts": {
+          "written": 384,
+          "answered": 155,
+          "abstained": 229,
+          "skipped": 0
+        },
+        "sha256": "067fcb4168ec4272312f597dd0231952c607a0462cdf07c853a6a9cb68ad30b9"
+      },
+      "shuffled-reversed": {
+        "counts": {
+          "written": 384,
+          "answered": 155,
+          "abstained": 229,
+          "skipped": 0
+        },
+        "sha256": "32d9ec159a9a3e2d225224077cd41991521e339d2ccb78eb352db88a99a4986f"
+      }
+    },
+    "long_example": "ValueError: case 5360-2-3-yes needs 809 training tokens, exceeding 340",
+    "old_output_preserved": true,
+    "exporter_sha256": "fb6c4d0e7993094666fab5e1359ae05b087e5cb6d285fb19a317032e70e3d18c"
+  },
+  "ubuntu": {
+    "suite": 39,
+    "combined_suite": 97,
+    "head": "d483e990aacd24933ced8cfb4e5b6e6bcf3907de",
+    "run": "https://github.com/YiyuZh/minimind/actions/runs/47081076182",
+    "native_sft": {
+      "counts": {
+        "written": 3,
+        "answered": 1,
+        "abstained": 2,
+        "skipped": 0
+      },
+      "active_target_tokens": [
+        21,
+        19,
+        19
+      ],
+      "overlength_preserved": true
+    }
+  }
+}
