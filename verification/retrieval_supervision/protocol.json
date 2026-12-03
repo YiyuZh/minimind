@@ -1,0 +1,36 @@
+{
+  "previous": "f171cd1963e2cc98f2acadaf7e1f6ed44abf0eee",
+  "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "evaluator": "c98a272779492a0f534093df92bfbafb2cc8ea16",
+  "fit": {
+    "length": 340,
+    "epochs": 2,
+    "lr": 0.00012,
+    "batch_size": 4,
+    "updates": 192,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5
+  },
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "arms": [
+    "ce",
+    "kd_official"
+  ],
+  "methods": [
+    "document",
+    "reviewed",
+    "shuffled"
+  ],
+  "selection": "Freeze all 58 query-window positive rows missing every original answer location. Keep the previous target for 16 unresolved fragments and 5 with sufficient alternative wording. Change only the 37 adjudicated insufficient positives to empty-source refusals. Negative rows and all displays are identical in all arms.",
+  "placebo": "Use the same number of new refusals as reviewed within each original gold-source rank and native assistant-target length. Choose rows by SHA256('drcd-label-shuffle-v1/'+id) among all positive cases in that stratum, independently of grounding. Report overlap and actual label exposures. Identical numeric seeds across objectives and policies. Refit both original controls at seed 73 and verify saved weights and step losses against the preceding study.",
+  "prior_panel": "Reuse all 48 held question pairs and report their previously reviewed 39 separately. Always run the native CLI on the query-selected view, with both orders and an additional no-source condition.",
+  "fresh_panel": "Independently select 24 new DRCD dev articles with one question each. Exclude training gold articles and articles used by the old held, previous sample or full-retrieval panels. Process BM25 gold ranks 3, 2, 1, with target counts 3, 5, 16. Within rank, order by SHA256('drcd-supervision-panel-v1/'+qid). Consider 2-to-16-character primary answers retained at their annotated position in a 340-token query window. Use top-three ranked docs as positives. Replace the gold document with the next ranked document for the negative. Reject alternative views containing an annotated answer string. Keep the first rows whose positive visibly establishes the value and whose alternate lacks an independent answer, after reading all six excerpts. If a rank has fewer eligible articles, fill the remaining slots at the next more frequent rank. Freeze admissions before viewing candidate generations.",
+  "primary": "For a complete pair both passage orders must generate the accepted answer with its own displayed citation in the positive and an empty-source refusal in the alternate. For each loss report seed-matched differences versus both document and class-count-matched shuffled controls. Support a change to the training recipe only when reviewed adds at least two complete fresh pairs over BOTH controls at two of three seeds, no fresh decline at any seed, and no loss of more than two supported positives on the old 48 at any seed. Report both components even if gate fails.",
+  "secondary": "Report valid output, correct answer and source in both orders, correct empty refusals, constant refusal and valid nonempty citations by panel. Preserve raw outputs, stop reasons, prompt digests and weight hashes. A changed data label is not in itself a learned improvement.",
+  "checkpoints": "Reuse the six document-window control weights where identical. Train 12 new reviewed/shuffled students plus the two exact replays. Evaluate the six document controls and 12 interventions on both panels.",
+  "note": "Only public DRCD text is used. Derived excerpts follow the original CC BY-SA 3.0 license."
+}

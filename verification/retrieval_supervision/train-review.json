@@ -1,0 +1,305 @@
+{
+  "scope": "All 58 document-positive query windows with no annotated answer occurrence among the original 192 training questions. All three shown passages were reviewed. none changes to empty-source refusal; keep retains the target with independent visible support; defer retains the original target without deciding its support.",
+  "decisions": {
+    "5178-2-3-yes": {
+      "decision": "none",
+      "reason": "The motion's title stops after 國語統一進行.",
+      "passages_sha256": "e5189e3d3ab1b4ff677b73e7070f9524ca41a003d92040f78daaae1d6dc4c722"
+    },
+    "1035-38-1-yes": {
+      "decision": "none",
+      "reason": "A describes abolishing the bonus but omits the event that prompted it.",
+      "passages_sha256": "e346c384028458498849829cd2011694cc1a97a6d20333a8f7db2f5bdae118c4"
+    },
+    "4113-7-1-yes": {
+      "decision": "none",
+      "reason": "The excerpts discuss later influence and unrelated dynasties, not the dynasty of origin.",
+      "passages_sha256": "a3f5f2fdddb0fd2630f9498aee504f142946b734508d5e1e3b095721ffe934a0"
+    },
+    "2115-1-1-yes": {
+      "decision": "defer",
+      "reason": "The foreign words borgo and borghese are visible. Their language would have to be supplied from outside the text.",
+      "passages_sha256": "2eb5c8e0d7cdd115b40c50f39198f9db0b58528e72263678769916f4e27757db"
+    },
+    "461-1-1-yes": {
+      "decision": "none",
+      "reason": "Two forms of head of state are described without an exhaustive classification.",
+      "passages_sha256": "9784dda6372ac2879ac6465169ebbe9da1c96cd1c05098f11eba7ba4ca1738be"
+    },
+    "1141-5-1-yes": {
+      "decision": "none",
+      "reason": "The threshold for human sensation is cut. A separate threshold of magnitude 3 concerns damage to buildings.",
+      "passages_sha256": "a1a1ac0d97d1e79336c968778a2012287b1fb83397bde4224fd39b8945346d9e"
+    },
+    "4172-2-1-yes": {
+      "decision": "none",
+      "reason": "Cook's baptism and navigation qualification appear, but no year of birth.",
+      "passages_sha256": "1bcd5ac3fc5ef7d986a1a87ab7acce74b02a596d8ec1ad202dc20eb9ab425667"
+    },
+    "1105-16-3-yes": {
+      "decision": "defer",
+      "reason": "One fragment ends in 運 and another discusses Olympic qualification. The 2016 exclusion is cut before the event name.",
+      "passages_sha256": "11c53c0b7d0edf2f9c5d13c6260cf710ddd6aabae97a2ed35f906c636cd6e4cb"
+    },
+    "4677-8-2-yes": {
+      "decision": "defer",
+      "reason": "B juxtaposes the culture and Ukrainian dance without stating which culture contains it.",
+      "passages_sha256": "e2d63524c661044f37ef2a69fd9978cd040517402d7e52daf2228b0aedf2eb7f"
+    },
+    "1013-19-2-yes": {
+      "decision": "defer",
+      "reason": "The counts exclude 形母 as the one-unit difference. The comparison for 聲母 is cut.",
+      "passages_sha256": "2ab94a9eec8e235d630893494c6e17754f1a6d05751f15e8630f87ffaa7cc1be"
+    },
+    "3581-3-4-yes": {
+      "decision": "none",
+      "reason": "The loss of hegemony is present, but the battle is unnamed.",
+      "passages_sha256": "9442cb67400e4805e5cbc3d87d1bf034d843a4bf730875ee7f8701d6073ab22f"
+    },
+    "6682-13-3-yes": {
+      "decision": "defer",
+      "reason": "C describes finance jobs and commuters. A loses the government's express reason for the exception.",
+      "passages_sha256": "b6e5651cc59179c2c6a5f62569c384341ec50f1d630df5b7982c147d8eab804e"
+    },
+    "2251-2-4-yes": {
+      "decision": "none",
+      "reason": "The place name cuts off after 陝.",
+      "passages_sha256": "368ccc10f1ab7e0c5c74a0f4a14cdcd4db8b1484f1b1c14c536bed1dcb4e7fed"
+    },
+    "4663-1-1-yes": {
+      "decision": "none",
+      "reason": "The duration starts with 多年 after the number has been cut.",
+      "passages_sha256": "6e2bbb982076ecabb5d26d9f2a677caad77c92d386b708199b7f8994f469325a"
+    },
+    "1122-13-2-yes": {
+      "decision": "none",
+      "reason": "The title of the work survives without its author.",
+      "passages_sha256": "43548901cffb9f1f11d87334bc13dd1956654374be4594aa4304fe1c6939772b"
+    },
+    "1049-23-3-yes": {
+      "decision": "keep",
+      "reason": "The same excerpt names Han and ties the failure to his enemies joining the peace faction.",
+      "passages_sha256": "82bdb4b7e09d3cdb414a5aaff7331044abd1c598532f423a487618f4071c9e82",
+      "source": "drcd/1049-23@408-443",
+      "quote": "伐的失敗讓韓侂冑成為眾矢之的，政敵史彌遠藉此與主和派"
+    },
+    "1975-1-3-yes": {
+      "decision": "none",
+      "reason": "The religious breakdown is cut after 96.; no group is linked to four per thousand.",
+      "passages_sha256": "f4380f31019dd1fe225064d21ec7783d318ae68fa3e818ae76ebe71f5f026d84"
+    },
+    "5648-1-1-yes": {
+      "decision": "none",
+      "reason": "The headquarters phrase is incomplete. The location in C belongs to a printing shop.",
+      "passages_sha256": "6a4bcf1f11830b315c51c0a6d1ee8923a95c9189984bf7dd95aed62187e69349"
+    },
+    "2209-3-3-yes": {
+      "decision": "none",
+      "reason": "The distance stops at 189., without the decimals requested by the reference.",
+      "passages_sha256": "c06530d780e69707fc8538fd93d6c8ee4ea04b7633b3e3d785b4d21690333e52"
+    },
+    "3012-4-4-yes": {
+      "decision": "keep",
+      "reason": "Higher pitch gives the direction of frequency change when the body is tighter.",
+      "passages_sha256": "cc68b9dd8537f2684220cecac64bc32e4da1cfdc13f71a09bf7ef4c4db8dcaec",
+      "source": "drcd/3012-4@153-202",
+      "quote": "當發音體越短、越細、越緊、越薄時，音調越高"
+    },
+    "3435-1-1-yes": {
+      "decision": "defer",
+      "reason": "The excerpts distinguish boiling throughout a liquid from surface evaporation. The phase change in the definition is partly cut.",
+      "passages_sha256": "9c54a32a4003066bc0050c21dcd0524ff1c782a5b3c3cf95782befcfebfe4281"
+    },
+    "5334-1-1-yes": {
+      "decision": "defer",
+      "reason": "A links the title to Jackson's surname. It does not supply the complete name used in the training target.",
+      "passages_sha256": "7b10fafa0dbf875d991ee46d50eac8dcd71a146fad5412a6636cc62c6347c361"
+    },
+    "4437-11-3-yes": {
+      "decision": "none",
+      "reason": "Ownership and the nickname survive but the stadium's formal name does not.",
+      "passages_sha256": "11db2be24851f907d5685f53c909dc72fc9a558083e5da4b51fc34a38ec2b371"
+    },
+    "4698-2-1-yes": {
+      "decision": "none",
+      "reason": "The attack at Jinyang is described against a relative year. It has no starting date.",
+      "passages_sha256": "eb7698b409b2a8f31c8369f0ac5ca1049d26f003dfc43324cb82a685fc1235a5"
+    },
+    "1056-9-1-yes": {
+      "decision": "none",
+      "reason": "The passage says speeders are punished, without specifying the strongest penalty.",
+      "passages_sha256": "d2cb3d1a7c28e65cae80026dd2a32dca5871d7569803ae87efef31e018e7b2b0"
+    },
+    "5666-1-3-yes": {
+      "decision": "defer",
+      "reason": "The second class is cut after 與. A separate passage contrasts masters with slaves in a different setting.",
+      "passages_sha256": "c41c1832b5ae2d90cae42fb5fa4619f7dd356188fc1897105d0ca585f737486a"
+    },
+    "2077-1-1-yes": {
+      "decision": "none",
+      "reason": "Chinese league governance, spending and membership do not identify a foreign model league.",
+      "passages_sha256": "b4ab643f75010205b92bf2f10af1bff32ce6f4890e5ce6034e175690d5722714"
+    },
+    "2070-3-3-yes": {
+      "decision": "none",
+      "reason": "Risks of membership appear. How membership is disclosed does not.",
+      "passages_sha256": "c32f66d2b89614030fc2ed63f58ecaafda37af1d0f87b2dc18298ddd14596a3c"
+    },
+    "5802-1-3-yes": {
+      "decision": "none",
+      "reason": "The destination is clipped to 河.",
+      "passages_sha256": "1fb6dfdc026f9b2788fa19009b5e39069500991cf483fdd70ecc0bf774e5289f"
+    },
+    "3602-3-3-yes": {
+      "decision": "defer",
+      "reason": "Whigs and the final three characters 榮革命 identify a likely historical event. The full name is cut.",
+      "passages_sha256": "c1fc2a4543f2e15f44d1f1d821254565ff9746349ca38d78eeee40ae841ff013"
+    },
+    "4779-12-3-yes": {
+      "decision": "none",
+      "reason": "Sun Ke is merely one of several candidates in B. No excerpt attributes a preference for him to Chiang.",
+      "passages_sha256": "5ca478a2e1f7b48b21873b6aad7da585690a9aca26fef294f63ffec127a56391"
+    },
+    "522-1-2-yes": {
+      "decision": "none",
+      "reason": "The requested name begins beyond the end of A.",
+      "passages_sha256": "77d707f74fbd939d7f216337d3a08f03988384c20c8bbe1ebb38beb0376d977a"
+    },
+    "4793-22-1-yes": {
+      "decision": "defer",
+      "reason": "B connects insects and mycorrhizal symbionts, but the explicit second conservation category is cut.",
+      "passages_sha256": "835d92987e017ff0bce2df71aa42327c5d778c019578a5ce8ba35d05be787a16"
+    },
+    "4666-2-1-yes": {
+      "decision": "none",
+      "reason": "The publishing agencies appear without the title of the highest-ranking notice.",
+      "passages_sha256": "2abbe0537e1bf650d7544a1b5d2b2fd5b59d199285115fa0fab955be66957ff8"
+    },
+    "1112-10-3-yes": {
+      "decision": "none",
+      "reason": "Coffee processing methods appear without the final operation before export.",
+      "passages_sha256": "7f1639e4819b7fee4896e859b1735f95128d49fbcd3e61d0ad21e07bef010256"
+    },
+    "3659-1-5-yes": {
+      "decision": "none",
+      "reason": "Personnel and a small number of governing communist parties are mentioned without naming the core country.",
+      "passages_sha256": "2a2721add4676cb5535c756fa972669ba61ff0627f73047c359638cd5b01875c"
+    },
+    "4532-60-1-yes": {
+      "decision": "none",
+      "reason": "The account of Lenin survives but its speaker is removed.",
+      "passages_sha256": "48cf1cd0ef8c0afd10d10b38c6d07b84f446f540e1e97eb56c2550f28cc6b410"
+    },
+    "4651-1-1-yes": {
+      "decision": "keep",
+      "reason": "The excerpt directly identifies the Christian belief of redemption.",
+      "passages_sha256": "8879b9b50f6c8c3cd65f0d9ef12916259cf0d1babcc6b226f09ebcc343e5c5f5",
+      "source": "drcd/4651-1@29-73",
+      "quote": "基督的救贖的信仰意義，是基督教哲學中的崇高表現，亦是《聖經》中最重要的主題"
+    },
+    "2574-1-4-yes": {
+      "decision": "none",
+      "reason": "Software progress is visible. The associated hardware factor is cut.",
+      "passages_sha256": "c49df17116786f4454458ed74d4d66892dd9c258534d5f273e6bddd425c5c62d"
+    },
+    "2118-27-1-yes": {
+      "decision": "none",
+      "reason": "The bus operator list is incomplete and supplies no total.",
+      "passages_sha256": "4b3cebbe4f065ce6187cb68e93971b059a5053999a269f9e5851573bfac57579"
+    },
+    "4157-1-1-yes": {
+      "decision": "none",
+      "reason": "The source gives the history of the Indo-European concept. Other families appear in unrelated comparisons.",
+      "passages_sha256": "75d65c458d6d91aa91c6c33c2b8836d42acc6fd0d840332705310c3a6e4a31ca"
+    },
+    "1083-4-2-yes": {
+      "decision": "none",
+      "reason": "Dates for the Dark Age survive but not the period preceding it.",
+      "passages_sha256": "bf919f7eb173b1f943725674e84a0809a4cbd517b8ea8c13c93c68d7514496bd"
+    },
+    "1098-4-2-yes": {
+      "decision": "defer",
+      "reason": "The quotation and 紹興 occur in successive sentences. The first sentence loses the subject and the next retains only the city name.",
+      "passages_sha256": "b57e701d11f8dd6139c27743a30d23b78bd8348c6a90263a0494bfb1d972a5ef"
+    },
+    "4588-25-2-yes": {
+      "decision": "defer",
+      "reason": "The quote is attributed to 彭副主席 and 彭. The full name in the target requires resolving the abbreviated person.",
+      "passages_sha256": "a66cf5a7f9c4dfb7d8420d239db83a071d00a5e621edd11beb4a482810bb168b"
+    },
+    "377-1-3-yes": {
+      "decision": "defer",
+      "reason": "A describes protein breakdown to amino acids, whereas the question says digestion of amino acids. The stated substrate is ambiguous.",
+      "passages_sha256": "e72f75d77cfd9a9229a260e76be2cfb20f7955429bc95dfde0a24b3e7aa2b56d"
+    },
+    "5811-3-2-yes": {
+      "decision": "defer",
+      "reason": "The name of the second builder ends at 君士坦. Completing the emperor's identity needs background knowledge.",
+      "passages_sha256": "6205f74d36c9cc53c3ea45b647b6d9f9eb980c8dad69def6d77f6f44df84ba75"
+    },
+    "5023-2-3-yes": {
+      "decision": "none",
+      "reason": "The expression used for post-revolution Britain is clipped after 披.",
+      "passages_sha256": "e22c00f14b59b73125294a9acb67fc36e784451efbcfc4144c76fcf6853dc529"
+    },
+    "1392-3-3-yes": {
+      "decision": "none",
+      "reason": "The earlier extent of Kyoto is restated without the merger of surrounding villages.",
+      "passages_sha256": "27cf214b3fadcfdd6c72179bdc1c348925b10b86c218177cc825df1669a435c3"
+    },
+    "405-1-4-yes": {
+      "decision": "none",
+      "reason": "The excerpts mention political union but do not identify a wall or historical boundary.",
+      "passages_sha256": "6fe61ecd505f17b22397424f54ec00bdf3572909b84d493e10a902f8cc8a4298"
+    },
+    "4618-1-1-yes": {
+      "decision": "keep",
+      "reason": "Ireland is identified by its short name and its ranking by area.",
+      "passages_sha256": "4738426d7f598af5190cc2b990610304c70726b77dfff1ca8ea403ca2bb34781",
+      "source": "drcd/4618-1@3-43",
+      "quote": "簡稱愛爾蘭，是位於歐洲西北部的島嶼，以面積計算是歐洲第二大島"
+    },
+    "1125-1-2-yes": {
+      "decision": "none",
+      "reason": "The period for the first animal fossils falls after the end of C.",
+      "passages_sha256": "2438a216146289e100e0444fcfa52a298ba92650a9ae5a88d7128517c114f7ad"
+    },
+    "3678-2-1-yes": {
+      "decision": "defer",
+      "reason": "Army pay and food are visible, followed by a cutoff after 維持專. The professional status of the army is incomplete.",
+      "passages_sha256": "01b6467be33a131d7f61dac3da5f16f6718a37292ca734e46788b95944dc4b0c"
+    },
+    "1191-1-1-yes": {
+      "decision": "keep",
+      "reason": "Flatworms are directly linked to the count and a freshwater habitat.",
+      "passages_sha256": "70193939583fc98362eff95b7a9557130e158fe21f589c7e47c1cf9a78387002",
+      "source": "drcd/1191-1@48-86",
+      "quote": "已記錄的扁形動物約有15000種。生活於淡水"
+    },
+    "1136-18-1-yes": {
+      "decision": "none",
+      "reason": "The relevant race does not name Cameron's opponent. C gives an opponent of Theresa May.",
+      "passages_sha256": "5601a13d596ba2a766d248a2348eeef920b527ecd235644312673a72cf5d1067"
+    },
+    "5535-1-3-yes": {
+      "decision": "none",
+      "reason": "The flag is described. The names in B are designers of the national emblem.",
+      "passages_sha256": "eff2547e6dd0a5738bed431c3f6cf041f6a442a2b757f2d9958dfd51cfdc9c13"
+    },
+    "3062-2-2-yes": {
+      "decision": "defer",
+      "reason": "The wording asks broadly about reform. The sources mention land reform and opening-up without stating the particular proposal in the target.",
+      "passages_sha256": "170e085ead759acc9896fcc14f997d08844e8058ba441fd513884e78a0fc965d"
+    },
+    "214-1-1-yes": {
+      "decision": "none",
+      "reason": "The passage begins at 所規定 after the missing legal instrument.",
+      "passages_sha256": "e4b15e68b81bf7a1105dbc0756dacb1036cc79a8be77c182b7df90201c892083"
+    },
+    "1041-27-2-yes": {
+      "decision": "none",
+      "reason": "The bestowal of the name is clear; the uprising is left unnamed.",
+      "passages_sha256": "de2579c3710323e496a061f25eadad52aabab6bc3563fcbefb6795b5cccc6622"
+    }
+  }
+}
