@@ -1,0 +1,126 @@
+{
+  "case": "3206-6-1",
+  "parent": "8067583d60f1e1a8fb82a2a1b4755e30f2238eb8",
+  "candidate": "c98a272779492a0f534093df92bfbafb2cc8ea16",
+  "ranked_sources": [
+    "drcd/6509-3",
+    "drcd/3206-1",
+    "drcd/6509-5"
+  ],
+  "answer_support_sets": {
+    "烏蘇里江": [
+      [
+        "drcd/3206-6"
+      ],
+      [
+        "drcd/6509-3"
+      ]
+    ],
+    "牡丹江": [
+      [
+        "drcd/3206-6"
+      ]
+    ]
+  },
+  "supplied_replies": 12,
+  "orders": [
+    "ranked",
+    "reversed"
+  ],
+  "replies": [
+    {
+      "answer": "烏蘇里江",
+      "cited": [],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "烏蘇里江",
+      "cited": [
+        "drcd/6509-3"
+      ],
+      "old_joint": true,
+      "new_joint": true
+    },
+    {
+      "answer": "烏蘇里江",
+      "cited": [
+        "drcd/3206-1"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "烏蘇里江",
+      "cited": [
+        "drcd/6509-5"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "烏蘇里江",
+      "cited": [
+        "drcd/3206-6"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "烏蘇里江",
+      "cited": [
+        "drcd/6509-3",
+        "drcd/3206-1"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [
+        "drcd/6509-3"
+      ],
+      "old_joint": true,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [
+        "drcd/3206-1"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [
+        "drcd/6509-5"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [
+        "drcd/3206-6"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    },
+    {
+      "answer": "牡丹江",
+      "cited": [
+        "drcd/6509-3",
+        "drcd/3206-1"
+      ],
+      "old_joint": false,
+      "new_joint": false
+    }
+  ]
+}

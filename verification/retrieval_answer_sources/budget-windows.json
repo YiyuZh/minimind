@@ -1,0 +1,218 @@
+{
+  "reserved_completion_tokens": 48,
+  "strategy": "Equal token budgets for three documents; leading prefix versus maximum overlap of question terms. Passage windows see only the question, the displayed text and tokenizer.",
+  "panels": {
+    "train": {
+      "leading-340": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 18927,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 63,
+        "value_by_positive_rank": {
+          "2": 18,
+          "1": 25,
+          "3": 20
+        }
+      },
+      "query-340": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 19014,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 138,
+        "value_by_positive_rank": {
+          "3": 33,
+          "2": 31,
+          "1": 74
+        }
+      },
+      "leading-512": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 19004,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 101,
+        "value_by_positive_rank": {
+          "2": 26,
+          "1": 48,
+          "3": 27
+        }
+      },
+      "query-512": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 19008,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 161,
+        "value_by_positive_rank": {
+          "3": 39,
+          "2": 39,
+          "1": 83
+        }
+      },
+      "leading-768": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 21423,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 184,
+        "value_by_positive_rank": {
+          "3": 47,
+          "2": 47,
+          "1": 90
+        }
+      },
+      "query-768": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 21369,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 183,
+        "value_by_positive_rank": {
+          "3": 46,
+          "2": 44,
+          "1": 93
+        }
+      },
+      "leading-904": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 59914,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 192,
+        "value_by_positive_rank": {
+          "3": 48,
+          "2": 48,
+          "1": 96
+        }
+      },
+      "query-904": {
+        "rows": 384,
+        "positive": 192,
+        "full_target": 384,
+        "available_for_answer": 59914,
+        "all_labels_and_question": 384,
+        "positive_target_and_named_source_value": 192,
+        "value_by_positive_rank": {
+          "3": 48,
+          "2": 48,
+          "1": 96
+        }
+      }
+    },
+    "held": {
+      "leading-340": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 4754,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 17,
+        "value_by_positive_rank": {
+          "2": 6,
+          "3": 4,
+          "1": 7
+        }
+      },
+      "query-340": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 4757,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 34,
+        "value_by_positive_rank": {
+          "2": 5,
+          "1": 21,
+          "3": 8
+        }
+      },
+      "leading-512": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 4749,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 24,
+        "value_by_positive_rank": {
+          "2": 8,
+          "3": 4,
+          "1": 12
+        }
+      },
+      "query-512": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 4732,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 41,
+        "value_by_positive_rank": {
+          "2": 8,
+          "3": 10,
+          "1": 23
+        }
+      },
+      "leading-768": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 5025,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 45,
+        "value_by_positive_rank": {
+          "2": 12,
+          "3": 11,
+          "1": 22
+        }
+      },
+      "query-768": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 5002,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 43,
+        "value_by_positive_rank": {
+          "2": 9,
+          "3": 10,
+          "1": 24
+        }
+      },
+      "leading-904": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 13839,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 48,
+        "value_by_positive_rank": {
+          "2": 12,
+          "3": 12,
+          "1": 24
+        }
+      },
+      "query-904": {
+        "rows": 96,
+        "positive": 48,
+        "full_target": 96,
+        "available_for_answer": 13839,
+        "all_labels_and_question": 96,
+        "positive_target_and_named_source_value": 48,
+        "value_by_positive_rank": {
+          "2": 12,
+          "3": 12,
+          "1": 24
+        }
+      }
+    }
+  }
+}

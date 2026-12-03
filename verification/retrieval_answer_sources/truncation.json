@@ -1,0 +1,162 @@
+{
+  "variants": [
+    "ranked-no-think",
+    "ranked-empty-think",
+    "reversed-no-think",
+    "reversed-empty-think"
+  ],
+  "limits": {
+    "340": [
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 11098
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 11098
+      }
+    ],
+    "512": [
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 11098
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 384,
+        "no_supervised_tokens": 384,
+        "partially_lost_target": 0,
+        "complete_target": 0,
+        "retained_tokens": 0,
+        "available_tokens": 11098
+      }
+    ],
+    "768": [
+      {
+        "rows": 384,
+        "sequences_longer": 170,
+        "no_supervised_tokens": 85,
+        "partially_lost_target": 85,
+        "complete_target": 214,
+        "retained_tokens": 5834,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 197,
+        "no_supervised_tokens": 85,
+        "partially_lost_target": 112,
+        "complete_target": 187,
+        "retained_tokens": 7031,
+        "available_tokens": 11098
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 170,
+        "no_supervised_tokens": 85,
+        "partially_lost_target": 85,
+        "complete_target": 214,
+        "retained_tokens": 5834,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 197,
+        "no_supervised_tokens": 85,
+        "partially_lost_target": 112,
+        "complete_target": 187,
+        "retained_tokens": 7031,
+        "available_tokens": 11098
+      }
+    ],
+    "904": [
+      {
+        "rows": 384,
+        "sequences_longer": 0,
+        "no_supervised_tokens": 0,
+        "partially_lost_target": 0,
+        "complete_target": 384,
+        "retained_tokens": 8794,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 0,
+        "no_supervised_tokens": 0,
+        "partially_lost_target": 0,
+        "complete_target": 384,
+        "retained_tokens": 11098,
+        "available_tokens": 11098
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 0,
+        "no_supervised_tokens": 0,
+        "partially_lost_target": 0,
+        "complete_target": 384,
+        "retained_tokens": 8794,
+        "available_tokens": 8794
+      },
+      {
+        "rows": 384,
+        "sequences_longer": 0,
+        "no_supervised_tokens": 0,
+        "partially_lost_target": 0,
+        "complete_target": 384,
+        "retained_tokens": 11098,
+        "available_tokens": 11098
+      }
+    ]
+  }
+}

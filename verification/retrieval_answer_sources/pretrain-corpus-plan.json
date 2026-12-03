@@ -1,0 +1,797 @@
+{
+  "dev_sha256": "e236df03861ba241bd7b29628cd48b3b8e339c60137e041a4358b5320ed61928",
+  "training_file_sha256": "63c2fe66bfb7b81e995e0376c2e1ee4de4f639685be07925b4a17d9b2b3d8b5e",
+  "previous_matrix_sha256": "d4e318525f4c380a4a00efa156fdef2838626836d3128e9ce02937c7ba030615",
+  "inputs_sha256": "26195e4a5f9b727589a9781ab87ed5e81ea75c7a4d1f9b5ffab0a236fd01b9e8",
+  "evaluator": "3e1580580531bfecaaeddff42010f1661cdf8f0e",
+  "script_sha256": "59d31a4859112c3a410831d78d5d2ba31532b4bd0d77ef27e39b8e50a8a597a5",
+  "model_file_sha256": "9b15cfc46b9b5e0979e35115383fbd3c30f85c8e197a6956634718809025ef7b",
+  "prefixes": [
+    256,
+    339,
+    383
+  ],
+  "horizon": 16,
+  "ends_scored": false,
+  "rows": [
+    {
+      "article": "4876",
+      "paragraph": "4876-6",
+      "tokens": 580,
+      "content_sha256": "c04cc5fec4f4e8a1a045414b517170d5e7e733f58503820e527954207ad6b8b0"
+    },
+    {
+      "article": "1193",
+      "paragraph": "1193-10",
+      "tokens": 466,
+      "content_sha256": "79ee4eeb276b3dc2b6ef91a88eeb6dbd37bc668c79b009621da4bdc5d93c3c13"
+    },
+    {
+      "article": "3303",
+      "paragraph": "3303-5",
+      "tokens": 969,
+      "content_sha256": "171d6e66eeb534c3a768ab3a8a56e3bd0f6ca541ef814c222472d538fb3004aa"
+    },
+    {
+      "article": "1160",
+      "paragraph": "1160-8",
+      "tokens": 450,
+      "content_sha256": "80959c80f6ce6341252be788fedcaa9b1b72a4473cf08711a06686e8b8ac3551"
+    },
+    {
+      "article": "6364",
+      "paragraph": "6364-1",
+      "tokens": 516,
+      "content_sha256": "db9c4e814e38fba1ac3a6fc9c4292dff1f380835b0df3d4ad0cea040e9c19804"
+    },
+    {
+      "article": "2493",
+      "paragraph": "2493-18",
+      "tokens": 668,
+      "content_sha256": "0cea5646e24d473ab94771fe01d43c0b0bda38e04ed29e50780a4731172f0fc5"
+    },
+    {
+      "article": "3224",
+      "paragraph": "3224-7",
+      "tokens": 1236,
+      "content_sha256": "9ea5c09e865995a722080d992cdd32048e04282e58c196328cbdb9b4ad9cac76"
+    },
+    {
+      "article": "6042",
+      "paragraph": "6042-2",
+      "tokens": 650,
+      "content_sha256": "8a7ec7c9ca773a18ce3d138e460309177c4c35049a3cb2e36fd1fee30c2e4f10"
+    },
+    {
+      "article": "6171",
+      "paragraph": "6171-36",
+      "tokens": 541,
+      "content_sha256": "c9c5f98799ef8eb392528e60f4ddd4e9dd4d9d445b0b60c4b8874d937e1698e7"
+    },
+    {
+      "article": "3384",
+      "paragraph": "3384-10",
+      "tokens": 1111,
+      "content_sha256": "5ad5cfc343e1f814a304bda72705fa26ad92fb436a483bd4b343ee18f56c077f"
+    },
+    {
+      "article": "6324",
+      "paragraph": "6324-9",
+      "tokens": 489,
+      "content_sha256": "1b5abbf46097ac301886068c3d04551ecd1646192a31917b3fd3c2681f78aabb"
+    },
+    {
+      "article": "5476",
+      "paragraph": "5476-7",
+      "tokens": 498,
+      "content_sha256": "2ddac543fa82dca8c3e43e17c01d72ec9501d53a21590bceb9ac36273606f3a1"
+    },
+    {
+      "article": "1196",
+      "paragraph": "1196-9",
+      "tokens": 417,
+      "content_sha256": "21c31a26aa8fc02ed0ffac04db4eede5f4969e96b5565d08b5b23eed25fba9c4"
+    },
+    {
+      "article": "1151",
+      "paragraph": "1151-16",
+      "tokens": 539,
+      "content_sha256": "bc7cef8b2f781a7097ba6a9b42554ebbd3484966686400593963947442a07925"
+    },
+    {
+      "article": "6135",
+      "paragraph": "6135-1",
+      "tokens": 512,
+      "content_sha256": "78b6fa14fbdc5693919f9d231afe06bc1e4dd0fcc198159092b1f4e6dbd04736"
+    },
+    {
+      "article": "3254",
+      "paragraph": "3254-1",
+      "tokens": 881,
+      "content_sha256": "4b89b7a9d056e1d4c9ac891848f19fb6106a1a60841109547348221c0d5f6031"
+    },
+    {
+      "article": "2525",
+      "paragraph": "2525-17",
+      "tokens": 444,
+      "content_sha256": "1bad87bc4c0a880cab6f059890bb5156986680f600da83f2193901ebfb58ed1b"
+    },
+    {
+      "article": "6412",
+      "paragraph": "6412-4",
+      "tokens": 623,
+      "content_sha256": "fcd77ef252bc882bd7ea01f988a3cd79322889fef28de8b12a8162ab9492df95"
+    },
+    {
+      "article": "6078",
+      "paragraph": "6078-22",
+      "tokens": 703,
+      "content_sha256": "6148fffb8da59bcde78d8c5eb915ed756a2c5c57a48b7b788ff31da981d8b27c"
+    },
+    {
+      "article": "3439",
+      "paragraph": "3439-1",
+      "tokens": 838,
+      "content_sha256": "f1a4387b3f36a3a1f82264140b2ded0c253e29e30d08b26fb538d65bc120f7d4"
+    },
+    {
+      "article": "3564",
+      "paragraph": "3564-1",
+      "tokens": 1071,
+      "content_sha256": "3c2e487b6cc721c526d6c1eb303752d5f02efa45d17c22e99bbc0d374a369547"
+    },
+    {
+      "article": "6334",
+      "paragraph": "6334-7",
+      "tokens": 468,
+      "content_sha256": "35c87ad613b63754ca5ee471afe396df38f2345a51cd572a163e9f201ceaf81e"
+    },
+    {
+      "article": "2485",
+      "paragraph": "2485-10",
+      "tokens": 435,
+      "content_sha256": "5b49fb58fb20941b6ccaa36e3b3c7ac4c05d36cd3179bfaaddace760c9ce5ea2"
+    },
+    {
+      "article": "4967",
+      "paragraph": "4967-8",
+      "tokens": 697,
+      "content_sha256": "eac3edf6ed5959273dc02d7a9dbb8ecded2eed7bcf55f4c3d29b05bde2e9735d"
+    },
+    {
+      "article": "6097",
+      "paragraph": "6097-3",
+      "tokens": 434,
+      "content_sha256": "7209d6e25ce544d58fa8992475f6c9a880cb0acea0d1b9947b2b93648f2c7eb0"
+    },
+    {
+      "article": "4982",
+      "paragraph": "4982-23",
+      "tokens": 519,
+      "content_sha256": "8c2496d79cebe26c7522a82bfce617a3792c9acd0d26331ff5f8f97555f87528"
+    },
+    {
+      "article": "6219",
+      "paragraph": "6219-1",
+      "tokens": 578,
+      "content_sha256": "244af1cfd7a529b1640838b74281c0da569138cd12893bec9bf6b91295957067"
+    },
+    {
+      "article": "5769",
+      "paragraph": "5769-4",
+      "tokens": 418,
+      "content_sha256": "df81304c9979df98c9caa48116a0258780db0cc5d234f869e22a875fdf7a2642"
+    },
+    {
+      "article": "3213",
+      "paragraph": "3213-16",
+      "tokens": 888,
+      "content_sha256": "26f31dd46f7ffe54056be1ad9186dc620bdcd00eb14f7ee99a23cba71d5835ba"
+    },
+    {
+      "article": "5386",
+      "paragraph": "5386-4",
+      "tokens": 668,
+      "content_sha256": "bf8b851777ce739bcf5a0571b721c20cfd3bab2c2b4cc5a229966e7065671586"
+    },
+    {
+      "article": "2518",
+      "paragraph": "2518-1",
+      "tokens": 570,
+      "content_sha256": "10d5d0cf83581e271caa541f811ef2e935a6a1e35e5c61c123551211a3cd63bb"
+    },
+    {
+      "article": "6247",
+      "paragraph": "6247-9",
+      "tokens": 582,
+      "content_sha256": "3114410cdf35d121b8072380234d68601e31a29e4a27070112eb28e578f9b8e0"
+    },
+    {
+      "article": "2521",
+      "paragraph": "2521-1",
+      "tokens": 752,
+      "content_sha256": "65d692ac2264ae59af9182c7ac61696c5af45aca2212f11fcde3eaff4f8d6358"
+    },
+    {
+      "article": "5751",
+      "paragraph": "5751-7",
+      "tokens": 446,
+      "content_sha256": "107b57484efd6203d49ff40f8875835aedbdf35235b6f110dd21294552c077fb"
+    },
+    {
+      "article": "6028",
+      "paragraph": "6028-7",
+      "tokens": 620,
+      "content_sha256": "2f5fe0c3cbd047e39e8cb2a6fa915cc80fbb840c7e220ea37b8aea4ed1690c8c"
+    },
+    {
+      "article": "6436",
+      "paragraph": "6436-1",
+      "tokens": 608,
+      "content_sha256": "29777ce4f54b76302690988b1f6febc5ba510c2916ec7f9362fbf3574963a494"
+    },
+    {
+      "article": "3299",
+      "paragraph": "3299-3",
+      "tokens": 899,
+      "content_sha256": "294dfbe8960bb3533e895aad7e6a6b4b00f7618557347cf6b71cf6bde732b143"
+    },
+    {
+      "article": "6301",
+      "paragraph": "6301-3",
+      "tokens": 558,
+      "content_sha256": "8e1143b8e26dfb2c75dce0327f00c68c330ab7a9d97482e22f196eb40b4eacbe"
+    },
+    {
+      "article": "3521",
+      "paragraph": "3521-1",
+      "tokens": 874,
+      "content_sha256": "09cad32eee41db66cff53bc0ffe86eff04d98cb29409d7ab119a4e5bf538371b"
+    },
+    {
+      "article": "5555",
+      "paragraph": "5555-1",
+      "tokens": 488,
+      "content_sha256": "85bd7a0dc6efb60e7299f1304b7426adbb904fb8c08cb6fe5ed1483902242a3a"
+    },
+    {
+      "article": "6168",
+      "paragraph": "6168-1",
+      "tokens": 785,
+      "content_sha256": "fc69c1be61e74385de5ed760b18a01b4dad9b4c05121f47a24ee3d4137aa5363"
+    },
+    {
+      "article": "6292",
+      "paragraph": "6292-54",
+      "tokens": 490,
+      "content_sha256": "d2a1c096c91f5dd0c08ce8678e48f5948fb5fd7d686ed3d17cccc180ec999433"
+    },
+    {
+      "article": "6159",
+      "paragraph": "6159-4",
+      "tokens": 579,
+      "content_sha256": "9850f8b603671e57d1a09bd5b606c3b62673ac6fac9b74deb1634665191c7838"
+    },
+    {
+      "article": "4911",
+      "paragraph": "4911-3",
+      "tokens": 543,
+      "content_sha256": "4bd672d675fcde97deb655c5ce88d339b68e7794585c347ad40067211fb81ba8"
+    },
+    {
+      "article": "3210",
+      "paragraph": "3210-1",
+      "tokens": 714,
+      "content_sha256": "065938f1fc8be3fd148d49d345d1d04dba2457421a0e639d7e89afaf5f3c2ed4"
+    },
+    {
+      "article": "1174",
+      "paragraph": "1174-25",
+      "tokens": 420,
+      "content_sha256": "be2853e1a9a5a1f0bbe10b87c97de08c99d4396a1b810d9846481a84428d1642"
+    },
+    {
+      "article": "6001",
+      "paragraph": "6001-1",
+      "tokens": 727,
+      "content_sha256": "35b20fb545381a72fa05bb2b9754f87f9f71e77ad80263d0648e43fb84da683e"
+    },
+    {
+      "article": "1199",
+      "paragraph": "1199-7",
+      "tokens": 404,
+      "content_sha256": "b1befc55a784c000d6dbf104e0f0e1b3fb766579e60c68c49aa571701a010722"
+    },
+    {
+      "article": "6373",
+      "paragraph": "6373-39",
+      "tokens": 536,
+      "content_sha256": "22e999b3e6c5082454d47013a4fdfd92ad6a83494de48c9a955228433880aef1"
+    },
+    {
+      "article": "3241",
+      "paragraph": "3241-3",
+      "tokens": 717,
+      "content_sha256": "c54e3131e318836868006f27e76752fd9f35e4c18f24e41d1613fd5627284d70"
+    },
+    {
+      "article": "6479",
+      "paragraph": "6479-1",
+      "tokens": 443,
+      "content_sha256": "50910e638d6b59e53bbe96434fde7d4bcab5c9cf4659f417a0023718e3e77b66"
+    },
+    {
+      "article": "2509",
+      "paragraph": "2509-2",
+      "tokens": 672,
+      "content_sha256": "47f2a595a964fcb90ec01eb195cb52d524920e762a349c7761c9ffe2bac94439"
+    },
+    {
+      "article": "1190",
+      "paragraph": "1190-33",
+      "tokens": 578,
+      "content_sha256": "bd907ec1064674b3fcfde29882df2fd09d5ea54055f0c68212d2aaa69def58b8"
+    },
+    {
+      "article": "4885",
+      "paragraph": "4885-2",
+      "tokens": 443,
+      "content_sha256": "ba4a15dce0fbe7592cd8d08d6d643363933946b2a2b66a5f5e11927a11218199"
+    },
+    {
+      "article": "3355",
+      "paragraph": "3355-6",
+      "tokens": 1074,
+      "content_sha256": "aeddb20c63e40dbc3e1f72a31df3ee35b993a7b38e3fed7d2ce70f9131a26f4c"
+    },
+    {
+      "article": "6224",
+      "paragraph": "6224-13",
+      "tokens": 477,
+      "content_sha256": "9db96ac21aa4e5f818f95fa6e53b41e102e7b61d94644d140369bb1465c546eb"
+    },
+    {
+      "article": "2388",
+      "paragraph": "2388-16",
+      "tokens": 619,
+      "content_sha256": "cc2f550508bbb6e891774ba7932aa1c1ce6e599184f0f3b93067b8aece795684"
+    },
+    {
+      "article": "6175",
+      "paragraph": "6175-3",
+      "tokens": 543,
+      "content_sha256": "d2e3fb1ce81da0d420008a12f995c88b670b798926530d23c0ccf45dabd46f18"
+    },
+    {
+      "article": "5774",
+      "paragraph": "5774-3",
+      "tokens": 516,
+      "content_sha256": "2dd1746da9241e8a578c11bc288961f9a7e744eabdf9239c4073d39408bb35e2"
+    },
+    {
+      "article": "3335",
+      "paragraph": "3335-1",
+      "tokens": 867,
+      "content_sha256": "a0503ba37510d77495c36f44c59d0c589beda4e35e8f2553c5385e8b05c13abb"
+    },
+    {
+      "article": "2527",
+      "paragraph": "2527-4",
+      "tokens": 578,
+      "content_sha256": "896e5c3130d2c07d2a106143cbfd617f1e3196f472172822233354ff8293bf19"
+    },
+    {
+      "article": "5453",
+      "paragraph": "5453-3",
+      "tokens": 496,
+      "content_sha256": "4dcb058264d3f5d65832a348e4662d20cea879ad40bc7171d848883e25760961"
+    },
+    {
+      "article": "1149",
+      "paragraph": "1149-18",
+      "tokens": 660,
+      "content_sha256": "1aab3e9109193f16b48f27e676a598903fd7d05eda4ade2020f36a1877c3472d"
+    },
+    {
+      "article": "6499",
+      "paragraph": "6499-6",
+      "tokens": 644,
+      "content_sha256": "df537f24ef0ac3c222a928b8a4f5b18f2fd491efde8dcfed01ccb1fe138b1b07"
+    },
+    {
+      "article": "3297",
+      "paragraph": "3297-7",
+      "tokens": 1292,
+      "content_sha256": "927e862955a397c81adf188770f2dd64ef017ea55cc4d1afb450acd284aa47be"
+    },
+    {
+      "article": "3211",
+      "paragraph": "3211-1",
+      "tokens": 557,
+      "content_sha256": "41fa981c61be02aaa369650a572e9a5767465c9dd616a4ac5989bee121eea836"
+    },
+    {
+      "article": "4944",
+      "paragraph": "4944-2",
+      "tokens": 517,
+      "content_sha256": "2cbe54ae696efa077665d8438def9056be57a7754f17bc3604d7561e0f6b229c"
+    },
+    {
+      "article": "2446",
+      "paragraph": "2446-1",
+      "tokens": 479,
+      "content_sha256": "f853b43d9185945d96a7a3c9c77e649890831293fe03fe321207a9a90ef90e0d"
+    },
+    {
+      "article": "3338",
+      "paragraph": "3338-1",
+      "tokens": 1008,
+      "content_sha256": "58cb863e9ccad3b50e1dea4e435d353fc8c57d5e841334c4030b5d51ea84d6c6"
+    },
+    {
+      "article": "6424",
+      "paragraph": "6424-28",
+      "tokens": 501,
+      "content_sha256": "c538f5a51e1e7b3515e66f9072950ecc278ed941481911f5e0b7e22019ff9ea3"
+    },
+    {
+      "article": "2467",
+      "paragraph": "2467-4",
+      "tokens": 499,
+      "content_sha256": "086c82ea12993bf735901919b18e4773679ea52022be056ddb9605e1a373b00a"
+    },
+    {
+      "article": "2535",
+      "paragraph": "2535-3",
+      "tokens": 503,
+      "content_sha256": "e0c839955079369a828e3b6544845e4788ddc30fdd8d3fa37533e451db297021"
+    },
+    {
+      "article": "3436",
+      "paragraph": "3436-1",
+      "tokens": 702,
+      "content_sha256": "7e00c250a4d869d7ba6200e71daa238b05b7051fd6a73a49865ba021d42ec531"
+    },
+    {
+      "article": "6501",
+      "paragraph": "6501-1",
+      "tokens": 488,
+      "content_sha256": "e02a8b08bfab69aaf2ea7bd0809a4587fd83427bced92327f2495a6ef841aabd"
+    },
+    {
+      "article": "3380",
+      "paragraph": "3380-3",
+      "tokens": 1012,
+      "content_sha256": "03c37c3567f1973ef03fd1a5230a60a049bd1af263e16c099ec6960373e4e85f"
+    },
+    {
+      "article": "6261",
+      "paragraph": "6261-3",
+      "tokens": 491,
+      "content_sha256": "bce24aa2bd225b9ac23a3a7f422a58b5d5db9e48d19da028a98d3081d3f53a88"
+    },
+    {
+      "article": "5411",
+      "paragraph": "5411-1",
+      "tokens": 546,
+      "content_sha256": "f0e175bdd7ad01b8e5f71042aa3f3c31932eabdbe8e257d99ef7f2afd22892b6"
+    },
+    {
+      "article": "6238",
+      "paragraph": "6238-2",
+      "tokens": 606,
+      "content_sha256": "b8f95fa2ef90083a0688fe5e162202defa45578eaebfa34149af4b1a26c762f6"
+    },
+    {
+      "article": "5522",
+      "paragraph": "5522-7",
+      "tokens": 492,
+      "content_sha256": "fbc4f49433ebc87aee8e6bebd7b4ba0165db6dfb2a46f628c06d856b663834e2"
+    },
+    {
+      "article": "3579",
+      "paragraph": "3579-6",
+      "tokens": 977,
+      "content_sha256": "f4ca4e2fa3678bc6787b5dd614d25953ddaafed3bf3aef35d39ae587d1b4681c"
+    },
+    {
+      "article": "5746",
+      "paragraph": "5746-1",
+      "tokens": 469,
+      "content_sha256": "a0432d76b50062e07d9d5f067b9b7f9b8129eb9f46e726a992d756d68e807199"
+    },
+    {
+      "article": "3221",
+      "paragraph": "3221-1",
+      "tokens": 867,
+      "content_sha256": "d4f4ff342036ca5c97770053a9de19350dd5a8cef51630b6e629a316bcbe1350"
+    },
+    {
+      "article": "2430",
+      "paragraph": "2430-8",
+      "tokens": 616,
+      "content_sha256": "ed1f9a1e32b45e80f196d8660bac21e2e375654975acbd61290a5a85178adf8a"
+    },
+    {
+      "article": "5480",
+      "paragraph": "5480-1",
+      "tokens": 464,
+      "content_sha256": "33f4ba3a7b75471b88a398ac4940e9f6c7e2beadf0062cbaeb49c1ebf8bb3e0b"
+    },
+    {
+      "article": "6304",
+      "paragraph": "6304-1",
+      "tokens": 486,
+      "content_sha256": "831341158cc4a6a97c179200b7d0e88d287d818054810f910102c08fcbc576f0"
+    },
+    {
+      "article": "5546",
+      "paragraph": "5546-8",
+      "tokens": 435,
+      "content_sha256": "8df4d42effdd07804186f9811f7751413981c3cd22d7df900abd580e4845b779"
+    },
+    {
+      "article": "2455",
+      "paragraph": "2455-9",
+      "tokens": 629,
+      "content_sha256": "3d785d3b037b2975655cfe33bf4aa27af59c3503f0aa942623251154601a2b33"
+    },
+    {
+      "article": "6515",
+      "paragraph": "6515-1",
+      "tokens": 438,
+      "content_sha256": "0b212b73088498a9e5c0fa21885b637b634cc7e1509fc173859c88b3e171b7f6"
+    },
+    {
+      "article": "4913",
+      "paragraph": "4913-1",
+      "tokens": 619,
+      "content_sha256": "f0d5df44bbb5c8b8106b0e84cf7c8eb8ef5c5ac53788b484b1f0cbe3e57daaa7"
+    },
+    {
+      "article": "5771",
+      "paragraph": "5771-20",
+      "tokens": 596,
+      "content_sha256": "c5567bafe37224b750f063be1890bafae56ad01c79956670d61a6bf23edd9fad"
+    },
+    {
+      "article": "6055",
+      "paragraph": "6055-6",
+      "tokens": 653,
+      "content_sha256": "622a31fe58f109c4ce487d1dfe926fa402b1d4699070f53268cfb95040b3b4f8"
+    },
+    {
+      "article": "4912",
+      "paragraph": "4912-7",
+      "tokens": 533,
+      "content_sha256": "8a8ac70c28d528c8b9c60f5c6e0b37e3c41516580fa65cd00ae86b3a9c8ff877"
+    },
+    {
+      "article": "6020",
+      "paragraph": "6020-2",
+      "tokens": 553,
+      "content_sha256": "6e613fcbadfc55eeb365297dd5697ab581fb305536ae852d1bd3ea89f50c84ed"
+    },
+    {
+      "article": "3454",
+      "paragraph": "3454-4",
+      "tokens": 1114,
+      "content_sha256": "18690cad1626f8ee6b45bc5204265f94d2778f59b71670379ecfa335a6556805"
+    },
+    {
+      "article": "1180",
+      "paragraph": "1180-29",
+      "tokens": 440,
+      "content_sha256": "d3cd225424d56e567c1bcecd041a59be7b7c2ea53f246de552a432c7cce794ce"
+    },
+    {
+      "article": "3431",
+      "paragraph": "3431-7",
+      "tokens": 905,
+      "content_sha256": "651e22c4d53ee77e0de4f47946bbf38ffb4c170ce89d3434aabbd724cd645bbc"
+    },
+    {
+      "article": "1147",
+      "paragraph": "1147-9",
+      "tokens": 516,
+      "content_sha256": "d50a2e5f03683ba09be3233b33dad9e2358dcc3ad48803217b665b63e9c6d1ea"
+    },
+    {
+      "article": "6375",
+      "paragraph": "6375-3",
+      "tokens": 734,
+      "content_sha256": "b971cb19ae69d876d76c4df3f79ab26e8ed1f0647753900d144a52b5f61cf670"
+    },
+    {
+      "article": "4996",
+      "paragraph": "4996-1",
+      "tokens": 545,
+      "content_sha256": "5136f0766938304e484f6345a3847ad107ee5156c4fbe01f754bf2bb14d421f9"
+    },
+    {
+      "article": "1161",
+      "paragraph": "1161-4",
+      "tokens": 522,
+      "content_sha256": "fe763e5e866901efe3ee907f4c98c9994c3b975397973e47def80e1f1df53c51"
+    },
+    {
+      "article": "5698",
+      "paragraph": "5698-1",
+      "tokens": 510,
+      "content_sha256": "0ba693500a98edd17d5aa41ba978f796cf719a262a6ec50088c0a58ed5ee32f4"
+    },
+    {
+      "article": "6075",
+      "paragraph": "6075-4",
+      "tokens": 554,
+      "content_sha256": "073f8b1b891dcecb136f0560cb2793bda9bdd01e0a97619d860d072fe189817d"
+    },
+    {
+      "article": "6405",
+      "paragraph": "6405-9",
+      "tokens": 553,
+      "content_sha256": "0a509632465e5e40fa746e3d76b5502bfd35a5214a8ef13b826f29be2787d504"
+    },
+    {
+      "article": "6114",
+      "paragraph": "6114-3",
+      "tokens": 593,
+      "content_sha256": "2afaf49f2ea8fc73e2a35e0627b3104ea0928d017c78e749bfad0b33f6abb583"
+    },
+    {
+      "article": "5528",
+      "paragraph": "5528-12",
+      "tokens": 412,
+      "content_sha256": "578f0b6d6464dc852868aa5356ce53fe97900d0beb27ec8a994bf9a01defb659"
+    },
+    {
+      "article": "5626",
+      "paragraph": "5626-1",
+      "tokens": 451,
+      "content_sha256": "79a1f3905195fe3a99c94a966bf61d96f37116b3dd17c263728469dedfb6d2a0"
+    },
+    {
+      "article": "6095",
+      "paragraph": "6095-14",
+      "tokens": 661,
+      "content_sha256": "161700d316011cbb95da5faaf6c42098068cddc52c8f1522e1050f37a3037cdd"
+    },
+    {
+      "article": "2471",
+      "paragraph": "2471-12",
+      "tokens": 684,
+      "content_sha256": "88b60c094833f354f29b259fd4f84eba60a018010470cc64b78fac2b207c32fc"
+    },
+    {
+      "article": "3385",
+      "paragraph": "3385-3",
+      "tokens": 811,
+      "content_sha256": "27b8fc8729f37fc4f1ed3ddb72faaf2ba8dad1bd776affe1e11e18d887b975a8"
+    },
+    {
+      "article": "3395",
+      "paragraph": "3395-8",
+      "tokens": 1165,
+      "content_sha256": "b5836528240fa46e3618fdd5e3adfb60c169d9f71be529b6d937906d49fabc7d"
+    },
+    {
+      "article": "5597",
+      "paragraph": "5597-6",
+      "tokens": 405,
+      "content_sha256": "ed8c66784fb12452debdd867420b66d075742b1fd756fddd4b5d3e4b992395b7"
+    },
+    {
+      "article": "5637",
+      "paragraph": "5637-1",
+      "tokens": 432,
+      "content_sha256": "aa9f5e4126e991fdca627b71a968b6bbd4deef0f0fef0f98f551a384c9952f4f"
+    },
+    {
+      "article": "5418",
+      "paragraph": "5418-2",
+      "tokens": 619,
+      "content_sha256": "e532c44ac01d5504475a8d9922e9f8b34f5e45b711abc98f9c0d453bfd12b903"
+    },
+    {
+      "article": "3256",
+      "paragraph": "3256-7",
+      "tokens": 831,
+      "content_sha256": "4dd0aa2e9064a790a505be8119b570e95fcac4dfd49b2914751fc19aca1e4d3b"
+    },
+    {
+      "article": "5669",
+      "paragraph": "5669-2",
+      "tokens": 505,
+      "content_sha256": "b89a14a7b2253bc2e30b128f264b34fdf9aa1273c73eb6bd3d5a88c7a476bec0"
+    },
+    {
+      "article": "5748",
+      "paragraph": "5748-3",
+      "tokens": 497,
+      "content_sha256": "b34bbc252cc47b985cff4dea124f7579c7267076a0c37ea18d43525d60e8565d"
+    },
+    {
+      "article": "5699",
+      "paragraph": "5699-1",
+      "tokens": 586,
+      "content_sha256": "f00b15df0a06c94018b638131425e58b63c01f3a724784fccb1bd98df81c2bc0"
+    },
+    {
+      "article": "5620",
+      "paragraph": "5620-1",
+      "tokens": 487,
+      "content_sha256": "c2ca9dc591714e8d73e3800c5d253878ae1aad232c733da584ba32ce69bc4486"
+    },
+    {
+      "article": "5675",
+      "paragraph": "5675-1",
+      "tokens": 463,
+      "content_sha256": "d135125e1f244fd1529b29469034f45fd81de3b2d40cf2acbe4339502bb1491c"
+    },
+    {
+      "article": "1166",
+      "paragraph": "1166-5",
+      "tokens": 411,
+      "content_sha256": "1e7f7778bc381753f771469a0cfeba73afebcfaa2e131216e6016ee0b212c58c"
+    },
+    {
+      "article": "4893",
+      "paragraph": "4893-3",
+      "tokens": 780,
+      "content_sha256": "e55525e2fb468ece5132923819f205f36e23bd98a482af2cd034f72234af1fdf"
+    },
+    {
+      "article": "5759",
+      "paragraph": "5759-14",
+      "tokens": 439,
+      "content_sha256": "a1db0a5a9d6be3e0340aaa6d96d9bf0c5e5d60204c6c748d32506f880e63f410"
+    },
+    {
+      "article": "3316",
+      "paragraph": "3316-3",
+      "tokens": 1004,
+      "content_sha256": "61750c6fd73c47408570011a02710d711db50eba190e994982846a8d33c4a197"
+    },
+    {
+      "article": "6019",
+      "paragraph": "6019-2",
+      "tokens": 712,
+      "content_sha256": "c269d4d7d3872f571d0307c78438f9773c934a3ab4ed77ba450866f497f26b10"
+    },
+    {
+      "article": "6005",
+      "paragraph": "6005-8",
+      "tokens": 566,
+      "content_sha256": "e324afd2ed0f3e44cca17cb53aa71fd92beacaea9406275cca2918f27be901f0"
+    },
+    {
+      "article": "4997",
+      "paragraph": "4997-6",
+      "tokens": 605,
+      "content_sha256": "90942a44f34840a5dcbd8b3672aa0f41a6186c395967fa388e0b7ab4db2d86ef"
+    },
+    {
+      "article": "1152",
+      "paragraph": "1152-25",
+      "tokens": 516,
+      "content_sha256": "0e789edc666afb6eeac8675dea323fb16881314001ef2a0dd86566d225ea290e"
+    },
+    {
+      "article": "2454",
+      "paragraph": "2454-1",
+      "tokens": 578,
+      "content_sha256": "d0c56f283bc4bb63b10cb7c30cd30b21b76c46e8e32691ed203b648e2d001fac"
+    }
+  ],
+  "rejected_overlap": 0,
+  "weights": {
+    "official": "0191958e7a96ef7cd1e443d379dc2ebea90cfea72cc4450fbcb4a7b87ff945f6",
+    "fixed-19": "2b20b68bc5f3b15ac1933e0a3ba980f68aa3638869fc4ec5dcecbc58006eb0c4",
+    "fixed-47": "933e6dcb73685cda9333ad8b1c4ca06aa43ffe4a7e93a75bb1c6aae7c8f99679",
+    "fixed-83": "14dcca2bc03bae78568e8c44ebbd49b1daa91a576b72520731b2fd3e72d6b5a6",
+    "mixed-19": "f80c18c225ceabe1e01349e76f2008dbac1455c5e2111bb1a777713ace4d48ca",
+    "mixed-47": "aff457032b5a80da08727017593b4d72822052c7237a27922bd1e0667550de04",
+    "mixed-83": "4d66a7533f4c4b767cb33041f928262bb0bd296e8103d9a12cf1b06e414c0fdc"
+  },
+  "comparison": "Compare the same three fixed-340 and mixed-296/384 trained checkpoint pairs previously evaluated on the training corpus. Select 128 unique DRCD articles with genuine continuation through position 398. Exclude any 32-token span shared with the 192 continuation-training documents. The primary comparison counts premature EOS within 16 greedy tokens following 339 total input tokens. Report all three seed differences and gold-continuation NLL. Positions 256 and 383 provide context. DRCD passage ends are not annotated article endings."
+}
