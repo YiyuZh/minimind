@@ -218,11 +218,12 @@ def main():
                                               "conditions":len(row["runs"])}
     raw_spans = work / "ranked-excerpts.jsonl"
     compiled = work / "span-cases.jsonl"
-    base = {"question": "Which counter has the East value?", "sufficiency_pair_id": "window",
+    base = {"question": "What number is assigned to the East counter?", "sufficiency_pair_id": "window",
             "answer_spans": {"4": [{"source_id": "counter", "start": 9, "text": "East: 4"}]}}
     positive = dict(base, id="included", passages=[{"source_id": "counter", "start": 9, "text": "East: 4"}])
     clipped = dict(base, id="excluded", passages=[{"source_id": "counter", "start": 0, "text": "West: 4"}])
-    raw_spans.write_text("\n".join(json.dumps(row) for row in (positive, clipped))+"\n", encoding="utf8")
+    no_answer = {"id":"unanswerable","question":"What are the opening hours?","passages":clipped["passages"],"answer_spans":{}}
+    raw_spans.write_text("\n".join(json.dumps(row) for row in (positive, clipped, no_answer))+"\n", encoding="utf-8-sig")
     subprocess.run([sys.executable, str(tree/"scripts/prepare_retrieval_spans.py"), str(raw_spans), str(compiled)],
                    cwd=tree, check=True)
     base_args[2] = str(compiled)
@@ -232,7 +233,9 @@ def main():
         assert completed.returncode == 0, completed.stdout
         data = json.loads(report.read_bytes())
         report.unlink()
-        first, second = data["cases"]
+        first, second, empty = data["cases"]
+        assert empty["support_ids"] == [] and empty["answers"] == []
+        assert data["summary"]["unanswerable"]["cases"] == 1
         assert first["found_support_ids"] == ["counter@9-16"] and second["found_support_ids"] == []
         assert first["citation_labels"] == {"A":"counter@9-16"} and second["citation_labels"] == {"A":"counter@0-7"}
         assert first["runs"]["without_support"]["source_ids"] == []
@@ -240,6 +243,7 @@ def main():
         assert data["summary"]["sufficiency_pairs"]["eligible_pairs"] == 1
         assert data["settings"]["cases_sha256"] == hashlib.sha256(compiled.read_bytes()).hexdigest()
         result["offset_citations"][name] = {"complete": data["summary"]["retrieval"]["complete_cases"],
+                                            "unanswerable": data["summary"]["unanswerable"]["cases"],
                                             "pairs": data["summary"]["sufficiency_pairs"]["eligible_pairs"]}
     print(json.dumps(result))
 
