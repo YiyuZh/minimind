@@ -1,0 +1,589 @@
+{
+  "admitted": {
+    "5adea8cf55429939a52fe92d": {
+      "candidate": 1,
+      "reason": "Khalaara identifies Yo Yo Honey Singh, whose biography gives the birth date."
+    },
+    "5adf34955542993a75d26423": {
+      "candidate": 6,
+      "reason": "Margera appears on MTV, and the MTV sentence names its owner."
+    },
+    "5ae414d855429970de88d8ec": {
+      "candidate": 10,
+      "reason": "Niemeijer plays for Heracles Almelo, and the club sentence gives its founding year."
+    },
+    "5ac3e5de554299204fd21ebc": {
+      "candidate": 12,
+      "reason": "The album belongs to Boyzone, whose sales in 2013 are reported in the other sentence."
+    },
+    "5abd049d5542992ac4f381a8": {
+      "candidate": 13,
+      "reason": "Rogers is best known for Carry On, and the other sentence counts its comedy films."
+    },
+    "5adcf3a45542994ed6169c38": {
+      "candidate": 14,
+      "reason": "Baviera's 1962 film identifies Bunuel, and his biography specifies the countries."
+    },
+    "5a7ad6045542992d025e6706": {
+      "candidate": 16,
+      "reason": "Van Heusen wrote the music, and his biographical sentence counts his Academy Awards."
+    },
+    "5a7787b655429949eeb29ed3": {
+      "candidate": 17,
+      "reason": "The trilogy has a second title, under which the other sentence identifies the follow-up novel."
+    },
+    "5ac2a35055429967731025ce": {
+      "candidate": 19,
+      "reason": "Lange identifies the 2017 MLB draft, and the draft sentence gives its opening date."
+    },
+    "5a7a3dbb5542996a35c17157": {
+      "candidate": 23,
+      "reason": "The cast includes Goodman, whose biography names his Roseanne character."
+    },
+    "5a7ce444554299683c1c63c1": {
+      "candidate": 24,
+      "reason": "One record identifies Luciano by the description and the cast record names the actor portraying him."
+    },
+    "5a80b52f554299485f5986d6": {
+      "candidate": 26,
+      "reason": "The company names several directors, and the December 1935 birth date identifies the matching director."
+    },
+    "5ae0c7b055429945ae95944b": {
+      "candidate": 29,
+      "reason": "The troupe used the Rose, whose article classifies the theatre."
+    },
+    "5ab90d8955429916710eb0f1": {
+      "candidate": 31,
+      "reason": "Jones's team is the Pelicans, whose home arena is stated separately."
+    },
+    "5ac312ee5542995ef918c0ec": {
+      "candidate": 32,
+      "reason": "The novel names its author Ray, and Ray's biography supplies the nationality."
+    },
+    "5abb7d8b5542996cc5e4a006": {
+      "candidate": 33,
+      "reason": "The co-writing credit identifies Live Your Life, and the song sentence names the album."
+    },
+    "5a7dbb605542997cc2c47486": {
+      "candidate": 36,
+      "reason": "The toy uses Pop Goes the Weasel, whose Roud number is stated separately."
+    },
+    "5abd94525542992ac4f382d2": {
+      "candidate": 38,
+      "reason": "The album belongs to WINNER, whose formation by YG is reported separately."
+    },
+    "5a8f4d895542992414482a2d": {
+      "candidate": 41,
+      "reason": "The player belongs to Cruz Azul, and its club record names the league."
+    },
+    "5a86399e5542994775f60733": {
+      "candidate": 43,
+      "reason": "The documentary credits Khan, whose biography states the requested descent."
+    },
+    "5ae73d415542991e8301cc2b": {
+      "candidate": 47,
+      "reason": "The award pre-show identifies Wildest Dreams, and the song credits name its co-writers."
+    },
+    "5abffa095542990832d3a1de": {
+      "candidate": 48,
+      "reason": "The awards record names Romano as co-host, and his full name supplies the middle name."
+    },
+    "5a802bf05542992bc0c4a6b7": {
+      "candidate": 53,
+      "reason": "Decaro is Miguel's guitarist, and Miguel's record states his starting age."
+    },
+    "5a8af11a55429950cd6afc21": {
+      "candidate": 55,
+      "reason": "The conservatory record establishes Clara Schumann's place on the faculty, and her record names Brahms."
+    },
+    "5ab7452b5542992aa3b8c806": {
+      "candidate": 56,
+      "reason": "The film credits name N. T. Rama Rao, whose biography gives seven years as Chief Minister."
+    },
+    "5adc2b6255429947ff173901": {
+      "candidate": 58,
+      "reason": "The recording is attributed to Susan Boyle, whose biography calls her Scottish."
+    },
+    "5a8cefc155429941ae14df55": {
+      "candidate": 63,
+      "reason": "The book is classified as a roman a clef, and the other sentence translates the term."
+    },
+    "5adcf2b55542992c1e3a24cd": {
+      "candidate": 66,
+      "reason": "The sitcom credits Tony Robinson, whose biographical sentence counts his books."
+    },
+    "5abbf9b355429931dba145fe": {
+      "candidate": 71,
+      "reason": "The film cast includes Plummer, whose biography links the named series to Timmy Sanders."
+    },
+    "5a804e845542992bc0c4a6e9": {
+      "candidate": 72,
+      "reason": "The programming block belongs to Cartoon Network, whose founding record identifies Cohen."
+    },
+    "5abdff775542993f32c2a082": {
+      "candidate": 76,
+      "reason": "Big Fish credits Andrew Lippa with the music and lyrics, and his record gives his residency."
+    },
+    "5a80b35c5542992bc0c4a7b8": {
+      "candidate": 83,
+      "reason": "The athlete's other event is the 1500 metres, whose record dates it to 1896."
+    },
+    "5adc3aff5542996e685252eb": {
+      "candidate": 85,
+      "reason": "The cast list supplies Jacobi and his biographical sentence supplies the title Sir and full name."
+    },
+    "5a7e1a5455429965cec5ea5f": {
+      "candidate": 86,
+      "reason": "Moonlight identifies O'Loughlin, whose biography gives his Hawaii Five-0 character."
+    },
+    "5adf21bc5542993344016bf4": {
+      "candidate": 87,
+      "reason": "The album supplies the anime's title and its article gives the creator."
+    },
+    "5ae50eff55429908b6326500": {
+      "candidate": 93,
+      "reason": "The album names Little Richard, whose biography supplies the surname Penniman."
+    },
+    "5a8b46925542995d1e6f133c": {
+      "candidate": 97,
+      "reason": "The song credits Conlee as the recording artist, and his biography supplies the date."
+    },
+    "5a8313a755429954d2e2ec06": {
+      "candidate": 101,
+      "reason": "Barton's first major role identifies Lawn Dogs, and the film sentence credits Wallace."
+    },
+    "5a7f5e0455429969796c1a12": {
+      "candidate": 102,
+      "reason": "The final review identifies Saving Mr. Banks, and the film record names Hancock."
+    },
+    "5ae0ba1155429924de1b7156": {
+      "candidate": 106,
+      "reason": "The cameo list includes The Wolf of Wall Street, whose record identifies it as biographical and credits Scorsese."
+    },
+    "5a8dacf2554299068b959d91": {
+      "candidate": 107,
+      "reason": "The song identifies Motley Crue, and the other sentence dates the band's retirement."
+    },
+    "5a7fb90655429969796c1b34": {
+      "candidate": 111,
+      "reason": "The album's lineup names Muhammad Ali as drummer, and his biography gives his birth name."
+    },
+    "5adca0845542994d58a2f684": {
+      "candidate": 112,
+      "reason": "The song credits Croce and his biographical sentence dates his birth."
+    },
+    "5a80f793554299260e20a1e1": {
+      "candidate": 118,
+      "reason": "The novel has a different North American title, and its audiobook names the BBC."
+    },
+    "5a7a06485542990198eaf04e": {
+      "candidate": 119,
+      "reason": "The show identifies Ribisi as the character's actor, and the biography gives his birth date."
+    },
+    "5ac26ac15542992f1f2b38bc": {
+      "candidate": 125,
+      "reason": "The joint purchase identifies Hustle and Flow, and its film record names the dedicatee."
+    },
+    "5adc6a3b55429947ff173953": {
+      "candidate": 128,
+      "reason": "Leuwerik's best-known role identifies the Trapp film, whose article links it to the musical."
+    },
+    "5a86769c5542994775f60776": {
+      "candidate": 130,
+      "reason": "The book identifies Vonnegut, whose biography names his best-known 1969 satire."
+    },
+    "5a7cb8bc554299452d57b9be": {
+      "candidate": 131,
+      "reason": "The Eagles' home record names the stadium, whose capacity is stated separately. The Lahore Lions distractor describes a different team."
+    },
+    "5ac1846d55429964131be20b": {
+      "candidate": 132,
+      "reason": "Meurer's race record identifies the 1936 Olympics, and the event record gives the host city."
+    },
+    "5ab204795542993be8fa98ad": {
+      "candidate": 133,
+      "reason": "The short's entry identifies Make Mine Music, whose release record supplies the date."
+    },
+    "5ae365205542990afbd1e12d": {
+      "candidate": 134,
+      "reason": "The episode identifies Futurama, whose series record credits Groening."
+    },
+    "5adc6e035542994650320cec": {
+      "candidate": 135,
+      "reason": "The title game identifies the Ducks, and the team record names their second-year coach."
+    },
+    "5ab7ba7555429928e1fe38b5": {
+      "candidate": 138,
+      "reason": "The series identifies Moonrunners as its inspiration, and the film record names its star."
+    },
+    "5ae690b055429908198fa622": {
+      "candidate": 143,
+      "reason": "The player record identifies Cheshire Phoenix, whose team record gives its home city."
+    },
+    "5abd4fe05542993062266c4e": {
+      "candidate": 145,
+      "reason": "The character record identifies Salten's books, and the book record supplies his nationality."
+    }
+  },
+  "excluded": {
+    "5ab66fd355429954757d32b7": {
+      "candidate": 2,
+      "reason": "The official university answer includes a sentence-ending period."
+    },
+    "5a8a06c35542992d82986e57": {
+      "candidate": 3,
+      "reason": "Jim is already a recognizable short form of James Diamond in the value sentence."
+    },
+    "5a7e02b75542997cc2c474f3": {
+      "candidate": 4,
+      "reason": "The question misspells the film title, which is central to the link."
+    },
+    "5a7f5c9f55429969796c1a0f": {
+      "candidate": 5,
+      "reason": "A distractor already places the provincial museum in a comparison with Kunming Museum."
+    },
+    "5a71148b5542994082a3e567": {
+      "candidate": 7,
+      "reason": "The gold answer includes a sentence prefix and the question leaves the census year unspecified."
+    },
+    "5a8bb90f5542996e8ac88a02": {
+      "candidate": 8,
+      "reason": "Neither fact connects the named actor to the film, and the reference drops his surname."
+    },
+    "5ade664555429939a52fe89c": {
+      "candidate": 9,
+      "reason": "The reference includes a trailing comma outside the place name."
+    },
+    "5ae67fba5542996d980e7b9a": {
+      "candidate": 11,
+      "reason": "A song credited to an artist does not by itself establish the requested writing credit."
+    },
+    "5a81dacc55429926c1cdada0": {
+      "candidate": 15,
+      "reason": "The named score and the film title already disclose the work in the answer-bearing sentence."
+    },
+    "5a7c2f145542996dd594b8b4": {
+      "candidate": 18,
+      "reason": "The chosen sentences do not connect Heard to the film that names its director."
+    },
+    "5adface25542995ec70e906c": {
+      "candidate": 20,
+      "reason": "The value sentence repeats the named band members and identifies their bassist by itself."
+    },
+    "5abba664554299642a094b02": {
+      "candidate": 21,
+      "reason": "Working on a nominated soundtrack does not establish a personal nomination."
+    },
+    "5a8b8b3a5542995d1e6f13e5": {
+      "candidate": 22,
+      "reason": "The first sentence gives a recording debut but does not identify the singers."
+    },
+    "5ab736a65542992aa3b8c7db": {
+      "candidate": 25,
+      "reason": "The song and album share an artist but the two sentences do not establish album membership."
+    },
+    "5abccf6755429965836004ab": {
+      "candidate": 27,
+      "reason": "A distractor repeats the Mary Poppins and Travers link, and the reference gives a full date for a year question."
+    },
+    "5ab4304a55429942dd415ec5": {
+      "candidate": 28,
+      "reason": "The requested fact is a historical fugitive's destination rather than a film, artistic role or sporting fact."
+    },
+    "5ab2ac3d55429929539467ce": {
+      "candidate": 30,
+      "reason": "A distractor pairs the target club with Zwolle and the question contains a material spelling error."
+    },
+    "5ab8338155429919ba4e2260": {
+      "candidate": 34,
+      "reason": "The excerpts never explicitly connect Mark to Ian or Rob as a relative."
+    },
+    "5ab930c75542996be202043a": {
+      "candidate": 35,
+      "reason": "The value sentence names the actor, the voice role and the other sitcom on its own."
+    },
+    "5a7b1d3b5542992d025e677a": {
+      "candidate": 37,
+      "reason": "Neither sentence establishes that the described park contains a baseball park."
+    },
+    "5ac245015542992f1f2b3829": {
+      "candidate": 39,
+      "reason": "The selected sentences do not establish that Jolie directed the film."
+    },
+    "5a7a4f405542994f819ef1c0": {
+      "candidate": 40,
+      "reason": "The question treats a series title as a character and the film names two directors."
+    },
+    "5adcb7eb5542994ed6169bd0": {
+      "candidate": 42,
+      "reason": "The bridge already names the team through its standard abbreviation."
+    },
+    "5a798f8c5542994bb9457023": {
+      "candidate": 44,
+      "reason": "The question already identifies the games, year and sport in the venue sentence."
+    },
+    "5ae4f2595542990ba0bbb1a8": {
+      "candidate": 45,
+      "reason": "The value sentence independently identifies the singer through the other biographical descriptors."
+    },
+    "5a80274e5542992e7d278dfb": {
+      "candidate": 46,
+      "reason": "The tour and album titles nearly supply the link independently, with an alternate source naming the album."
+    },
+    "5ae222ec5542996483e648ff": {
+      "candidate": 49,
+      "reason": "Two distractors explicitly identify Michaels as the band's lead singer."
+    },
+    "5a81d51a55429903bc27b9d2": {
+      "candidate": 50,
+      "reason": "The question refers to a place as a sitcom cast member."
+    },
+    "5ac0060f554299012d1db578": {
+      "candidate": 51,
+      "reason": "Several works share the title Desperado and the question never identifies the artist."
+    },
+    "5a79c3785542994bb9457074": {
+      "candidate": 52,
+      "reason": "The value sentence itself states the series and its Game of Thrones adaptation."
+    },
+    "5a7224ab55429971e9dc92dd": {
+      "candidate": 54,
+      "reason": "The first distractor explicitly identifies the lead singer of Eighth Wonder."
+    },
+    "5a74512b55429974ef308bd5": {
+      "candidate": 57,
+      "reason": "The gold publisher truncates the company name given in the text."
+    },
+    "5ae803915542994a481bbe80": {
+      "candidate": 59,
+      "reason": "The opening ceremony sentence already gives an accepted form of the stadium name."
+    },
+    "5ae759b25542991e8301cc6b": {
+      "candidate": 60,
+      "reason": "The source joins two dates without a separator and the requested biography falls outside the chosen arts panel."
+    },
+    "5ab5fddb554299110f2199af": {
+      "candidate": 61,
+      "reason": "A march from the opera does not by itself establish authorship of the whole opera."
+    },
+    "5ab5d6155542997d4ad1f1fa": {
+      "candidate": 62,
+      "reason": "The album sentence does not name the compiler."
+    },
+    "5ab8effd5542991b5579f062": {
+      "candidate": 64,
+      "reason": "A business partnership does not explicitly identify whom the business is named for."
+    },
+    "5ab8756755429934fafe6dd3": {
+      "candidate": 65,
+      "reason": "The biographical sentence already links the author to her vampire romance series."
+    },
+    "5ab46f4e5542991751b4d770": {
+      "candidate": 67,
+      "reason": "The year, country and exact film genre in the question identify the film without Gibney's record."
+    },
+    "5abd0b9a5542996e802b46b7": {
+      "candidate": 68,
+      "reason": "The actor describes the character, but the selected sentence does not explicitly assign him that voice role."
+    },
+    "5adef80b5542993a75d263c4": {
+      "candidate": 69,
+      "reason": "The TV-series sentence already states both the film adaptation and the streaming service."
+    },
+    "5abf64265542997ec76fd3eb": {
+      "candidate": 70,
+      "reason": "The first sentence calls the band Dutch, directly answering the country question."
+    },
+    "5add813e5542992200553b46": {
+      "candidate": 73,
+      "reason": "The question already names the series and its title labels the release-date sentence."
+    },
+    "5ac4f2235542996feb3fe995": {
+      "candidate": 74,
+      "reason": "The excerpts do not explicitly establish the sibling relationship and the gold gives a description rather than the character name."
+    },
+    "5ae2fca555429928c423958a": {
+      "candidate": 75,
+      "reason": "The value sentence identifies both singles on the album directly."
+    },
+    "5ae779a555429952e35ea931": {
+      "candidate": 77,
+      "reason": "The question already identifies The Trial, and its film sentence gives the location."
+    },
+    "5a8760e75542996e4f3087af": {
+      "candidate": 78,
+      "reason": "The question asks for a block and a collective series but the reference gives only the block."
+    },
+    "5ae5c7fd554299546bf82f5b": {
+      "candidate": 79,
+      "reason": "The year, director, genre and co-writer given in the question identify the film in the value record."
+    },
+    "5ae0aaf455429945ae959401": {
+      "candidate": 80,
+      "reason": "The player record already gives the club name in its usual short form."
+    },
+    "5a7f567e5542992097ad2f22": {
+      "candidate": 81,
+      "reason": "This is an engine comparison, and the H-series record does not give an introduction year."
+    },
+    "5a8f23555542997ba9cb31e3": {
+      "candidate": 82,
+      "reason": "Distractors independently identify the band that released the record."
+    },
+    "5abc00ff5542993f40c73c41": {
+      "candidate": 84,
+      "reason": "The gold contest name contains an unmatched trailing quotation mark."
+    },
+    "5ae49a1855429970de88d9cc": {
+      "candidate": 88,
+      "reason": "The series record independently lists the opening film, year and the named sequel."
+    },
+    "5a8a5a1955429930ff3c0da7": {
+      "candidate": 89,
+      "reason": "The drummer worked with multiple bands and the displayed records do not assign the named location."
+    },
+    "5a75140b5542996c70cfae87": {
+      "candidate": 90,
+      "reason": "The distractors themselves identify the Cervantes novel."
+    },
+    "5ae12d5355429920d52342eb": {
+      "candidate": 91,
+      "reason": "The gold date contains a sentence-ending period."
+    },
+    "5a8cc08455429941ae14deea": {
+      "candidate": 92,
+      "reason": "The reference is a nationality adjective while the question asks for a country."
+    },
+    "5a8db916554299441c6ba057": {
+      "candidate": 94,
+      "reason": "Success in the Hindi film industry does not specify the language of a particular playback performance."
+    },
+    "5adcc6765542994d58a2f6c9": {
+      "candidate": 95,
+      "reason": "The question asks where a career began, while the gold is a film title with quotation marks."
+    },
+    "5a778ce55542995d831811c0": {
+      "candidate": 96,
+      "reason": "The bridge already names Bell's Brewery as the recording location."
+    },
+    "5ae340a85542994393b9e668": {
+      "candidate": 98,
+      "reason": "The player is linked to two clubs, including a loan, so the city is not uniquely specified."
+    },
+    "5ae33a3b5542992f92d8224a": {
+      "candidate": 99,
+      "reason": "The question asks for a sport but the reference is the name of a participant in it."
+    },
+    "5a821c95554299676cceb219": {
+      "candidate": 100,
+      "reason": "The target is a historical criminal conviction outside the arts and sports panel."
+    },
+    "5ab862b35542990e739ec8db": {
+      "candidate": 103,
+      "reason": "The displayed facts do not verify the specified birth date among several cast members."
+    },
+    "5a8e00515542995a26add454": {
+      "candidate": 104,
+      "reason": "Both the first and last names of the pivotal character are misspelled in the question."
+    },
+    "5ae5e852554299546bf82fb8": {
+      "candidate": 105,
+      "reason": "The first sentence does not name the fable and the near-identical titles leak the proposed link."
+    },
+    "5ac29a835542990b17b1542f": {
+      "candidate": 108,
+      "reason": "Two roles are explicitly given for the same actress and the reference accepts only one."
+    },
+    "5abaf6865542996cc5e49f3c": {
+      "candidate": 109,
+      "reason": "The displayed records do not establish the North Star adaptation."
+    },
+    "5adf67e95542993344016c72": {
+      "candidate": 110,
+      "reason": "The successor's record identifies both the 360 and its own debut event."
+    },
+    "5ae3376455429928c4239688": {
+      "candidate": 113,
+      "reason": "The alternate team record also links the coach to the Owls, and the 1972 team is directly identified."
+    },
+    "5a714b645542994082a3e78b": {
+      "candidate": 114,
+      "reason": "The value passage independently gives the film, the specified pair of stars and the year."
+    },
+    "5a729cc25542991f9a20c532": {
+      "candidate": 115,
+      "reason": "A distractor directly repeats the Hearst and SLA connection."
+    },
+    "5ac31b0a554299741d48a1f0": {
+      "candidate": 116,
+      "reason": "The sentences do not state that one film remakes the other."
+    },
+    "5a7df25a5542990b8f503b02": {
+      "candidate": 117,
+      "reason": "The exact award, ceremony and film answer already occur together, and the reference includes quotation marks."
+    },
+    "5a7a3a2a5542996c55b2dd41": {
+      "candidate": 120,
+      "reason": "The memoir has two named authors and the question does not distinguish them."
+    },
+    "5a7c4e655542990527d55489": {
+      "candidate": 121,
+      "reason": "The value sentence already identifies the Netflix show by Fey and supplies the title-role actor."
+    },
+    "5a8c622a554299240d9c2142": {
+      "candidate": 122,
+      "reason": "The book sentence already supplies an accepted short form of the author's name."
+    },
+    "5a79120755429974737f7966": {
+      "candidate": 123,
+      "reason": "The alternative source also names the remixed singer of the trilogy."
+    },
+    "5ab446875542990594ba9bea": {
+      "candidate": 124,
+      "reason": "The second sentence gives a first film but does not specify that he scored it."
+    },
+    "5a7d1d825542995ed0d165f5": {
+      "candidate": 126,
+      "reason": "The university is northwest of Lorman, while the question asks within which city."
+    },
+    "5ab7c3df5542993667794003": {
+      "candidate": 127,
+      "reason": "The question asks for a league, and the reference is a truncated club name."
+    },
+    "5a77c15f5542997042120b1c": {
+      "candidate": 129,
+      "reason": "The band record already identifies the musician on electronics."
+    },
+    "5adcd5005542994d58a2f6f0": {
+      "candidate": 136,
+      "reason": "A distractor explicitly calls Baseball Bugs a Bugs Bunny film."
+    },
+    "5a8a4a4055429930ff3c0d77": {
+      "candidate": 137,
+      "reason": "The soundtrack distractor independently states which film the sequel followed."
+    },
+    "5a85dfcc5542994775f60673": {
+      "candidate": 139,
+      "reason": "The cast record already gives the actor's professional name Yunho."
+    },
+    "5ae206c45542994d89d5b311": {
+      "candidate": 140,
+      "reason": "The question already names the actress and the value sentence gives multiple qualifying series."
+    },
+    "5a8f97305542997ba9cb32e3": {
+      "candidate": 141,
+      "reason": "The value sentence identifies the film through the precise year and genre in the question."
+    },
+    "5abb76fa5542992ccd8e7f48": {
+      "candidate": 142,
+      "reason": "The question supplies the film title, and the source gives two female stars without selecting a lead."
+    },
+    "5ae16bce5542997b2ef7d1e8": {
+      "candidate": 144,
+      "reason": "This is an election date outside the arts and sports panel."
+    }
+  },
+  "title_overlap": {},
+  "eligible": 766,
+  "selected_end": 145
+}

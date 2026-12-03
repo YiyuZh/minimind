@@ -1,0 +1,6 @@
+{
+  "timing": "Before inspecting HotpotQA teacher predictions or fitting the students.",
+  "purpose": "Separate source-sensitive hard labels from the changed proportion of refusals. Add one official-teacher KD arm whose hard targets are permuted within each question. The original comparisons in protocol.json remain fixed.",
+  "method": "Hash-sort the four row indices for each question by SHA256('joint-placebo-v1/'+question_id+'/'+view) and reassign the four joint targets from their original row order to those sorted slots. Keep the two exact citation-and-answer targets and two abstentions, the same real passage prompts, target lengths, seeds and update schedules. Count overlap with the correct policy. Compare the actual supervised-token exposures and report every seed.",
+  "interpretation": "Report joint KD against this count-matched control separately on all held component counts. Require gains of at least two complete questions on two seeds and no seed loss before attributing a recipe improvement to question-specific evidence."
+}

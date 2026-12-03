@@ -1,0 +1,24 @@
+{
+  "page": "https://hotpotqa.github.io/",
+  "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet",
+  "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "file": "distractor/validation-00000-of-00001.parquet",
+  "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+  "bytes": 27452575,
+  "license": "CC BY-SA 4.0",
+  "split": "distractor/validation",
+  "input_files": {
+    "held-flat-spans.jsonl": "aa1526f51cf6a7bf7dd038c60efad193bb836a829b7c0d1dec80d73bbcab9c74",
+    "held-flat.jsonl": "4db11670da39f477b235970aa3183c5e842ad2cfab2a2c6ba89e562a2d3b2741",
+    "held-joint-spans.jsonl": "23a15c90340c03f9f7707aeea3f2c4bbd3a9168c9526a0bfc9d6d603d3508d38",
+    "held.jsonl": "eaa1ffd84f039494a895a48409e35003f9394cba808b682acbedbd1172daeba0",
+    "questions.json": "f2150869bc45fa7faef1fefe189a1da85522da9c71bf484269accdabcd52b359",
+    "train-flat-spans.jsonl": "18ccc16005183f5f6f7621e4b85c8697d0c4822ba58a6d3320dc86388e5f7bc3",
+    "train-flat.jsonl": "eb535d8f02a0777cefaa99afdaa4ba03475b8e190138c8b3b8443ccdb2fee314",
+    "train-joint-spans.jsonl": "aef39b05eb1c279ee85482137847fe735ba3a134a9317c7ae687b7c8aa0c244f",
+    "train.jsonl": "d36c09eb96329fccb5c3ee1c9a9b7f041f36c586d8d11749cbe9ae5a5d433776"
+  },
+  "train_questions": 32,
+  "held_questions": 24,
+  "distinct_source_articles": 280
+}
