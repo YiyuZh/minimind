@@ -1,0 +1,39 @@
+{
+  "reference": "69b3cdcf52af321bb2ca3bca8893beed37ad2662",
+  "base_exporter": "a6a37dc6cf4dd45ea2a672c2f82397d10e77c2f2",
+  "evaluator": "c98a272779492a0f534093df92bfbafb2cc8ea16",
+  "trainer": "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f",
+  "dataset": {
+    "release": "hotpotqa/hotpot_qa",
+    "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+    "file": "distractor/validation-00000-of-00001.parquet",
+    "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+    "license": "CC BY-SA 4.0"
+  },
+  "selection": "From bridge questions in HotpotQA with exactly two supporting sentences from different articles, choose arts and sports questions with short answers, one literal answer-bearing fact, and three plausible distractor sentences without the answer. Use SHA256('minimind-joint-v1/'+id) order. Review both premises and all distractors before model outputs. Accept where both sentences connect the question to the answer, and neither remaining premise plus the distractors supports the answer by itself. Enforce distinct article titles across admitted questions (support and distractor titles). The first 32 accepted questions train the models and the next 24 evaluate them. Record admitted IDs, rejection reasons and original source coordinates.",
+  "views": "Three equal-count sources. Use one bridge sentence, one answer-bearing sentence and one distractor for complete evidence. Replace each premise separately in the same slot to construct answer-only and bridge-only inputs. For a fourth training input, display the two premises with a different distractor. For a fourth held input, replace both premises. Hash-randomize their three original ranks per question. Native source labels follow the original rank when passages are reversed.",
+  "teacher": "Use the released 198M MoE SFT checkpoint. For training-label selection, give the known answer, question and the three visible sentences. Score four single-token codes covering the three possible two-source sets or abstention. Rotate the mapping across all four codes, in both display orders. Within each display choose the highest mean log-probability over the four mappings. Require both orders to agree on the chosen set, otherwise abstain. This teacher supplies source IDs only. Student prompts never contain the gold answer. Separately measure native free generation on held questions.",
+  "drcd": "Run the same teacher on the previous 24 checked DRCD positive/negative pairs, with the three individual source options and an empty option. Separately ask the teacher to quote an exact supporting passage with the question and reference answer visible. For each source order, require a contiguous extract from the gold passage containing the registered relation phrase, or the exact refusal when evidence is missing. Keep verbatim raw replies, longest literal match classification and stop reasons.",
+  "arms": {
+    "flat_kd": "Legacy single-span alternatives and official CE+KL distillation.",
+    "joint_kd": "All necessary spans as one group and official CE+KL distillation.",
+    "teacher_kd": "Teacher-selected source pair or refusal, with the same known answer when a pair is selected, and official CE+KL distillation.",
+    "joint_ce": "Same joint hard labels with CE only."
+  },
+  "seeds": [
+    42,
+    73,
+    107
+  ],
+  "fit": {
+    "length": 512,
+    "epochs": 6,
+    "lr": 0.00012,
+    "batch_size": 4,
+    "updates": 192,
+    "warmup_ratio": 0.05,
+    "temperature": 1.5
+  },
+  "primary": "All four held views have three passages. Complete means the accepted answer with exactly both gold sentences on the positive, and an empty-source refusal for each partial and the all-distractor input, in both passage orders. Report all components. Support a default recipe only if joint KD gains at least two complete questions over flat KD and teacher KD at two of three seeds with no seed falling behind, and the supported-answer count does not fall by more than one versus either. Report the joint CE control and reference-teacher scores. Freeze the panel and training policy before looking at student replies.",
+  "compatibility": "Compare actual legacy and joint training/evaluation targets on identical HotpotQA inputs. Reproduce the prior DRCD converter outputs and fit-file hashes with the new converter/exporter."
+}
