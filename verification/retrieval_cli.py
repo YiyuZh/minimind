@@ -216,6 +216,31 @@ def main():
             assert data["summary"]["citations"][order]["crossed_answer_and_sources"] == int(crossed)
         result["answer_support_sets"][name] = {"accepted":len(row["answers"]),"visible_sources":row["found_support_ids"],
                                               "conditions":len(row["runs"])}
+    raw_spans = work / "ranked-excerpts.jsonl"
+    compiled = work / "span-cases.jsonl"
+    base = {"question": "Which counter has the East value?", "sufficiency_pair_id": "window",
+            "answer_spans": {"4": [{"source_id": "counter", "start": 9, "text": "East: 4"}]}}
+    positive = dict(base, id="included", passages=[{"source_id": "counter", "start": 9, "text": "East: 4"}])
+    clipped = dict(base, id="excluded", passages=[{"source_id": "counter", "start": 0, "text": "West: 4"}])
+    raw_spans.write_text("\n".join(json.dumps(row) for row in (positive, clipped))+"\n", encoding="utf8")
+    subprocess.run([sys.executable, str(tree/"scripts/prepare_retrieval_spans.py"), str(raw_spans), str(compiled)],
+                   cwd=tree, check=True)
+    base_args[2] = str(compiled)
+    result["offset_citations"] = {}
+    for name, extra in (("native", native_args), ("transformers", ["--load_from", str(hf)])):
+        completed = run(tree, [*extra,"--retrieval_citations","local"])
+        assert completed.returncode == 0, completed.stdout
+        data = json.loads(report.read_bytes())
+        report.unlink()
+        first, second = data["cases"]
+        assert first["found_support_ids"] == ["counter@9-16"] and second["found_support_ids"] == []
+        assert first["citation_labels"] == {"A":"counter@9-16"} and second["citation_labels"] == {"A":"counter@0-7"}
+        assert first["runs"]["without_support"]["source_ids"] == []
+        assert second["runs"]["without_support"]["source_ids"] == ["counter@0-7"]
+        assert data["summary"]["sufficiency_pairs"]["eligible_pairs"] == 1
+        assert data["settings"]["cases_sha256"] == hashlib.sha256(compiled.read_bytes()).hexdigest()
+        result["offset_citations"][name] = {"complete": data["summary"]["retrieval"]["complete_cases"],
+                                            "pairs": data["summary"]["sufficiency_pairs"]["eligible_pairs"]}
     print(json.dumps(result))
 
 
