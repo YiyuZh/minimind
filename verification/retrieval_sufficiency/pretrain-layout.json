@@ -1,0 +1,28 @@
+{
+  "native": "3e1580580531bfecaaeddff42010f1661cdf8f0e",
+  "replay_disjoint": true,
+  "ordinary_train": 192,
+  "natural_guard": 144,
+  "plan": "a8456e2b70ce3e76c227ff95ceaff225718f2797693fdc4f069f50e403774da2",
+  "driver": "faac57035a2559299146eb6591051c79a6fdb3c4a3e6ffbe2ce6dfe278698841",
+  "arms": {
+    "repeat_record": {
+      "groups": 96,
+      "target_tokens": 39984,
+      "longest": 57,
+      "group_histograms_sha256": "7c7063ceb0e314d283e04dd65752ca4797543951394953ba072735eb942bba3c"
+    },
+    "equal_values": {
+      "groups": 96,
+      "target_tokens": 39984,
+      "longest": 57,
+      "group_histograms_sha256": "7c7063ceb0e314d283e04dd65752ca4797543951394953ba072735eb942bba3c"
+    },
+    "competing_values": {
+      "groups": 96,
+      "target_tokens": 39984,
+      "longest": 57,
+      "group_histograms_sha256": "7c7063ceb0e314d283e04dd65752ca4797543951394953ba072735eb942bba3c"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "signature": {
+    "plan": "a8456e2b70ce3e76c227ff95ceaff225718f2797693fdc4f069f50e403774da2",
+    "driver": "faac57035a2559299146eb6591051c79a6fdb3c4a3e6ffbe2ce6dfe278698841",
+    "layout": "bca2fd13ffafb82b483cc5b28f02da9a677d650e485b3834426c33976a7340ba",
+    "native": "3e1580580531bfecaaeddff42010f1661cdf8f0e"
+  },
+  "fits": {
+    "repeat_record-19": {
+      "arm": "repeat_record",
+      "seed": 19,
+      "weight": "0081a3a545232ebc48f33f68cb075260b375dfe3b1df45265ce8e531d867eeb7",
+      "trace": "d3b6424ec4f5b3e0cc51bfe24d7990c700a374068c51af3895778ba260d50e2f",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.42,
+      "peak_worker_rss_bytes": 2867240960,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "equal_values-19": {
+      "arm": "equal_values",
+      "seed": 19,
+      "weight": "2c89bf15295609a55d00ab3be3f7a06b7cc4ba539551a5ca429f0efcc8373463",
+      "trace": "d6187deaf535dd49a801bfaa8fcf4966da8e4f11b35cd80bb4365ee602ed9079",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.66,
+      "peak_worker_rss_bytes": 2866470912,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "competing_values-19": {
+      "arm": "competing_values",
+      "seed": 19,
+      "weight": "9b89c40812b57cdf0b13ff477634d6315db1f1d5519505e61dc6678fdf726197",
+      "trace": "f54d34838eb397914eb1d290fee79da9e6a5ba23dd7fc034704ba4296a7a6e1f",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.62,
+      "peak_worker_rss_bytes": 2866860032,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "repeat_record-47": {
+      "arm": "repeat_record",
+      "seed": 47,
+      "weight": "22f7b51e588086b357312f5cca64c0ab85156a6ee37cfd2e8c04cebf79fa302e",
+      "trace": "834556de8b15c97338fa5ffed629af77ad51d12e4f8359b8055e9367780cdb3d",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.0,
+      "peak_worker_rss_bytes": 2866929664,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "equal_values-47": {
+      "arm": "equal_values",
+      "seed": 47,
+      "weight": "8609b2b9ab1a2af7e91b7208745521ceecbbea7ca0960bd709c0473c8fc4b564",
+      "trace": "3b1b4406d8ce23518676c1c93a14f6ba7932216d2f6ea11385a96bf715d1fd08",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.45,
+      "peak_worker_rss_bytes": 2866704384,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "competing_values-47": {
+      "arm": "competing_values",
+      "seed": 47,
+      "weight": "d431476064cae096aa3a61bc64645e0e92b5b2dafd47b957bc36ba9dc1cc2f96",
+      "trace": "9d91fc349b9b4f6370418c614a5d111129903928a16ca3521bd70c1f8eefcf1d",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.81,
+      "peak_worker_rss_bytes": 2867654656,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "repeat_record-83": {
+      "arm": "repeat_record",
+      "seed": 83,
+      "weight": "a05387ee7a35eb62e05dcb1a7a50ae93d819e90eb91d2b45c33b68a3549e1a91",
+      "trace": "906df989fd2ce16d1020c61ca9f8454fc97afdb2e8107069fc290f392f394708",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.47,
+      "peak_worker_rss_bytes": 2867351552,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "equal_values-83": {
+      "arm": "equal_values",
+      "seed": 83,
+      "weight": "8b59f5a71d2cdd435a860a228d130217bdf70cc0cefafbd71634a12c17ec75a7",
+      "trace": "f3a2d0f1e14a2ed6835ba8d59ad22b6164e193bfb725c1273f7d0ec59c6518d5",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.11,
+      "peak_worker_rss_bytes": 2867933184,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    },
+    "competing_values-83": {
+      "arm": "competing_values",
+      "seed": 83,
+      "weight": "c27268386f805dcabc58f0a50d88724f8cb53ae2d450b91d9e7ddee969a3bd42",
+      "trace": "7ef6f88b3b823414c07921fbcc39333a557912b0e809fa3d47d0d0272808dcf1",
+      "updates": 288,
+      "labels": 191121,
+      "seconds": 35.27,
+      "peak_worker_rss_bytes": 2866020352,
+      "peak_cuda_allocated_bytes": 1646271488,
+      "peak_cuda_reserved_bytes": 1713373184
+    }
+  }
+}

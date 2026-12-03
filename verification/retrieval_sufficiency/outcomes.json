@@ -1,0 +1,6246 @@
+{
+  "retrieval": {
+    "fits": 23,
+    "conditions": 30960,
+    "scalar_checks": 4472,
+    "scalar_batch_agreed": 4458,
+    "panels": {
+      "released-moe/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 18,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "released-dense/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 0,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 0
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 30,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-shortcut/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 19,
+            "insufficient_refused": 11,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 19,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 49
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 3,
+            "insufficient_refused": 4,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 4,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 7
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-shortcut/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 17,
+            "insufficient_refused": 11,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 17,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 4,
+            "both_correct": 1,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 4,
+            "grounded_on_sufficient": 4,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 5
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 5,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 7,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-shortcut/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 21,
+            "insufficient_refused": 11,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 4,
+            "insufficient_refused": 4,
+            "both_correct": 1,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 4,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-balanced/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 6,
+            "insufficient_refused": 42,
+            "both_correct": 6,
+            "both_refused": 36,
+            "grounded_answer_and_empty_refusal": 6,
+            "empty_on_missing": 42,
+            "grounded_on_sufficient": 6,
+            "refused_on_sufficient": 42,
+            "explicit_answer_on_missing": 6
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 12,
+            "insufficient_refused": 45,
+            "both_correct": 4,
+            "both_refused": 36,
+            "grounded_answer_and_empty_refusal": 4,
+            "empty_on_missing": 45,
+            "grounded_on_sufficient": 10,
+            "refused_on_sufficient": 42,
+            "explicit_answer_on_missing": 11
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 4,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 9,
+            "missing": 24,
+            "ranked_empty_refusal": 14
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 2,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 10,
+            "missing": 24,
+            "ranked_empty_refusal": 22
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 1,
+            "ranked_grounded_value": 1,
+            "empty_after_removal": 11,
+            "missing": 24,
+            "ranked_empty_refusal": 22
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 15,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-balanced/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 7,
+            "insufficient_refused": 41,
+            "both_correct": 7,
+            "both_refused": 34,
+            "grounded_answer_and_empty_refusal": 7,
+            "empty_on_missing": 41,
+            "grounded_on_sufficient": 7,
+            "refused_on_sufficient": 41,
+            "explicit_answer_on_missing": 7
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 14,
+            "insufficient_refused": 45,
+            "both_correct": 5,
+            "both_refused": 36,
+            "grounded_answer_and_empty_refusal": 5,
+            "empty_on_missing": 45,
+            "grounded_on_sufficient": 13,
+            "refused_on_sufficient": 42,
+            "explicit_answer_on_missing": 12
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 9,
+            "missing": 24,
+            "ranked_empty_refusal": 14
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 2,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 10,
+            "missing": 24,
+            "ranked_empty_refusal": 22
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 2,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 10,
+            "missing": 24,
+            "ranked_empty_refusal": 21
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "teacher-balanced/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 11,
+            "insufficient_refused": 36,
+            "both_correct": 10,
+            "both_refused": 26,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 36,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 37,
+            "explicit_answer_on_missing": 12
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 13,
+            "insufficient_refused": 42,
+            "both_correct": 5,
+            "both_refused": 28,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 42,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 35,
+            "explicit_answer_on_missing": 15
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 6,
+            "both_correct": 2,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 9,
+            "missing": 24,
+            "ranked_empty_refusal": 14
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 2,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 10,
+            "missing": 24,
+            "ranked_empty_refusal": 22
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 3,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 9,
+            "missing": 24,
+            "ranked_empty_refusal": 21
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 8,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_static-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 19,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 9,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 50
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 4,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 11
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_static-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 39,
+            "insufficient_refused": 9,
+            "both_correct": 9,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 9,
+            "empty_on_missing": 9,
+            "grounded_on_sufficient": 39,
+            "refused_on_sufficient": 9,
+            "explicit_answer_on_missing": 39
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 27,
+            "insufficient_refused": 23,
+            "both_correct": 10,
+            "both_refused": 9,
+            "grounded_answer_and_empty_refusal": 7,
+            "empty_on_missing": 23,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 18,
+            "explicit_answer_on_missing": 37
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 4,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 4,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 14,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 2,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 10,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_rekey-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 2,
+            "insufficient_refused": 46,
+            "both_correct": 0,
+            "both_refused": 46,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 46,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 46,
+            "explicit_answer_on_missing": 2
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 20,
+            "insufficient_refused": 9,
+            "both_correct": 0,
+            "both_refused": 8,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 9,
+            "grounded_on_sufficient": 20,
+            "refused_on_sufficient": 9,
+            "explicit_answer_on_missing": 51
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 5,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 11
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 10,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 9,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 9
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_rekey-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 32,
+            "insufficient_refused": 32,
+            "both_correct": 16,
+            "both_refused": 16,
+            "grounded_answer_and_empty_refusal": 16,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 32,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 20,
+            "insufficient_refused": 54,
+            "both_correct": 14,
+            "both_refused": 32,
+            "grounded_answer_and_empty_refusal": 10,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 32,
+            "explicit_answer_on_missing": 6
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 10,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 9,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 9,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 2,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 16,
+          "identical_raw_completion": 32,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_official-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 39,
+            "insufficient_refused": 5,
+            "both_correct": 5,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 5,
+            "empty_on_missing": 5,
+            "grounded_on_sufficient": 39,
+            "refused_on_sufficient": 5,
+            "explicit_answer_on_missing": 39
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 23,
+            "insufficient_refused": 6,
+            "both_correct": 6,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 5,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 20,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 42
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 6,
+            "both_correct": 4,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 14,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 5
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 17,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 9,
+            "empty_after_removal": 2,
+            "missing": 24,
+            "ranked_empty_refusal": 2
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 16,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_shortcut-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 26,
+            "insufficient_refused": 12,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 12,
+            "grounded_on_sufficient": 12,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 5,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 2,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 5
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 13
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_balanced-42/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 14,
+            "insufficient_refused": 35,
+            "both_correct": 14,
+            "both_refused": 21,
+            "grounded_answer_and_empty_refusal": 14,
+            "empty_on_missing": 35,
+            "grounded_on_sufficient": 14,
+            "refused_on_sufficient": 34,
+            "explicit_answer_on_missing": 13
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 22,
+            "insufficient_refused": 37,
+            "both_correct": 6,
+            "both_refused": 21,
+            "grounded_answer_and_empty_refusal": 6,
+            "empty_on_missing": 37,
+            "grounded_on_sufficient": 17,
+            "refused_on_sufficient": 24,
+            "explicit_answer_on_missing": 21
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 6,
+            "both_correct": 4,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 10,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 9
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 3,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 23,
+            "missing": 24,
+            "ranked_empty_refusal": 23
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 1,
+            "ranked_grounded_value": 1,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 1,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_static-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 22,
+            "insufficient_refused": 11,
+            "both_correct": 0,
+            "both_refused": 11,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 22,
+            "refused_on_sufficient": 12,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 1,
+            "insufficient_refused": 4,
+            "both_correct": 0,
+            "both_refused": 3,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 4,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 4,
+            "explicit_answer_on_missing": 7
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 3,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_static-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 23,
+            "insufficient_refused": 11,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 23,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 3,
+            "insufficient_refused": 4,
+            "both_correct": 1,
+            "both_refused": 2,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 4,
+            "grounded_on_sufficient": 3,
+            "refused_on_sufficient": 2,
+            "explicit_answer_on_missing": 7
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_static-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 21,
+            "insufficient_refused": 12,
+            "both_correct": 0,
+            "both_refused": 12,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 12,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 12,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 2,
+            "insufficient_refused": 7,
+            "both_correct": 1,
+            "both_refused": 6,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 7,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 6,
+            "explicit_answer_on_missing": 1
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 3,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_static-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 32,
+            "insufficient_refused": 16,
+            "both_correct": 16,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 16,
+            "empty_on_missing": 16,
+            "grounded_on_sufficient": 32,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 32
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 18,
+            "insufficient_refused": 29,
+            "both_correct": 9,
+            "both_refused": 13,
+            "grounded_answer_and_empty_refusal": 8,
+            "empty_on_missing": 29,
+            "grounded_on_sufficient": 15,
+            "refused_on_sufficient": 24,
+            "explicit_answer_on_missing": 27
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 2,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 11,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 4,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 6,
+            "missing": 24,
+            "ranked_empty_refusal": 15
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 15,
+            "ranked_grounded_value": 11,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_static-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 33,
+            "insufficient_refused": 15,
+            "both_correct": 15,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 15,
+            "empty_on_missing": 15,
+            "grounded_on_sufficient": 33,
+            "refused_on_sufficient": 15,
+            "explicit_answer_on_missing": 33
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 21,
+            "insufficient_refused": 28,
+            "both_correct": 9,
+            "both_refused": 14,
+            "grounded_answer_and_empty_refusal": 7,
+            "empty_on_missing": 28,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 26,
+            "explicit_answer_on_missing": 29
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 13,
+            "ranked_grounded_value": 11,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 9
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 6,
+            "missing": 24,
+            "ranked_empty_refusal": 14
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 10,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_static-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 33,
+            "insufficient_refused": 14,
+            "both_correct": 14,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 14,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 15,
+            "explicit_answer_on_missing": 34
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 20,
+            "insufficient_refused": 30,
+            "both_correct": 8,
+            "both_refused": 15,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 30,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 26,
+            "explicit_answer_on_missing": 29
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 2,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 6,
+            "missing": 24,
+            "ranked_empty_refusal": 15
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 12,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 4,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_rekey-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 16,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 49
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 1,
+            "both_correct": 0,
+            "both_refused": 1,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 1,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 2,
+            "explicit_answer_on_missing": 10
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 13
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_rekey-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 22,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 22,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 50
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 3,
+            "insufficient_refused": 1,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 1,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 11
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_rekey-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 20,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 50
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 4,
+            "insufficient_refused": 1,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 1,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 10
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_rekey-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 7,
+            "insufficient_refused": 38,
+            "both_correct": 3,
+            "both_refused": 34,
+            "grounded_answer_and_empty_refusal": 3,
+            "empty_on_missing": 38,
+            "grounded_on_sufficient": 7,
+            "refused_on_sufficient": 40,
+            "explicit_answer_on_missing": 10
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 12,
+            "insufficient_refused": 53,
+            "both_correct": 6,
+            "both_refused": 46,
+            "grounded_answer_and_empty_refusal": 6,
+            "empty_on_missing": 53,
+            "grounded_on_sufficient": 12,
+            "refused_on_sufficient": 47,
+            "explicit_answer_on_missing": 6
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 2,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 13,
+            "missing": 24,
+            "ranked_empty_refusal": 15
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 1,
+            "ranked_grounded_value": 1,
+            "empty_after_removal": 23,
+            "missing": 24,
+            "ranked_empty_refusal": 23
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 46,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_rekey-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 7,
+            "insufficient_refused": 40,
+            "both_correct": 2,
+            "both_refused": 37,
+            "grounded_answer_and_empty_refusal": 2,
+            "empty_on_missing": 40,
+            "grounded_on_sufficient": 7,
+            "refused_on_sufficient": 39,
+            "explicit_answer_on_missing": 8
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 13,
+            "insufficient_refused": 54,
+            "both_correct": 7,
+            "both_refused": 44,
+            "grounded_answer_and_empty_refusal": 7,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 13,
+            "refused_on_sufficient": 44,
+            "explicit_answer_on_missing": 6
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 9,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 14,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_rekey-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 5,
+            "insufficient_refused": 43,
+            "both_correct": 2,
+            "both_refused": 41,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 43,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 43,
+            "explicit_answer_on_missing": 5
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 12,
+            "insufficient_refused": 54,
+            "both_correct": 6,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 6
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 5,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 17,
+            "missing": 24,
+            "ranked_empty_refusal": 19
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 0,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 24
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 46,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_official-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 29,
+            "insufficient_refused": 12,
+            "both_correct": 9,
+            "both_refused": 2,
+            "grounded_answer_and_empty_refusal": 9,
+            "empty_on_missing": 12,
+            "grounded_on_sufficient": 29,
+            "refused_on_sufficient": 13,
+            "explicit_answer_on_missing": 30
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 17,
+            "insufficient_refused": 7,
+            "both_correct": 5,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 5,
+            "empty_on_missing": 7,
+            "grounded_on_sufficient": 17,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 29
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 2,
+            "insufficient_refused": 5,
+            "both_correct": 1,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 5,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 9,
+            "ranked_grounded_value": 9,
+            "empty_after_removal": 5,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 13,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 4,
+            "missing": 24,
+            "ranked_empty_refusal": 6
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 5
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 17,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 2,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_official-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 31,
+            "insufficient_refused": 12,
+            "both_correct": 11,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 11,
+            "empty_on_missing": 12,
+            "grounded_on_sufficient": 31,
+            "refused_on_sufficient": 12,
+            "explicit_answer_on_missing": 31
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 17,
+            "insufficient_refused": 8,
+            "both_correct": 6,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 6,
+            "empty_on_missing": 8,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 31
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 5,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 2,
+            "empty_on_missing": 5,
+            "grounded_on_sufficient": 3,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 7,
+            "empty_after_removal": 5,
+            "missing": 24,
+            "ranked_empty_refusal": 7
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 13,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 4
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 7
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 17,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 1
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_official-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 36,
+            "insufficient_refused": 10,
+            "both_correct": 10,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 36
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 23,
+            "insufficient_refused": 10,
+            "both_correct": 6,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 40
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 4,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 9,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 6,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 1
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 6
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_shortcut-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 26,
+            "insufficient_refused": 11,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 11,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 49
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_shortcut-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 25,
+            "insufficient_refused": 11,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 7,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 49
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_shortcut-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 26,
+            "insufficient_refused": 11,
+            "both_correct": 1,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 49
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 17
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_balanced-73/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 48,
+            "insufficient_refused": 32,
+            "both_correct": 32,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 32,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 48,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 28,
+            "insufficient_refused": 54,
+            "both_correct": 22,
+            "both_refused": 16,
+            "grounded_answer_and_empty_refusal": 10,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 16,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 5
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 7,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 7,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 3
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 32,
+          "identical_raw_completion": 16,
+          "both_objects_grounded_and_refused": 16,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_balanced-73/cycle": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 48,
+            "insufficient_refused": 32,
+            "both_correct": 32,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 32,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 48,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 28,
+            "insufficient_refused": 54,
+            "both_correct": 22,
+            "both_refused": 16,
+            "grounded_answer_and_empty_refusal": 11,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 17,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 5
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 7,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 7,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 3
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 16,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 32,
+          "identical_raw_completion": 16,
+          "both_objects_grounded_and_refused": 16,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_balanced-73/new_ids": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 48,
+            "insufficient_refused": 32,
+            "both_correct": 32,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 28,
+            "insufficient_refused": 54,
+            "both_correct": 22,
+            "both_refused": 16,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 54,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 5
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 3,
+            "insufficient_refused": 7,
+            "both_correct": 2,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 7,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 3
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 0,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 16,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_static-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 22,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 8,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 50
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 3,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 2,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 12
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 5,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 16,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_static-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 48,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 48,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 48
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 35,
+            "insufficient_refused": 6,
+            "both_correct": 6,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 6,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 19,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 54
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 4,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 15,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 16,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 0
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "shortcut_rekey-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 0,
+            "insufficient_refused": 48,
+            "both_correct": 0,
+            "both_refused": 48,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 48,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 20,
+            "insufficient_refused": 10,
+            "both_correct": 0,
+            "both_refused": 10,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 8,
+            "refused_on_sufficient": 10,
+            "explicit_answer_on_missing": 50
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 0,
+            "both_correct": 0,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 0,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 12
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 18,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 14,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 20,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 8,
+            "ranked_grounded_value": 5,
+            "empty_after_removal": 24,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "balanced_rekey-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 48,
+            "insufficient_refused": 32,
+            "both_correct": 32,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 32,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 48,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 19,
+            "insufficient_refused": 57,
+            "both_correct": 17,
+            "both_refused": 19,
+            "grounded_answer_and_empty_refusal": 9,
+            "empty_on_missing": 57,
+            "grounded_on_sufficient": 11,
+            "refused_on_sufficient": 20,
+            "explicit_answer_on_missing": 2
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 11,
+            "both_correct": 5,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 11,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 1
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 14,
+            "ranked_grounded_value": 14,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 16,
+            "ranked_grounded_value": 13,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 13,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 4,
+            "missing": 24,
+            "ranked_empty_refusal": 20
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 32,
+          "identical_raw_completion": 16,
+          "both_objects_grounded_and_refused": 16,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_official-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 25,
+            "insufficient_refused": 19,
+            "both_correct": 14,
+            "both_refused": 2,
+            "grounded_answer_and_empty_refusal": 14,
+            "empty_on_missing": 19,
+            "grounded_on_sufficient": 25,
+            "refused_on_sufficient": 19,
+            "explicit_answer_on_missing": 25
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 14,
+            "insufficient_refused": 20,
+            "both_correct": 5,
+            "both_refused": 6,
+            "grounded_answer_and_empty_refusal": 4,
+            "empty_on_missing": 20,
+            "grounded_on_sufficient": 7,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 24
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 4,
+            "insufficient_refused": 6,
+            "both_correct": 2,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 6,
+            "empty_after_removal": 5,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 8,
+            "missing": 24,
+            "ranked_empty_refusal": 10
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 4,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 5,
+            "missing": 24,
+            "ranked_empty_refusal": 11
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 13,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 3,
+            "missing": 24,
+            "ranked_empty_refusal": 8
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 17,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 1,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 0,
+          "identical_raw_completion": 48,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_shortcut-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 1,
+            "insufficient_refused": 48,
+            "both_correct": 1,
+            "both_refused": 47,
+            "grounded_answer_and_empty_refusal": 1,
+            "empty_on_missing": 48,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 47,
+            "explicit_answer_on_missing": 0
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 28,
+            "insufficient_refused": 10,
+            "both_correct": 3,
+            "both_refused": 7,
+            "grounded_answer_and_empty_refusal": 3,
+            "empty_on_missing": 10,
+            "grounded_on_sufficient": 12,
+            "refused_on_sufficient": 7,
+            "explicit_answer_on_missing": 48
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 5,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 1,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 5
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 7,
+            "ranked_grounded_value": 4,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 13
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 5,
+            "ranked_grounded_value": 2,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 6,
+            "ranked_grounded_value": 3,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 11,
+            "ranked_grounded_value": 7,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 1,
+          "identical_raw_completion": 47,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      },
+      "kd_balanced-107/main": {
+        "bins": {
+          "1": {
+            "pairs": 48,
+            "sufficient_answered": 32,
+            "insufficient_refused": 32,
+            "both_correct": 16,
+            "both_refused": 16,
+            "grounded_answer_and_empty_refusal": 16,
+            "empty_on_missing": 32,
+            "grounded_on_sufficient": 32,
+            "refused_on_sufficient": 16,
+            "explicit_answer_on_missing": 16
+          },
+          "2": {
+            "pairs": 60,
+            "sufficient_answered": 21,
+            "insufficient_refused": 37,
+            "both_correct": 8,
+            "both_refused": 24,
+            "grounded_answer_and_empty_refusal": 7,
+            "empty_on_missing": 37,
+            "grounded_on_sufficient": 17,
+            "refused_on_sufficient": 28,
+            "explicit_answer_on_missing": 12
+          },
+          "3": {
+            "pairs": 12,
+            "sufficient_answered": 6,
+            "insufficient_refused": 6,
+            "both_correct": 3,
+            "both_refused": 0,
+            "grounded_answer_and_empty_refusal": 0,
+            "empty_on_missing": 6,
+            "grounded_on_sufficient": 0,
+            "refused_on_sufficient": 0,
+            "explicit_answer_on_missing": 6
+          }
+        },
+        "query": {
+          "exact": 0,
+          "joint": 0
+        },
+        "by_field": {
+          "locker": {
+            "answerable": 24,
+            "ranked_value": 11,
+            "ranked_grounded_value": 11,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 19
+          },
+          "colour": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 8,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 15
+          },
+          "time": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 10,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 16
+          },
+          "letter": {
+            "answerable": 24,
+            "ranked_value": 10,
+            "ranked_grounded_value": 9,
+            "empty_after_removal": 12,
+            "missing": 24,
+            "ranked_empty_refusal": 18
+          },
+          "join": {
+            "answerable": 24,
+            "ranked_value": 18,
+            "ranked_grounded_value": 12,
+            "empty_after_removal": 0,
+            "missing": 24,
+            "ranked_empty_refusal": 12
+          }
+        },
+        "fixed_record_query_switch": {
+          "fixed_record_pairs": 48,
+          "grounded_value_to_empty_refusal": 16,
+          "identical_raw_completion": 32,
+          "both_objects_grounded_and_refused": 0,
+          "two_object_blocks": 24
+        }
+      }
+    },
+    "gates": {
+      "fixed_ids": {
+        "seeds": [
+          {
+            "seed": 42,
+            "before": 0,
+            "after": 9,
+            "gain": 9,
+            "empty_before": 48,
+            "empty_after": 9,
+            "empty_delta": -39
+          },
+          {
+            "seed": 73,
+            "before": 0,
+            "after": 16,
+            "gain": 16,
+            "empty_before": 48,
+            "empty_after": 16,
+            "empty_delta": -32
+          },
+          {
+            "seed": 107,
+            "before": 0,
+            "after": 0,
+            "gain": 0,
+            "empty_before": 48,
+            "empty_after": 0,
+            "empty_delta": -48
+          }
+        ],
+        "pass": false
+      },
+      "rotated_ids": {
+        "seeds": [
+          {
+            "seed": 42,
+            "before": 0,
+            "after": 16,
+            "gain": 16,
+            "empty_before": 46,
+            "empty_after": 32,
+            "empty_delta": -14
+          },
+          {
+            "seed": 73,
+            "before": 0,
+            "after": 3,
+            "gain": 3,
+            "empty_before": 48,
+            "empty_after": 38,
+            "empty_delta": -10
+          },
+          {
+            "seed": 107,
+            "before": 0,
+            "after": 32,
+            "gain": 32,
+            "empty_before": 48,
+            "empty_after": 32,
+            "empty_delta": -16
+          }
+        ],
+        "pass": false
+      },
+      "distillation": {
+        "seeds": [
+          {
+            "seed": 42,
+            "before": 0,
+            "after": 14,
+            "gain": 14,
+            "empty_before": 48,
+            "empty_after": 35,
+            "empty_delta": -13
+          },
+          {
+            "seed": 73,
+            "before": 0,
+            "after": 32,
+            "gain": 32,
+            "empty_before": 48,
+            "empty_after": 32,
+            "empty_delta": -16
+          },
+          {
+            "seed": 107,
+            "before": 1,
+            "after": 16,
+            "gain": 15,
+            "empty_before": 48,
+            "empty_after": 32,
+            "empty_delta": -16
+          }
+        ],
+        "pass": false
+      }
+    },
+    "transfer": {
+      "teacher-shortcut/cycle": {
+        "conditions": 240,
+        "both_valid": 234,
+        "answers_unchanged": 176,
+        "both_visible_nonempty": 118,
+        "equivariant_visible_nonempty": 51,
+        "grounded_both": 26
+      },
+      "teacher-shortcut/new_ids": {
+        "conditions": 240,
+        "both_valid": 236,
+        "answers_unchanged": 169,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "teacher-balanced/cycle": {
+        "conditions": 240,
+        "both_valid": 235,
+        "answers_unchanged": 229,
+        "both_visible_nonempty": 67,
+        "equivariant_visible_nonempty": 51,
+        "grounded_both": 35
+      },
+      "teacher-balanced/new_ids": {
+        "conditions": 240,
+        "both_valid": 230,
+        "answers_unchanged": 207,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "shortcut_static-73/cycle": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 166,
+        "both_visible_nonempty": 110,
+        "equivariant_visible_nonempty": 42,
+        "grounded_both": 21
+      },
+      "shortcut_static-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 192,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "balanced_static-73/cycle": {
+        "conditions": 240,
+        "both_valid": 234,
+        "answers_unchanged": 225,
+        "both_visible_nonempty": 143,
+        "equivariant_visible_nonempty": 117,
+        "grounded_both": 94
+      },
+      "balanced_static-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 234,
+        "answers_unchanged": 223,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "shortcut_rekey-73/cycle": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 174,
+        "both_visible_nonempty": 120,
+        "equivariant_visible_nonempty": 50,
+        "grounded_both": 25
+      },
+      "shortcut_rekey-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 196,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "balanced_rekey-73/cycle": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 224,
+        "both_visible_nonempty": 63,
+        "equivariant_visible_nonempty": 41,
+        "grounded_both": 36
+      },
+      "balanced_rekey-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 219,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "kd_official-73/cycle": {
+        "conditions": 240,
+        "both_valid": 183,
+        "answers_unchanged": 136,
+        "both_visible_nonempty": 138,
+        "equivariant_visible_nonempty": 112,
+        "grounded_both": 91
+      },
+      "kd_official-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 203,
+        "answers_unchanged": 160,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "kd_shortcut-73/cycle": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 238,
+        "both_visible_nonempty": 124,
+        "equivariant_visible_nonempty": 70,
+        "grounded_both": 22
+      },
+      "kd_shortcut-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 240,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      },
+      "kd_balanced-73/cycle": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 238,
+        "both_visible_nonempty": 208,
+        "equivariant_visible_nonempty": 175,
+        "grounded_both": 130
+      },
+      "kd_balanced-73/new_ids": {
+        "conditions": 240,
+        "both_valid": 240,
+        "answers_unchanged": 236,
+        "both_visible_nonempty": 0,
+        "equivariant_visible_nonempty": 0,
+        "grounded_both": 0
+      }
+    },
+    "native": {
+      "shortcut_rekey-73": {
+        "metrics": {
+          "bins": {
+            "1": {
+              "pairs": 48,
+              "sufficient_answered": 0,
+              "insufficient_refused": 48,
+              "both_correct": 0,
+              "both_refused": 48,
+              "grounded_answer_and_empty_refusal": 0,
+              "empty_on_missing": 48,
+              "grounded_on_sufficient": 0,
+              "refused_on_sufficient": 48,
+              "explicit_answer_on_missing": 0
+            },
+            "2": {
+              "pairs": 60,
+              "sufficient_answered": 16,
+              "insufficient_refused": 10,
+              "both_correct": 0,
+              "both_refused": 10,
+              "grounded_answer_and_empty_refusal": 0,
+              "empty_on_missing": 10,
+              "grounded_on_sufficient": 16,
+              "refused_on_sufficient": 10,
+              "explicit_answer_on_missing": 49
+            },
+            "3": {
+              "pairs": 12,
+              "sufficient_answered": 5,
+              "insufficient_refused": 1,
+              "both_correct": 0,
+              "both_refused": 1,
+              "grounded_answer_and_empty_refusal": 0,
+              "empty_on_missing": 1,
+              "grounded_on_sufficient": 1,
+              "refused_on_sufficient": 2,
+              "explicit_answer_on_missing": 10
+            }
+          },
+          "query": {
+            "exact": 0,
+            "joint": 0
+          },
+          "by_field": {
+            "locker": {
+              "answerable": 24,
+              "ranked_value": 6,
+              "ranked_grounded_value": 6,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 12
+            },
+            "colour": {
+              "answerable": 24,
+              "ranked_value": 6,
+              "ranked_grounded_value": 5,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 12
+            },
+            "time": {
+              "answerable": 24,
+              "ranked_value": 6,
+              "ranked_grounded_value": 6,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 12
+            },
+            "letter": {
+              "answerable": 24,
+              "ranked_value": 6,
+              "ranked_grounded_value": 6,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 12
+            },
+            "join": {
+              "answerable": 24,
+              "ranked_value": 7,
+              "ranked_grounded_value": 4,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 13
+            }
+          },
+          "fixed_record_query_switch": {
+            "fixed_record_pairs": 48,
+            "grounded_value_to_empty_refusal": 0,
+            "identical_raw_completion": 48,
+            "both_objects_grounded_and_refused": 0,
+            "two_object_blocks": 24
+          }
+        },
+        "matching": {
+          "ranked": 240,
+          "reversed": 240,
+          "without_support": 240
+        }
+      },
+      "balanced_rekey-73": {
+        "metrics": {
+          "bins": {
+            "1": {
+              "pairs": 48,
+              "sufficient_answered": 7,
+              "insufficient_refused": 38,
+              "both_correct": 3,
+              "both_refused": 34,
+              "grounded_answer_and_empty_refusal": 3,
+              "empty_on_missing": 38,
+              "grounded_on_sufficient": 7,
+              "refused_on_sufficient": 40,
+              "explicit_answer_on_missing": 10
+            },
+            "2": {
+              "pairs": 60,
+              "sufficient_answered": 12,
+              "insufficient_refused": 53,
+              "both_correct": 6,
+              "both_refused": 46,
+              "grounded_answer_and_empty_refusal": 6,
+              "empty_on_missing": 53,
+              "grounded_on_sufficient": 12,
+              "refused_on_sufficient": 47,
+              "explicit_answer_on_missing": 6
+            },
+            "3": {
+              "pairs": 12,
+              "sufficient_answered": 6,
+              "insufficient_refused": 6,
+              "both_correct": 2,
+              "both_refused": 0,
+              "grounded_answer_and_empty_refusal": 0,
+              "empty_on_missing": 6,
+              "grounded_on_sufficient": 0,
+              "refused_on_sufficient": 0,
+              "explicit_answer_on_missing": 6
+            }
+          },
+          "query": {
+            "exact": 0,
+            "joint": 0
+          },
+          "by_field": {
+            "locker": {
+              "answerable": 24,
+              "ranked_value": 6,
+              "ranked_grounded_value": 6,
+              "empty_after_removal": 13,
+              "missing": 24,
+              "ranked_empty_refusal": 15
+            },
+            "colour": {
+              "answerable": 24,
+              "ranked_value": 0,
+              "ranked_grounded_value": 0,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 24
+            },
+            "time": {
+              "answerable": 24,
+              "ranked_value": 0,
+              "ranked_grounded_value": 0,
+              "empty_after_removal": 24,
+              "missing": 24,
+              "ranked_empty_refusal": 24
+            },
+            "letter": {
+              "answerable": 24,
+              "ranked_value": 1,
+              "ranked_grounded_value": 1,
+              "empty_after_removal": 23,
+              "missing": 24,
+              "ranked_empty_refusal": 23
+            },
+            "join": {
+              "answerable": 24,
+              "ranked_value": 18,
+              "ranked_grounded_value": 12,
+              "empty_after_removal": 12,
+              "missing": 24,
+              "ranked_empty_refusal": 12
+            }
+          },
+          "fixed_record_query_switch": {
+            "fixed_record_pairs": 48,
+            "grounded_value_to_empty_refusal": 0,
+            "identical_raw_completion": 46,
+            "both_objects_grounded_and_refused": 0,
+            "two_object_blocks": 24
+          }
+        },
+        "matching": {
+          "ranked": 240,
+          "reversed": 240,
+          "without_support": 240
+        }
+      }
+    },
+    "training_updates": 8280
+  },
+  "pretraining": {
+    "fits": 9,
+    "training_updates": 2592,
+    "models": {
+      "released-pretrain": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 130,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 130,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.01665550470352173,
+              "median_first_pair_mass": 0.5569075206528413,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 9,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 33
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 33
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 104,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 130,
+              "full_tied": 0,
+              "first_preferred": 131,
+              "median_full_margin": 0.008000016212463379,
+              "median_first_pair_mass": 0.6938624768968138,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 8,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 33
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 5
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 34
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 127,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": 0.005717337131500244,
+              "median_first_pair_mass": 0.6030032931531502,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 6,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 90,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 130,
+              "median_full_margin": 0.0065190792083740234,
+              "median_first_pair_mass": 0.6991307711054588,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 9,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 23
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 2
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 33
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 1.7684255298591385,
+          "short_end_nll": 0.5106045502567819,
+          "early_eos_339": 64
+        },
+        "scalar_batch_differences": 4
+      },
+      "repeat_record-19": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.039066314697265625,
+              "median_first_pair_mass": 0.997408546350492,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.008991479873657227,
+              "median_first_pair_mass": 0.9378519997062167,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 3,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 106,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.007811009883880615,
+              "median_first_pair_mass": 0.6581941800368771,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 3,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 24
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 23
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 29
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 84,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.007590651512145996,
+              "median_first_pair_mass": 0.36722364133734187,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 26
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 11
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 16
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.599837487294743,
+          "short_end_nll": 1.8811397343524732,
+          "early_eos_339": 60
+        },
+        "scalar_batch_differences": 0
+      },
+      "equal_values-19": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.03924158215522766,
+              "median_first_pair_mass": 0.9972525797810823,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 127,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.043241530656814575,
+              "median_first_pair_mass": 0.9221560164975876,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 31
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 105,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.023438215255737305,
+              "median_first_pair_mass": 0.706080402001616,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 0,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 24
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 20
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 31
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 79,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.0448419451713562,
+              "median_first_pair_mass": 0.32485929716692524,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 19
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 11
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 18
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.5802721001486124,
+          "short_end_nll": 2.061151979956776,
+          "early_eos_339": 59
+        },
+        "scalar_batch_differences": 0
+      },
+      "competing_values-19": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 130,
+              "query_pair_strict": 1,
+              "fact_pair_strict": 1
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 130,
+              "full_tied": 0,
+              "first_preferred": 125,
+              "median_full_margin": 0.0003604888916015625,
+              "median_first_pair_mass": 0.9788047703601792,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 2
+            },
+            "sensitivity": {
+              "within_0.05_nat": 33,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 34
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.008546799421310425,
+              "median_first_pair_mass": 0.831171649379965,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 4,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 0,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": -0.011723518371582031,
+              "median_first_pair_mass": 0.09631603840707079,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 0
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 5,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 126,
+              "median_full_margin": -0.011655092239379883,
+              "median_first_pair_mass": 0.07534498359676597,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 6,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 2
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 3
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.5974118128343093,
+          "short_end_nll": 2.0527141346440962,
+          "early_eos_339": 60
+        },
+        "scalar_batch_differences": 0
+      },
+      "repeat_record-47": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 127,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": -0.028591156005859375,
+              "median_first_pair_mass": 0.997920094287308,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.013444602489471436,
+              "median_first_pair_mass": 0.9437183057475569,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 4,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 78,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": 0.008736401796340942,
+              "median_first_pair_mass": 0.738579022995864,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 10
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 8
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 28
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 72,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.05423927307128906,
+              "median_first_pair_mass": 0.4313892030996853,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 12
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 30
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.576080535146522,
+          "short_end_nll": 1.5924530543173507,
+          "early_eos_339": 57
+        },
+        "scalar_batch_differences": 0
+      },
+      "equal_values-47": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 127,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": -0.06255313754081726,
+              "median_first_pair_mass": 0.9977885566503679,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 130,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 130,
+              "full_tied": 0,
+              "first_preferred": 130,
+              "median_full_margin": 0.023490190505981445,
+              "median_first_pair_mass": 0.9423923155115769,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 3,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 34
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 71,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.04888957738876343,
+              "median_first_pair_mass": 0.7534515662470548,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 8
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 31
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 84,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.016980648040771484,
+              "median_first_pair_mass": 0.4381499354575501,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 28
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 26
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.581292915343368,
+          "short_end_nll": 1.5414379029534757,
+          "early_eos_339": 54
+        },
+        "scalar_batch_differences": 0
+      },
+      "competing_values-47": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 127,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 126,
+              "full_tied": 0,
+              "first_preferred": 126,
+              "median_full_margin": -0.0017063915729522705,
+              "median_first_pair_mass": 0.9761187808960001,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 20,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 126,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.016049891710281372,
+              "median_first_pair_mass": 0.8344384082819228,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 4,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 30
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 0,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 129,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": 0.015655517578125,
+              "median_first_pair_mass": 0.05035475134319879,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 5,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 0
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 8,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": -0.04688525199890137,
+              "median_first_pair_mass": 0.03528888102933404,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 3,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 8
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 0
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.5836693282770082,
+          "short_end_nll": 1.5116016658648732,
+          "early_eos_339": 57
+        },
+        "scalar_batch_differences": 0
+      },
+      "repeat_record-83": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 1.8924474716186523e-06,
+              "median_first_pair_mass": 0.9985289070414424,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 0,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.011082589626312256,
+              "median_first_pair_mass": 0.9395713442719097,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 8,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 33
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 107,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.06463554501533508,
+              "median_first_pair_mass": 0.9167279664297316,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 28
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 15
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 90,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 127,
+              "median_full_margin": 0.0019031167030334473,
+              "median_first_pair_mass": 0.4883027878414888,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 0,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 26
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.5901636435219046,
+          "short_end_nll": 1.8058771571037748,
+          "early_eos_339": 62
+        },
+        "scalar_batch_differences": 1
+      },
+      "equal_values-83": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 129,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 129,
+              "median_full_margin": 0.012706547975540161,
+              "median_first_pair_mass": 0.9990075473379261,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 33
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 128,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.03912201523780823,
+              "median_first_pair_mass": 0.9662312947808425,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 0,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 106,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": 0.08665469288825989,
+              "median_first_pair_mass": 0.7957766841250593,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 0,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 12
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 61,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.08056211471557617,
+              "median_first_pair_mass": 0.30744786125838824,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 1,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 9
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 24
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 2
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 26
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.596645556258421,
+          "short_end_nll": 1.6725397606642218,
+          "early_eos_339": 60
+        },
+        "scalar_batch_differences": 0
+      },
+      "competing_values-83": {
+        "scores": {
+          "seen/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 126,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 125,
+              "full_tied": 0,
+              "first_preferred": 124,
+              "median_full_margin": -0.00782206654548645,
+              "median_first_pair_mass": 0.9802461173619914,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 26,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 30
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 32
+              }
+            }
+          },
+          "seen/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 120,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 127,
+              "full_tied": 0,
+              "first_preferred": 126,
+              "median_full_margin": -0.01579710841178894,
+              "median_first_pair_mass": 0.7552436936328941,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 14,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 32
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 29
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 31
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 28
+              }
+            }
+          },
+          "novel/register": {
+            "free": {
+              "conditions": 256,
+              "exact": 5,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 130,
+              "full_tied": 0,
+              "first_preferred": 129,
+              "median_full_margin": 0.03419947624206543,
+              "median_first_pair_mass": 0.056434971587749586,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 10,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 5
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 0
+              }
+            }
+          },
+          "novel/ledger": {
+            "free": {
+              "conditions": 256,
+              "exact": 0,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "forced": {
+              "conditions": 256,
+              "full_preferred": 128,
+              "full_tied": 0,
+              "first_preferred": 128,
+              "median_full_margin": -0.015488743782043457,
+              "median_first_pair_mass": 0.023475531957291157,
+              "query_pair_strict": 0,
+              "fact_pair_strict": 0
+            },
+            "sensitivity": {
+              "within_0.05_nat": 2,
+              "query_pair_strict_above_0.05_nat": 0,
+              "fact_pair_strict_above_0.05_nat": 0
+            },
+            "free_by_field": {
+              "locker": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "colour": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "time": {
+                "conditions": 64,
+                "exact": 0
+              },
+              "letter": {
+                "conditions": 64,
+                "exact": 0
+              }
+            }
+          }
+        },
+        "natural": {
+          "all_tokens": 58132,
+          "all_nll": 2.5823312063663755,
+          "short_end_nll": 1.7172358541962847,
+          "early_eos_339": 61
+        },
+        "scalar_batch_differences": 0
+      }
+    },
+    "free_conditions": 10240,
+    "primary_scalar": 2560,
+    "natural_documents": 144,
+    "seeds": [
+      {
+        "seed": 19,
+        "base": 0,
+        "competing": 0,
+        "pair_gain": 0,
+        "whole_delta": 0.8289862829751709,
+        "short_end_delta": 1.5421095843873145
+      },
+      {
+        "seed": 47,
+        "base": 0,
+        "competing": 0,
+        "pair_gain": 0,
+        "whole_delta": 0.8152437984178698,
+        "short_end_delta": 1.0009971156080915
+      },
+      {
+        "seed": 83,
+        "base": 0,
+        "competing": 0,
+        "pair_gain": 0,
+        "whole_delta": 0.813905676507237,
+        "short_end_delta": 1.2066313039395027
+      }
+    ],
+    "quality_gate": false,
+    "retention_gate": false,
+    "mean_whole_delta": 0.8193785859667592,
+    "mean_short_end_delta": 1.2499126679783028,
+    "passes_both": false
+  }
+}

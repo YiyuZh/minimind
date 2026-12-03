@@ -1,0 +1,7 @@
+.gitattributes text eol=lf
+cross_eval.py text eol=lf
+cross_plan.py text eol=lf
+cross_train.py text eol=lf
+plan.json text eol=lf
+confirmation-plan.json text eol=lf
+confirmation-outcomes.json text eol=lf

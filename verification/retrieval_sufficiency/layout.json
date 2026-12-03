@@ -1,0 +1,49 @@
+{
+  "plan": "45fdc309506085ade221b01c94b96bc3a6b78e553a6f21cae98f84d1d15a1581",
+  "script": "bb9bf674005c7f2f81b2031abb8268f9fc3a20ba5a7716ad6d8c7c7bbc714b41",
+  "tensors": "3541d61a44236883316481190049665eced8a88d0fd1f76d97a56e20f488808d",
+  "variants": {
+    "shortcut_static": {
+      "max_tokens": 206,
+      "nonpadding_over_both_renders": 890640,
+      "supervised_over_both_renders": 136368,
+      "supervised_tokens_sha256": "4f1624ae1b162da08323a9d8f5496bc0baf25afff9af6b1bc906d24f51586d96",
+      "lengths_sha256": "9e8028b8f67afc3ced28757811d1e0a79bc98ba728af757430f6399ed3af958c"
+    },
+    "balanced_static": {
+      "max_tokens": 206,
+      "nonpadding_over_both_renders": 890640,
+      "supervised_over_both_renders": 136368,
+      "supervised_tokens_sha256": "4f1624ae1b162da08323a9d8f5496bc0baf25afff9af6b1bc906d24f51586d96",
+      "lengths_sha256": "9e8028b8f67afc3ced28757811d1e0a79bc98ba728af757430f6399ed3af958c"
+    },
+    "shortcut_rekey": {
+      "max_tokens": 206,
+      "nonpadding_over_both_renders": 890640,
+      "supervised_over_both_renders": 136368,
+      "supervised_tokens_sha256": "266340a505d9d006e96242b83949a1272fd5ef07947206746ac9b300a87a3e80",
+      "lengths_sha256": "9e8028b8f67afc3ced28757811d1e0a79bc98ba728af757430f6399ed3af958c"
+    },
+    "balanced_rekey": {
+      "max_tokens": 206,
+      "nonpadding_over_both_renders": 890640,
+      "supervised_over_both_renders": 136368,
+      "supervised_tokens_sha256": "266340a505d9d006e96242b83949a1272fd5ef07947206746ac9b300a87a3e80",
+      "lengths_sha256": "9e8028b8f67afc3ced28757811d1e0a79bc98ba728af757430f6399ed3af958c"
+    }
+  },
+  "matched_count_controls": {
+    "static": {
+      "identical_supervised_rows": 5760,
+      "pairs_in_two_renders": 2880,
+      "same_pair_input_tokens": 2880,
+      "max_pair_input_token_difference": 0
+    },
+    "rekey": {
+      "identical_supervised_rows": 5760,
+      "pairs_in_two_renders": 2880,
+      "same_pair_input_tokens": 2880,
+      "max_pair_input_token_difference": 0
+    }
+  }
+}
