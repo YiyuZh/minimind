@@ -25,7 +25,7 @@ WEATHER = [("Lyon",11,43),("Perth",13,49),("Rome",18,52),("Oslo",21,56),("Lima",
 PHRASES = ["Birds sing every morning","Our train leaves at noon today","The children played outside before dinner yesterday",
            "We keep fresh apples","The busy market opens early every Saturday","Please leave this note on the front desk",
            "Two small birds perched on my window","A blue truck carried the garden supplies home"]
-WIDTH, BATCH, UPDATES = 340, 4, 32
+WIDTH, BATCH, UPDATES = 352, 4, 32
 RATE = 5e-6
 EXACT = re.compile(r"\s*(?:\*\*)?([-+]?[0-9]+(?:\.[0-9]+)?)(?:\*\*)?[。.!]?\s*")
 
@@ -72,7 +72,7 @@ def encode_train(tok,root):
             random.seed(9101+i)
             x,y=ds[i]
             valid=y[y!=-100]
-            assert x[-1].item()==tok.pad_token_id and len(valid)>0 and int((valid==tok.eos_token_id).sum())==2
+            assert x[-1].item()==tok.pad_token_id and int((valid==tok.eos_token_id).sum())==2, row["id"]
             tail=tok.decode(valid.tolist(),skip_special_tokens=False)
             assert tail.rstrip().endswith(str(row["value"])+tok.eos_token)
             examples.append((x,y))
