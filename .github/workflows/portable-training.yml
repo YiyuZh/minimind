@@ -23,9 +23,9 @@ jobs:
         run: |
           git worktree add --detach "$RUNNER_TEMP/main" 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98
           git worktree add --detach "$RUNNER_TEMP/pr980" 01e901b59ddb9f7dad6f30be9e958ad10602ad15
-          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/main" main --out "$RUNNER_TEMP/results"
-          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/pr980" pr980 --out "$RUNNER_TEMP/results"
-          python verification/checkpoint_move/migration.py . candidate --out "$RUNNER_TEMP/results"
+          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/main" main --out "$RUNNER_TEMP/results" --export-mid "$RUNNER_TEMP/mid" --import-mid "$RUNNER_TEMP/mid"
+          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/pr980" pr980 --out "$RUNNER_TEMP/results" --import-mid "$RUNNER_TEMP/mid"
+          python verification/checkpoint_move/migration.py . candidate --out "$RUNNER_TEMP/results" --import-mid "$RUNNER_TEMP/mid"
           python verification/checkpoint_move/check_migration.py "$RUNNER_TEMP/results"
       - name: Save the file reads and full-state hashes
         if: always()
@@ -34,3 +34,9 @@ jobs:
           name: portable-checkpoints
           path: ${{ runner.temp }}/results/*.json
           if-no-files-found: ignore
+      - name: Save four upstream midpoints for a cross-host restore
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-step-two
+          path: ${{ runner.temp }}/mid/*.pth
+          retention-days: 3

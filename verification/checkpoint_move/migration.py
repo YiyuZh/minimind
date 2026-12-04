@@ -84,7 +84,7 @@ def fixtures(root, config, model):
             "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows), encoding="utf-8", newline="\n")
 
 
-def run_suite(repo, root, label):
+def run_suite(repo, root, label, export_mid=None, import_mid=None):
     sys.path.insert(0, str(repo))
     from model.model_minimind import MiniMindConfig, MiniMindForCausalLM
     from trainer import trainer_utils as utils
@@ -163,6 +163,17 @@ def run_suite(repo, root, label):
         assert middle_path.is_file(), (task, cases)
         mid = native_load(middle_path, map_location="cpu", weights_only=True)
         middle = compact(mid)
+        if export_mid:
+            export_mid.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(middle_path, export_mid / middle_path.name)
+        external = None
+        if import_mid:
+            source = import_mid / middle_path.name
+            external = dict(sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                            state=compact(native_load(source,map_location="cpu",weights_only=True)))
+            assert external["state"]["step"] == 2 and external["state"]["sampler"] is None
+            cases["upstream-with-base"] = invoke("upstream-with-base",source)
+            cases["upstream-moved"] = invoke("upstream-moved",source,include_base=False)
         cases["with-base"] = invoke("with-base", middle_path)
         cases["moved"] = invoke("moved", middle_path, include_base=False)
         cases["fresh-missing"] = invoke("fresh-missing", include_base=False)
@@ -187,7 +198,7 @@ def run_suite(repo, root, label):
             altered = root / "invalid-sft.pth"
             torch.save(dict(mid, model=broken), altered)
             cases["invalid"] = invoke("invalid", altered)
-        suites[task] = dict(initial_file=init_file, middle=middle, cases=cases)
+        suites[task] = dict(initial_file=init_file, middle=middle, cases=cases, imported=external)
         print(label, task, {k: "ok" if v["ok"] else v["error"] for k, v in cases.items()}, flush=True)
     return suites
 
@@ -197,6 +208,8 @@ def main():
     parser.add_argument("source", type=Path)
     parser.add_argument("label", choices=("main", "pr980", "candidate"))
     parser.add_argument("--out", type=Path, default=HERE)
+    parser.add_argument("--export-mid", type=Path)
+    parser.add_argument("--import-mid", type=Path)
     args = parser.parse_args()
     repo = args.source.resolve()
     out = args.out.resolve()
@@ -204,7 +217,9 @@ def main():
     with tempfile.TemporaryDirectory(prefix="minimind-move-", dir=out) as temp:
         root = Path(temp).resolve()
         assert root.parent == out and not root.is_symlink()
-        suites = run_suite(repo, root, args.label)
+        suites = run_suite(repo, root, args.label,
+                           args.export_mid.resolve() if args.export_mid else None,
+                           args.import_mid.resolve() if args.import_mid else None)
     report = dict(label=args.label, torch=torch.__version__, python=sys.version.split()[0],
                   platform=sys.platform, threads=torch.get_num_threads(), gpu=torch.cuda.is_available(), suites=suites)
     (out / (args.label + ".json")).write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n",

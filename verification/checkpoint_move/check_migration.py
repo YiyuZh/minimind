@@ -8,6 +8,7 @@ def check(root):
     reports = {name: json.loads((root / f"{name}.json").read_text(encoding="utf8"))
                for name in ("main", "pr980", "candidate")}
     summary = {}
+    transferred = {}
     for name, report in reports.items():
         assert report["threads"] == 1 and not report["gpu"]
         for task, run in report["suites"].items():
@@ -61,6 +62,23 @@ def check(root):
                 corrupt = cases["invalid"]
                 assert not corrupt["ok"] and corrupt["error"] == "RuntimeError"
                 assert "model.norm.weight" in corrupt["message"] and "Missing key" in corrupt["message"]
+            if run.get("imported"):
+                external=run["imported"]
+                assert external["state"]["optimizer_steps"] == [2]
+                baseline=cases["upstream-with-base"]
+                assert baseline["ok"] and baseline["saved_steps"] == [4]
+                assert baseline["final"]["optimizer_steps"] == [4]
+                assert baseline["final"]["model"] != external["state"]["model"]
+                if name == "candidate":
+                    moved=cases["upstream-moved"]
+                    assert moved["ok"] and moved["saved_steps"] == [4]
+                    assert not any(x["name"]==base for x in moved["reads"])
+                    assert moved["final"] == baseline["final"]
+                else:
+                    missing("upstream-moved",base)
+                transferred.setdefault(task,{})[name]=dict(file_sha256=external["sha256"],
+                    mid_model=external["state"]["model"],mid_adam=external["state"]["optimizer"],
+                    final_model=baseline["final"]["model"],final_adam=baseline["final"]["optimizer"])
             summary.setdefault(task, {})[name] = {
                 "runs": len(cases), "mid_step": middle["step"], "final_step": expected["step"],
                 "model_sha256":expected["model"], "adamw_sha256":expected["optimizer"],
@@ -69,8 +87,12 @@ def check(root):
     for task, by_version in summary.items():
         for target in ("model_sha256", "adamw_sha256", "scaler_sha256"):
             assert len({row[target] for row in by_version.values()}) == 1, (task, target)
+    for task,versions in transferred.items():
+        assert "candidate" in versions
+        for key in ("file_sha256","mid_model","mid_adam","final_model","final_adam"):
+            assert len({row[key] for row in versions.values()})==1
     payload = {"scenarios":sum(r["runs"] for t in summary.values() for r in t.values()),
-               "all_terminal_training_states_match":True,"tasks":summary}
+               "all_terminal_training_states_match":True,"tasks":summary,"transferred":transferred}
     (root / "checked.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2)+"\n",
                                        encoding="utf-8",newline="\n")
     print(f'{payload["scenarios"]} native CLI scenarios, four model and optimizer states reproduced.')
