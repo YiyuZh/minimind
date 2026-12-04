@@ -1,0 +1,42 @@
+name: Check MiniMind record selection on public WikiSQL tables
+on:
+  push:
+    branches: [verify/public-table-record-selection]
+permissions:
+  contents: read
+jobs:
+  matched-distillation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [42, 73, 107]
+    env:
+      HF_DATASETS_DISABLE_PROGRESS_BARS: '1'
+      HF_HUB_OFFLINE: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      MKL_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the native CPU runtime
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'numpy==1.26.4' 'datasets==3.6.0' 'pyarrow>=15,<26' 'transformers==4.57.6'
+      - name: Fetch the released student and teacher
+        run: |
+          for weight in full_sft_768.pth full_sft_768_moe.pth; do
+            curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/$weight" "https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/$weight?download=true"
+          done
+      - name: Check SQLite gold rows and train the two matched students
+        env:
+          SEED: ${{ matrix.seed }}
+        run: python verification/table_records/study.py "$SEED" "$RUNNER_TEMP" "table-$SEED.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-table-records-${{ matrix.seed }}
+          path: table-*.json
