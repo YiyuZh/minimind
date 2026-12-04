@@ -1,0 +1,826 @@
+{
+  "drcd": {
+    "by_view": {
+      "yes": {
+        "rows": 24,
+        "correct": 12,
+        "selected_nonempty": 15,
+        "agreed": 15,
+        "ranked_exact": 18,
+        "reversed_exact": 15
+      },
+      "missing": {
+        "rows": 24,
+        "correct": 5,
+        "selected_nonempty": 19,
+        "agreed": 19,
+        "ranked_exact": 0,
+        "reversed_exact": 0
+      }
+    },
+    "questions": 24,
+    "rotation_diagnostics": {
+      "forced_prompts": 384,
+      "native_top_is_an_option_code": 1,
+      "displays": 96,
+      "same_digit_in_all_rotations": 96,
+      "same_option_in_all_rotations": 0
+    },
+    "highest_conditional_code": {
+      "1": 384
+    },
+    "all_views_correct": 2
+  },
+  "train": {
+    "by_view": {
+      "both": {
+        "rows": 32,
+        "correct": 0,
+        "selected_nonempty": 1,
+        "agreed": 25,
+        "ranked_exact": 2,
+        "reversed_exact": 1
+      },
+      "answer_only": {
+        "rows": 32,
+        "correct": 31,
+        "selected_nonempty": 1,
+        "agreed": 28,
+        "ranked_exact": 30,
+        "reversed_exact": 28
+      },
+      "both_other": {
+        "rows": 32,
+        "correct": 1,
+        "selected_nonempty": 1,
+        "agreed": 28,
+        "ranked_exact": 2,
+        "reversed_exact": 3
+      },
+      "bridge_only": {
+        "rows": 32,
+        "correct": 31,
+        "selected_nonempty": 1,
+        "agreed": 32,
+        "ranked_exact": 31,
+        "reversed_exact": 31
+      }
+    },
+    "questions": 32,
+    "rotation_diagnostics": {
+      "forced_prompts": 1024,
+      "native_top_is_an_option_code": 0,
+      "displays": 256,
+      "same_digit_in_all_rotations": 256,
+      "same_option_in_all_rotations": 0
+    },
+    "highest_conditional_code": {
+      "1": 1024
+    },
+    "all_views_correct": 0
+  },
+  "held": {
+    "by_view": {
+      "both": {
+        "rows": 24,
+        "correct": 0,
+        "selected_nonempty": 0,
+        "agreed": 19,
+        "ranked_exact": 2,
+        "reversed_exact": 1
+      },
+      "answer_only": {
+        "rows": 24,
+        "correct": 24,
+        "selected_nonempty": 0,
+        "agreed": 19,
+        "ranked_exact": 20,
+        "reversed_exact": 22
+      },
+      "bridge_only": {
+        "rows": 24,
+        "correct": 24,
+        "selected_nonempty": 0,
+        "agreed": 20,
+        "ranked_exact": 22,
+        "reversed_exact": 22
+      },
+      "neither": {
+        "rows": 24,
+        "correct": 24,
+        "selected_nonempty": 0,
+        "agreed": 21,
+        "ranked_exact": 23,
+        "reversed_exact": 22
+      }
+    },
+    "questions": 24,
+    "rotation_diagnostics": {
+      "forced_prompts": 768,
+      "native_top_is_an_option_code": 0,
+      "displays": 192,
+      "same_digit_in_all_rotations": 192,
+      "same_option_in_all_rotations": 0
+    },
+    "highest_conditional_code": {
+      "1": 768
+    },
+    "all_views_correct": 0
+  },
+  "quotes": {
+    "responses": {
+      "yes": {
+        "responses": 48,
+        "ended": 7,
+        "copied_from_gold": 0,
+        "exact_relation": 0,
+        "exact_refusal": 0
+      },
+      "missing": {
+        "responses": 48,
+        "ended": 9,
+        "copied_from_gold": 0,
+        "exact_relation": 0,
+        "exact_refusal": 0
+      }
+    },
+    "both_orders": {
+      "yes": 0,
+      "missing": 0
+    },
+    "cases": {
+      "fresh/6520-2-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 9
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        }
+      },
+      "fresh/6520-2-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 32
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        }
+      },
+      "fresh/3341-8-5-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 23
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 24
+        }
+      },
+      "fresh/3341-8-5-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 28
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 28
+        }
+      },
+      "fresh/5724-12-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 20
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 49
+        }
+      },
+      "fresh/5724-12-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 37
+        }
+      },
+      "fresh/3562-3-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/3562-3-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 5
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 5
+        }
+      },
+      "fresh/1193-16-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 53
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        }
+      },
+      "fresh/1193-16-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        }
+      },
+      "fresh/1147-5-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 30
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 50
+        }
+      },
+      "fresh/1147-5-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 30
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 44
+        }
+      },
+      "fresh/1194-2-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 6
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 8
+        }
+      },
+      "fresh/1194-2-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 45
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 36
+        }
+      },
+      "fresh/4997-1-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 47
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 40
+        }
+      },
+      "fresh/4997-1-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 46
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 47
+        }
+      },
+      "fresh/6159-9-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 12
+        }
+      },
+      "fresh/6159-9-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 3
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 3
+        }
+      },
+      "fresh/4949-1-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 47
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 11
+        }
+      },
+      "fresh/4949-1-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 19
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 8
+        }
+      },
+      "fresh/5597-14-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 24
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 3
+        }
+      },
+      "fresh/5597-14-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        }
+      },
+      "fresh/6135-1-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/6135-1-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 18
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/3417-2-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 18
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 12
+        }
+      },
+      "fresh/3417-2-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        }
+      },
+      "fresh/5723-1-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 12
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 35
+        }
+      },
+      "fresh/5723-1-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 6
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 5
+        }
+      },
+      "fresh/3447-2-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 21
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        }
+      },
+      "fresh/3447-2-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 9
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/5689-3-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/5689-3-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 3
+        }
+      },
+      "fresh/3299-3-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 10
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 11
+        }
+      },
+      "fresh/3299-3-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 43
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 2
+        }
+      },
+      "fresh/2501-1-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 14
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 19
+        }
+      },
+      "fresh/2501-1-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 18
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 9
+        }
+      },
+      "fresh/6175-6-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 6
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 21
+        }
+      },
+      "fresh/6175-6-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 37
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 61
+        }
+      },
+      "fresh/6429-1-1-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 18
+        }
+      },
+      "fresh/6429-1-1-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 38
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 12
+        }
+      },
+      "fresh/2487-4-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 35
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      },
+      "fresh/2487-4-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 3
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 6
+        }
+      },
+      "fresh/2478-2-4-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 6
+        }
+      },
+      "fresh/2478-2-4-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 2
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 5
+        }
+      },
+      "fresh/2454-1-3-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        }
+      },
+      "fresh/2454-1-3-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 4
+        }
+      },
+      "fresh/6491-5-2-yes": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 33
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 33
+        }
+      },
+      "fresh/6491-5-2-missing": {
+        "ranked": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 41
+        },
+        "reversed": {
+          "literal_gold": false,
+          "contains_registered_relation": false,
+          "exact_refusal": false,
+          "longest_visible_substring_chars": 7
+        }
+      }
+    }
+  }
+}

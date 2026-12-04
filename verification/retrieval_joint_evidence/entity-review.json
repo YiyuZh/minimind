@@ -1,0 +1,155 @@
+{
+  "scope": "All proposals from the question-entity rule after deleting a published premise in the independent 538-question audit.",
+  "decisions": {
+    "5ab235ed5542993be8fa98c8": {
+      "assessment": "question_attribute",
+      "reason": "The opera is attributed to the composer, but composing Italian and French opera does not state a nationality.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Christoph Willibald Gluck#0",
+        "hotpot/Iphigénie en Aulide#0"
+      ]
+    },
+    "5ade4da055429939a52fe878": {
+      "assessment": "missing_relation",
+      "reason": "The museum mentions a Totoro replica and Ghibli shorts. It does not identify the studio that produced Totoro.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Ghibli Museum#3",
+        "hotpot/Studio Ghibli#2"
+      ]
+    },
+    "5ae7f56e5542993210983fd1": {
+      "assessment": "alternative",
+      "reason": "The dubbing record identifies Grint as Ron in the Harry Potter films. The Ron Weasley record identifies Rowling as the author of the series.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Nachiket Dighe#1",
+        "hotpot/Ron Weasley#0"
+      ]
+    },
+    "5a845b2d5542996488c2e520": {
+      "assessment": "alternative",
+      "reason": "The single is explicitly from the named Boyz N Da Hood album. The group record gives Atlanta, Georgia.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Boyz n da Hood#0",
+        "hotpot/Everybody Know Me#0"
+      ]
+    },
+    "5ae3c0cc5542992f92d82369": {
+      "assessment": "alternative",
+      "reason": "The season record names the actress and her then husband as co-creators. Her biography gives 1957.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Fran Drescher#0",
+        "hotpot/The Nanny (season 1)#1"
+      ]
+    },
+    "5a8f9c3f554299458435d69a": {
+      "assessment": "other_clue",
+      "reason": "The alternate album is a different work. The host biography independently matches the show's years and states CBS.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/12 String Guitar! Vol. 2#3",
+        "hotpot/Glen Campbell#1"
+      ]
+    },
+    "5ac17c865542994ab5c67d6a": {
+      "assessment": "alternative",
+      "reason": "The Sean Tully record names Antony Cotton as the actor. His biography names the fellow finalist he defeated.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Antony Cotton#1",
+        "hotpot/Sean Tully#1"
+      ]
+    },
+    "5ab8284d5542990e739ec83f": {
+      "assessment": "missing_relation",
+      "reason": "The remaining credited film is Part II. It does not establish the requested exception for Part III.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Eli Roth#0",
+        "hotpot/Hostel: Part II#0"
+      ]
+    },
+    "5a82bb3c55429966c78a6a86": {
+      "assessment": "missing_relation",
+      "reason": "The other album has tracks recorded at the venue. The excerpts do not give the recording venue of the album in the question.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Join Together (album)#1",
+        "hotpot/Radio City Music Hall#0"
+      ]
+    },
+    "5a8dce155542994ba4e3dd24": {
+      "assessment": "alternative",
+      "reason": "The co-star's biography explicitly identifies Conrad as the actor playing Boyington in the named series. The pilot biography gives his service branch.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Larry Manetti#1",
+        "hotpot/Pappy Boyington#0"
+      ]
+    },
+    "5ae0aaf35542993d6555ec02": {
+      "assessment": "alternative",
+      "reason": "The 2017 team record directly names the Aztecs' home ground. The stadium record gives its former name and years.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/2017 San Diego State Aztecs football team#1",
+        "hotpot/SDCCU Stadium#2"
+      ]
+    },
+    "5ac52f8e5542996feb3fea14": {
+      "assessment": "question_attribute",
+      "reason": "The venue statement describes the 2012 awards. The proposed target is a state while the question asks for a town.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/APRA Music Awards of 2012#3",
+        "hotpot/Sydney Opera House#0"
+      ]
+    },
+    "5a8979f4554299669944a52e": {
+      "assessment": "alternative",
+      "reason": "The film record names Sela Ward as Bobbi Bacha. Her biography supplies her full name.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Sela Ward#0",
+        "hotpot/Suburban Madness#0"
+      ]
+    },
+    "5a77510b5542994aec3b728b": {
+      "assessment": "other_clue",
+      "reason": "The remaining quartet is No. 3. The musician's nationality and death year match independent clues but the link to No. 4 is absent.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Carl Nielsen#0",
+        "hotpot/String Quartet No. 3 (Nielsen)#0"
+      ]
+    },
+    "5a86d7825542996432c571ec": {
+      "assessment": "missing_relation",
+      "reason": "The film cast includes the named people and an additional actress. This does not establish membership in the musical group.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/Adrienne Bailon#0",
+        "hotpot/The Cheetah Girls (film series)#1"
+      ]
+    },
+    "5a8b45765542995d1e6f1333": {
+      "assessment": "missing_relation",
+      "reason": "The article credits Wave Two. It does not identify the artist of Wave One.",
+      "view": "answer_only",
+      "proposed_sources": [
+        "hotpot/John Mayer#2",
+        "hotpot/The Search for Everything: Wave Two#0"
+      ]
+    }
+  },
+  "counts": {
+    "question_attribute": 2,
+    "missing_relation": 5,
+    "alternative": 7,
+    "other_clue": 2
+  }
+}

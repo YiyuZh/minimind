@@ -1,0 +1,70 @@
+{
+  "product_head": "04c9dfb18bcb0907d29856494f13f18171519a22",
+  "git_file_sha256": {
+    "scripts/prepare_retrieval_spans.py": "8cacef695517d97261bbf949997e2dcf44f39942f3efd5b5f4864e64bf38136f",
+    "scripts/prepare_retrieval_sft.py": "472e2b63034988ca0fefc9ed35f6e868a4758ce02a6748b1547f5c402dc6216e",
+    "scripts/eval_retrieval.py": "37c272f1280d60a44c96d463c4b6bac9677c243e1612e3dbea3f8907477c4bb1"
+  },
+  "windows": {
+    "suite": 43,
+    "archive_sha256": "f5d66ec06c9770614ed0f91a9e01bacbf4e319094c2b34c413841933b2125f91",
+    "log_sha256": "f0b44d1abf4872bd55cc55fd5f4f9eed8d7aea13cd25c77b8c4f1cb990961ec7",
+    "span_converter": "95b310368a9f46bd06f7d5d0b9cfd05775f203cc947665aa77a1db719a61fa74"
+  },
+  "ubuntu": {
+    "dedicated": 43,
+    "combined": 101,
+    "commit": "76cdc0243955624ea0969085fb843f5a585ebde6",
+    "url": "https://github.com/YiyuZh/minimind/actions/runs/47094855877",
+    "grouped_cli": {
+      "counts": {
+        "written": 4,
+        "answered": 1,
+        "abstained": 1,
+        "skipped": 0
+      },
+      "targets": [
+        {
+          "sources": [
+            "A",
+            "B"
+          ],
+          "answer": "4"
+        },
+        {
+          "sources": [
+            "A",
+            "B"
+          ],
+          "answer": "4"
+        },
+        {
+          "sources": [],
+          "answer": "资料不足"
+        },
+        {
+          "sources": [],
+          "answer": "资料不足"
+        }
+      ],
+      "complete_cases": 1
+    },
+    "seven_heads": [
+      "6f926ea18760da3ca51e5c5b7a65bc402c7c41dd",
+      "eb879ed647024ff5885a021f0124eafa834506e6",
+      "9598472a5637cc97b16db622300a07b0df151ca7",
+      "beadeb92af0bf571b5b92a84eea99ce330846450",
+      "3e1580580531bfecaaeddff42010f1661cdf8f0e",
+      "04c9dfb18bcb0907d29856494f13f18171519a22",
+      "7b6a6be0b44bcd5f3ec2dc30709c99502c46042f"
+    ]
+  },
+  "prior_files": {
+    "single_span_cases": 4,
+    "fit_exports": 6
+  },
+  "independent_random_coverage": {
+    "independent_exhaustive_comparisons": 1000,
+    "seed": 20261203
+  }
+}

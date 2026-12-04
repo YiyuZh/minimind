@@ -1,0 +1,78 @@
+{
+  "train": {
+    "by_view": {
+      "both": {
+        "rows": 32,
+        "references_complete": 32,
+        "answer_visible": 32,
+        "pair_proposed": 24,
+        "correct_pair": 24,
+        "wrong_pair": 0
+      },
+      "answer_only": {
+        "rows": 32,
+        "references_complete": 0,
+        "answer_visible": 32,
+        "pair_proposed": 0,
+        "correct_pair": 0,
+        "wrong_pair": 0
+      },
+      "both_other": {
+        "rows": 32,
+        "references_complete": 32,
+        "answer_visible": 32,
+        "pair_proposed": 24,
+        "correct_pair": 24,
+        "wrong_pair": 0
+      },
+      "bridge_only": {
+        "rows": 32,
+        "references_complete": 0,
+        "answer_visible": 0,
+        "pair_proposed": 0,
+        "correct_pair": 0,
+        "wrong_pair": 0
+      }
+    },
+    "questions": 32,
+    "all_views_match_if_no_proposal_counts_as_empty": 24
+  },
+  "held": {
+    "by_view": {
+      "both": {
+        "rows": 24,
+        "references_complete": 24,
+        "answer_visible": 24,
+        "pair_proposed": 17,
+        "correct_pair": 17,
+        "wrong_pair": 0
+      },
+      "answer_only": {
+        "rows": 24,
+        "references_complete": 0,
+        "answer_visible": 24,
+        "pair_proposed": 1,
+        "correct_pair": 0,
+        "wrong_pair": 1
+      },
+      "bridge_only": {
+        "rows": 24,
+        "references_complete": 0,
+        "answer_visible": 0,
+        "pair_proposed": 0,
+        "correct_pair": 0,
+        "wrong_pair": 0
+      },
+      "neither": {
+        "rows": 24,
+        "references_complete": 0,
+        "answer_visible": 0,
+        "pair_proposed": 0,
+        "correct_pair": 0,
+        "wrong_pair": 0
+      }
+    },
+    "questions": 24,
+    "all_views_match_if_no_proposal_counts_as_empty": 17
+  }
+}

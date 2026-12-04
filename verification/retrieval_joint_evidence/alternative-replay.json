@@ -1,0 +1,110 @@
+{
+  "published": {
+    "ranked": {
+      "counts": {
+        "written": 28,
+        "answered": 7,
+        "abstained": 21,
+        "skipped": 0
+      },
+      "views": {
+        "both": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "answer_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "bridge_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "neither": {
+          "answered": 0,
+          "abstained": 7
+        }
+      }
+    },
+    "reversed": {
+      "counts": {
+        "written": 28,
+        "answered": 7,
+        "abstained": 21,
+        "skipped": 0
+      },
+      "views": {
+        "both": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "answer_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "bridge_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "neither": {
+          "answered": 0,
+          "abstained": 7
+        }
+      }
+    }
+  },
+  "with_alternatives": {
+    "ranked": {
+      "counts": {
+        "written": 28,
+        "answered": 14,
+        "abstained": 14,
+        "skipped": 0
+      },
+      "views": {
+        "both": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "answer_only": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "bridge_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "neither": {
+          "answered": 0,
+          "abstained": 7
+        }
+      }
+    },
+    "reversed": {
+      "counts": {
+        "written": 28,
+        "answered": 14,
+        "abstained": 14,
+        "skipped": 0
+      },
+      "views": {
+        "both": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "answer_only": {
+          "answered": 7,
+          "abstained": 0
+        },
+        "bridge_only": {
+          "answered": 0,
+          "abstained": 7
+        },
+        "neither": {
+          "answered": 0,
+          "abstained": 7
+        }
+      }
+    }
+  }
+}
