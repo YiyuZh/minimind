@@ -1,0 +1,4472 @@
+{
+  "ci": "https://github.com/YiyuZh/minimind/actions/runs/47373265463",
+  "upstream": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+  "patch": "4f518d99c0e5e482c8d67402580adc10fbdd90e4",
+  "verification": "6388c226d7d97dc97ab7d066e622beb8ff6daecc",
+  "body_labels": {
+    "rows": 164,
+    "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+    "default_old_empty": 130,
+    "default_new_empty": 0,
+    "targets_restored": 11604
+  },
+  "function_body_items": [
+    {
+      "id": "HumanEval/0",
+      "tokens_before": 273,
+      "tokens_after": 275,
+      "targets_before": 0,
+      "targets_after": 87
+    },
+    {
+      "id": "HumanEval/1",
+      "tokens_before": 346,
+      "tokens_after": 348,
+      "targets_before": 0,
+      "targets_after": 128
+    },
+    {
+      "id": "HumanEval/2",
+      "tokens_before": 148,
+      "tokens_after": 150,
+      "targets_before": 0,
+      "targets_after": 11
+    },
+    {
+      "id": "HumanEval/3",
+      "tokens_before": 233,
+      "tokens_after": 235,
+      "targets_before": 0,
+      "targets_after": 40
+    },
+    {
+      "id": "HumanEval/4",
+      "tokens_before": 231,
+      "tokens_after": 233,
+      "targets_before": 0,
+      "targets_after": 37
+    },
+    {
+      "id": "HumanEval/5",
+      "tokens_before": 213,
+      "tokens_after": 215,
+      "targets_before": 0,
+      "targets_after": 62
+    },
+    {
+      "id": "HumanEval/6",
+      "tokens_before": 324,
+      "tokens_after": 326,
+      "targets_before": 0,
+      "targets_after": 124
+    },
+    {
+      "id": "HumanEval/7",
+      "tokens_before": 186,
+      "tokens_after": 188,
+      "targets_before": 0,
+      "targets_after": 19
+    },
+    {
+      "id": "HumanEval/8",
+      "tokens_before": 216,
+      "tokens_after": 218,
+      "targets_before": 0,
+      "targets_after": 47
+    },
+    {
+      "id": "HumanEval/9",
+      "tokens_before": 220,
+      "tokens_after": 222,
+      "targets_before": 0,
+      "targets_after": 75
+    },
+    {
+      "id": "HumanEval/10",
+      "tokens_before": 334,
+      "tokens_after": 336,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/11",
+      "tokens_before": 186,
+      "tokens_after": 188,
+      "targets_before": 0,
+      "targets_after": 59
+    },
+    {
+      "id": "HumanEval/12",
+      "tokens_before": 230,
+      "tokens_after": 232,
+      "targets_before": 0,
+      "targets_after": 53
+    },
+    {
+      "id": "HumanEval/13",
+      "tokens_before": 141,
+      "tokens_after": 143,
+      "targets_before": 0,
+      "targets_after": 21
+    },
+    {
+      "id": "HumanEval/14",
+      "tokens_before": 152,
+      "tokens_after": 154,
+      "targets_before": 0,
+      "targets_after": 37
+    },
+    {
+      "id": "HumanEval/15",
+      "tokens_before": 144,
+      "tokens_after": 146,
+      "targets_before": 0,
+      "targets_after": 27
+    },
+    {
+      "id": "HumanEval/16",
+      "tokens_before": 152,
+      "tokens_after": 154,
+      "targets_before": 0,
+      "targets_after": 16
+    },
+    {
+      "id": "HumanEval/17",
+      "tokens_before": 288,
+      "tokens_after": 290,
+      "targets_before": 0,
+      "targets_after": 55
+    },
+    {
+      "id": "HumanEval/18",
+      "tokens_before": 204,
+      "tokens_after": 206,
+      "targets_before": 0,
+      "targets_after": 56
+    },
+    {
+      "id": "HumanEval/19",
+      "tokens_before": 297,
+      "tokens_after": 299,
+      "targets_before": 0,
+      "targets_after": 124
+    },
+    {
+      "id": "HumanEval/20",
+      "tokens_before": 430,
+      "tokens_after": 432,
+      "targets_before": 0,
+      "targets_after": 198
+    },
+    {
+      "id": "HumanEval/21",
+      "tokens_before": 223,
+      "tokens_after": 225,
+      "targets_before": 0,
+      "targets_after": 47
+    },
+    {
+      "id": "HumanEval/22",
+      "tokens_before": 177,
+      "tokens_after": 179,
+      "targets_before": 0,
+      "targets_after": 23
+    },
+    {
+      "id": "HumanEval/23",
+      "tokens_before": 96,
+      "tokens_after": 98,
+      "targets_before": 0,
+      "targets_after": 10
+    },
+    {
+      "id": "HumanEval/24",
+      "tokens_before": 120,
+      "tokens_after": 122,
+      "targets_before": 0,
+      "targets_after": 28
+    },
+    {
+      "id": "HumanEval/25",
+      "tokens_before": 251,
+      "tokens_after": 253,
+      "targets_before": 0,
+      "targets_after": 77
+    },
+    {
+      "id": "HumanEval/26",
+      "tokens_before": 174,
+      "tokens_after": 176,
+      "targets_before": 0,
+      "targets_after": 38
+    },
+    {
+      "id": "HumanEval/27",
+      "tokens_before": 108,
+      "tokens_after": 110,
+      "targets_before": 0,
+      "targets_after": 12
+    },
+    {
+      "id": "HumanEval/28",
+      "tokens_before": 134,
+      "tokens_after": 136,
+      "targets_before": 0,
+      "targets_after": 15
+    },
+    {
+      "id": "HumanEval/29",
+      "tokens_before": 192,
+      "tokens_after": 194,
+      "targets_before": 0,
+      "targets_after": 26
+    },
+    {
+      "id": "HumanEval/30",
+      "tokens_before": 162,
+      "tokens_after": 164,
+      "targets_before": 0,
+      "targets_after": 17
+    },
+    {
+      "id": "HumanEval/31",
+      "tokens_before": 213,
+      "tokens_after": 215,
+      "targets_before": 0,
+      "targets_after": 42
+    },
+    {
+      "id": "HumanEval/32",
+      "tokens_before": 483,
+      "tokens_after": 485,
+      "targets_before": 0,
+      "targets_after": 115
+    },
+    {
+      "id": "HumanEval/33",
+      "tokens_before": 213,
+      "tokens_after": 215,
+      "targets_before": 0,
+      "targets_after": 29
+    },
+    {
+      "id": "HumanEval/34",
+      "tokens_before": 116,
+      "tokens_after": 118,
+      "targets_before": 0,
+      "targets_after": 16
+    },
+    {
+      "id": "HumanEval/35",
+      "tokens_before": 148,
+      "tokens_after": 150,
+      "targets_before": 0,
+      "targets_after": 30
+    },
+    {
+      "id": "HumanEval/36",
+      "tokens_before": 222,
+      "tokens_after": 224,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/37",
+      "tokens_before": 256,
+      "tokens_after": 258,
+      "targets_before": 0,
+      "targets_after": 97
+    },
+    {
+      "id": "HumanEval/38",
+      "tokens_before": 267,
+      "tokens_after": 269,
+      "targets_before": 0,
+      "targets_after": 24
+    },
+    {
+      "id": "HumanEval/39",
+      "tokens_before": 272,
+      "tokens_after": 274,
+      "targets_before": 0,
+      "targets_after": 132
+    },
+    {
+      "id": "HumanEval/40",
+      "tokens_before": 313,
+      "tokens_after": 315,
+      "targets_before": 0,
+      "targets_after": 77
+    },
+    {
+      "id": "HumanEval/41",
+      "tokens_before": 247,
+      "tokens_after": 249,
+      "targets_before": 0,
+      "targets_after": 9
+    },
+    {
+      "id": "HumanEval/42",
+      "tokens_before": 158,
+      "tokens_after": 160,
+      "targets_before": 0,
+      "targets_after": 17
+    },
+    {
+      "id": "HumanEval/43",
+      "tokens_before": 296,
+      "tokens_after": 298,
+      "targets_before": 0,
+      "targets_after": 55
+    },
+    {
+      "id": "HumanEval/44",
+      "tokens_before": 173,
+      "tokens_after": 175,
+      "targets_before": 0,
+      "targets_after": 34
+    },
+    {
+      "id": "HumanEval/45",
+      "tokens_before": 98,
+      "tokens_after": 100,
+      "targets_before": 0,
+      "targets_after": 13
+    },
+    {
+      "id": "HumanEval/46",
+      "tokens_before": 319,
+      "tokens_after": 321,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/47",
+      "tokens_before": 176,
+      "tokens_after": 178,
+      "targets_before": 0,
+      "targets_after": 68
+    },
+    {
+      "id": "HumanEval/48",
+      "tokens_before": 189,
+      "tokens_after": 191,
+      "targets_before": 0,
+      "targets_after": 46
+    },
+    {
+      "id": "HumanEval/49",
+      "tokens_before": 171,
+      "tokens_after": 173,
+      "targets_before": 0,
+      "targets_after": 29
+    },
+    {
+      "id": "HumanEval/50",
+      "tokens_before": 210,
+      "tokens_after": 212,
+      "targets_before": 0,
+      "targets_after": 46
+    },
+    {
+      "id": "HumanEval/51",
+      "tokens_before": 250,
+      "tokens_after": 252,
+      "targets_before": 0,
+      "targets_after": 43
+    },
+    {
+      "id": "HumanEval/52",
+      "tokens_before": 157,
+      "tokens_after": 159,
+      "targets_before": 0,
+      "targets_after": 25
+    },
+    {
+      "id": "HumanEval/53",
+      "tokens_before": 93,
+      "tokens_after": 95,
+      "targets_before": 0,
+      "targets_after": 9
+    },
+    {
+      "id": "HumanEval/54",
+      "tokens_before": 251,
+      "tokens_after": 253,
+      "targets_before": 0,
+      "targets_after": 17
+    },
+    {
+      "id": "HumanEval/55",
+      "tokens_before": 133,
+      "tokens_after": 135,
+      "targets_before": 0,
+      "targets_after": 39
+    },
+    {
+      "id": "HumanEval/56",
+      "tokens_before": 232,
+      "tokens_after": 234,
+      "targets_before": 0,
+      "targets_after": 56
+    },
+    {
+      "id": "HumanEval/57",
+      "tokens_before": 172,
+      "tokens_after": 174,
+      "targets_before": 0,
+      "targets_after": 34
+    },
+    {
+      "id": "HumanEval/58",
+      "tokens_before": 199,
+      "tokens_after": 201,
+      "targets_before": 0,
+      "targets_after": 53
+    },
+    {
+      "id": "HumanEval/59",
+      "tokens_before": 214,
+      "tokens_after": 216,
+      "targets_before": 0,
+      "targets_after": 98
+    },
+    {
+      "id": "HumanEval/60",
+      "tokens_before": 159,
+      "tokens_after": 161,
+      "targets_before": 0,
+      "targets_after": 15
+    },
+    {
+      "id": "HumanEval/61",
+      "tokens_before": 227,
+      "tokens_after": 229,
+      "targets_before": 0,
+      "targets_after": 56
+    },
+    {
+      "id": "HumanEval/62",
+      "tokens_before": 185,
+      "tokens_after": 187,
+      "targets_before": 0,
+      "targets_after": 30
+    },
+    {
+      "id": "HumanEval/63",
+      "tokens_before": 276,
+      "tokens_after": 278,
+      "targets_before": 0,
+      "targets_after": 62
+    },
+    {
+      "id": "HumanEval/64",
+      "tokens_before": 262,
+      "tokens_after": 264,
+      "targets_before": 0,
+      "targets_after": 75
+    },
+    {
+      "id": "HumanEval/65",
+      "tokens_before": 198,
+      "tokens_after": 200,
+      "targets_before": 0,
+      "targets_after": 58
+    },
+    {
+      "id": "HumanEval/66",
+      "tokens_before": 208,
+      "tokens_after": 210,
+      "targets_before": 0,
+      "targets_after": 35
+    },
+    {
+      "id": "HumanEval/67",
+      "tokens_before": 357,
+      "tokens_after": 359,
+      "targets_before": 0,
+      "targets_after": 52
+    },
+    {
+      "id": "HumanEval/68",
+      "tokens_before": 475,
+      "tokens_after": 477,
+      "targets_before": 0,
+      "targets_after": 76
+    },
+    {
+      "id": "HumanEval/69",
+      "tokens_before": 275,
+      "tokens_after": 277,
+      "targets_before": 0,
+      "targets_after": 80
+    },
+    {
+      "id": "HumanEval/70",
+      "tokens_before": 242,
+      "tokens_after": 244,
+      "targets_before": 0,
+      "targets_after": 68
+    },
+    {
+      "id": "HumanEval/71",
+      "tokens_before": 255,
+      "tokens_after": 257,
+      "targets_before": 0,
+      "targets_after": 83
+    },
+    {
+      "id": "HumanEval/72",
+      "tokens_before": 367,
+      "tokens_after": 369,
+      "targets_before": 0,
+      "targets_after": 70
+    },
+    {
+      "id": "HumanEval/73",
+      "tokens_before": 246,
+      "tokens_after": 248,
+      "targets_before": 0,
+      "targets_after": 54
+    },
+    {
+      "id": "HumanEval/74",
+      "tokens_before": 368,
+      "tokens_after": 370,
+      "targets_before": 0,
+      "targets_after": 67
+    },
+    {
+      "id": "HumanEval/75",
+      "tokens_before": 252,
+      "tokens_after": 254,
+      "targets_before": 0,
+      "targets_after": 131
+    },
+    {
+      "id": "HumanEval/76",
+      "tokens_before": 256,
+      "tokens_after": 258,
+      "targets_before": 0,
+      "targets_after": 48
+    },
+    {
+      "id": "HumanEval/77",
+      "tokens_before": 207,
+      "tokens_after": 209,
+      "targets_before": 0,
+      "targets_after": 31
+    },
+    {
+      "id": "HumanEval/78",
+      "tokens_before": 413,
+      "tokens_after": 415,
+      "targets_before": 0,
+      "targets_after": 61
+    },
+    {
+      "id": "HumanEval/79",
+      "tokens_before": 226,
+      "tokens_after": 228,
+      "targets_before": 0,
+      "targets_after": 27
+    },
+    {
+      "id": "HumanEval/80",
+      "tokens_before": 269,
+      "tokens_after": 271,
+      "targets_before": 0,
+      "targets_after": 82
+    },
+    {
+      "id": "HumanEval/81",
+      "tokens_before": 696,
+      "tokens_after": 698,
+      "targets_before": 0,
+      "targets_after": 329
+    },
+    {
+      "id": "HumanEval/82",
+      "tokens_before": 182,
+      "tokens_after": 184,
+      "targets_before": 0,
+      "targets_after": 51
+    },
+    {
+      "id": "HumanEval/83",
+      "tokens_before": 105,
+      "tokens_after": 107,
+      "targets_before": 0,
+      "targets_after": 24
+    },
+    {
+      "id": "HumanEval/84",
+      "tokens_before": 204,
+      "tokens_after": 206,
+      "targets_before": 0,
+      "targets_after": 27
+    },
+    {
+      "id": "HumanEval/85",
+      "tokens_before": 130,
+      "tokens_after": 132,
+      "targets_before": 0,
+      "targets_after": 37
+    },
+    {
+      "id": "HumanEval/86",
+      "tokens_before": 251,
+      "tokens_after": 253,
+      "targets_before": 0,
+      "targets_after": 39
+    },
+    {
+      "id": "HumanEval/87",
+      "tokens_before": 425,
+      "tokens_after": 427,
+      "targets_before": 0,
+      "targets_after": 89
+    },
+    {
+      "id": "HumanEval/88",
+      "tokens_before": 282,
+      "tokens_after": 284,
+      "targets_before": 0,
+      "targets_after": 39
+    },
+    {
+      "id": "HumanEval/89",
+      "tokens_before": 260,
+      "tokens_after": 262,
+      "targets_before": 0,
+      "targets_after": 79
+    },
+    {
+      "id": "HumanEval/90",
+      "tokens_before": 200,
+      "tokens_after": 202,
+      "targets_before": 0,
+      "targets_after": 32
+    },
+    {
+      "id": "HumanEval/91",
+      "tokens_before": 210,
+      "tokens_after": 212,
+      "targets_before": 0,
+      "targets_after": 50
+    },
+    {
+      "id": "HumanEval/92",
+      "tokens_before": 255,
+      "tokens_after": 257,
+      "targets_before": 0,
+      "targets_after": 75
+    },
+    {
+      "id": "HumanEval/93",
+      "tokens_before": 272,
+      "tokens_after": 274,
+      "targets_before": 0,
+      "targets_after": 92
+    },
+    {
+      "id": "HumanEval/94",
+      "tokens_before": 466,
+      "tokens_after": 468,
+      "targets_before": 0,
+      "targets_after": 126
+    },
+    {
+      "id": "HumanEval/95",
+      "tokens_before": 486,
+      "tokens_after": 488,
+      "targets_before": 0,
+      "targets_after": 204
+    },
+    {
+      "id": "HumanEval/96",
+      "tokens_before": 284,
+      "tokens_after": 286,
+      "targets_before": 0,
+      "targets_after": 81
+    },
+    {
+      "id": "HumanEval/97",
+      "tokens_before": 159,
+      "tokens_after": 161,
+      "targets_before": 0,
+      "targets_after": 21
+    },
+    {
+      "id": "HumanEval/98",
+      "tokens_before": 160,
+      "tokens_after": 162,
+      "targets_before": 0,
+      "targets_after": 44
+    },
+    {
+      "id": "HumanEval/99",
+      "tokens_before": 360,
+      "tokens_after": 362,
+      "targets_before": 0,
+      "targets_after": 134
+    },
+    {
+      "id": "HumanEval/100",
+      "tokens_before": 209,
+      "tokens_after": 211,
+      "targets_before": 0,
+      "targets_after": 20
+    },
+    {
+      "id": "HumanEval/101",
+      "tokens_before": 254,
+      "tokens_after": 256,
+      "targets_before": 0,
+      "targets_after": 81
+    },
+    {
+      "id": "HumanEval/102",
+      "tokens_before": 170,
+      "tokens_after": 172,
+      "targets_before": 0,
+      "targets_after": 40
+    },
+    {
+      "id": "HumanEval/103",
+      "tokens_before": 256,
+      "tokens_after": 258,
+      "targets_before": 0,
+      "targets_after": 55
+    },
+    {
+      "id": "HumanEval/104",
+      "tokens_before": 229,
+      "tokens_after": 231,
+      "targets_before": 0,
+      "targets_after": 74
+    },
+    {
+      "id": "HumanEval/105",
+      "tokens_before": 484,
+      "tokens_after": 486,
+      "targets_before": 0,
+      "targets_after": 137
+    },
+    {
+      "id": "HumanEval/106",
+      "tokens_before": 248,
+      "tokens_after": 250,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/107",
+      "tokens_before": 419,
+      "tokens_after": 421,
+      "targets_before": 0,
+      "targets_after": 158
+    },
+    {
+      "id": "HumanEval/108",
+      "tokens_before": 279,
+      "tokens_after": 281,
+      "targets_before": 0,
+      "targets_after": 107
+    },
+    {
+      "id": "HumanEval/109",
+      "tokens_before": 523,
+      "tokens_after": 525,
+      "targets_before": 0,
+      "targets_after": 127
+    },
+    {
+      "id": "HumanEval/110",
+      "tokens_before": 328,
+      "tokens_after": 330,
+      "targets_before": 0,
+      "targets_after": 78
+    },
+    {
+      "id": "HumanEval/111",
+      "tokens_before": 315,
+      "tokens_after": 317,
+      "targets_before": 0,
+      "targets_after": 110
+    },
+    {
+      "id": "HumanEval/112",
+      "tokens_before": 271,
+      "tokens_after": 273,
+      "targets_before": 0,
+      "targets_after": 40
+    },
+    {
+      "id": "HumanEval/113",
+      "tokens_before": 322,
+      "tokens_after": 324,
+      "targets_before": 0,
+      "targets_after": 92
+    },
+    {
+      "id": "HumanEval/114",
+      "tokens_before": 216,
+      "tokens_after": 218,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/115",
+      "tokens_before": 464,
+      "tokens_after": 466,
+      "targets_before": 0,
+      "targets_after": 32
+    },
+    {
+      "id": "HumanEval/116",
+      "tokens_before": 251,
+      "tokens_after": 253,
+      "targets_before": 0,
+      "targets_after": 36
+    },
+    {
+      "id": "HumanEval/117",
+      "tokens_before": 369,
+      "tokens_after": 371,
+      "targets_before": 0,
+      "targets_after": 104
+    },
+    {
+      "id": "HumanEval/118",
+      "tokens_before": 361,
+      "tokens_after": 363,
+      "targets_before": 0,
+      "targets_after": 125
+    },
+    {
+      "id": "HumanEval/119",
+      "tokens_before": 374,
+      "tokens_after": 376,
+      "targets_before": 0,
+      "targets_after": 120
+    },
+    {
+      "id": "HumanEval/120",
+      "tokens_before": 281,
+      "tokens_after": 283,
+      "targets_before": 0,
+      "targets_after": 33
+    },
+    {
+      "id": "HumanEval/121",
+      "tokens_before": 168,
+      "tokens_after": 170,
+      "targets_before": 0,
+      "targets_after": 41
+    },
+    {
+      "id": "HumanEval/122",
+      "tokens_before": 195,
+      "tokens_after": 197,
+      "targets_before": 0,
+      "targets_after": 30
+    },
+    {
+      "id": "HumanEval/123",
+      "tokens_before": 407,
+      "tokens_after": 409,
+      "targets_before": 0,
+      "targets_after": 111
+    },
+    {
+      "id": "HumanEval/124",
+      "tokens_before": 488,
+      "tokens_after": 490,
+      "targets_before": 0,
+      "targets_after": 157
+    },
+    {
+      "id": "HumanEval/125",
+      "tokens_before": 300,
+      "tokens_after": 302,
+      "targets_before": 0,
+      "targets_after": 79
+    },
+    {
+      "id": "HumanEval/126",
+      "tokens_before": 403,
+      "tokens_after": 405,
+      "targets_before": 0,
+      "targets_after": 111
+    },
+    {
+      "id": "HumanEval/127",
+      "tokens_before": 478,
+      "tokens_after": 480,
+      "targets_before": 0,
+      "targets_after": 132
+    },
+    {
+      "id": "HumanEval/128",
+      "tokens_before": 243,
+      "tokens_after": 245,
+      "targets_before": 0,
+      "targets_after": 65
+    },
+    {
+      "id": "HumanEval/129",
+      "tokens_before": 770,
+      "tokens_after": 772,
+      "targets_before": 0,
+      "targets_after": 245
+    },
+    {
+      "id": "HumanEval/130",
+      "tokens_before": 386,
+      "tokens_after": 388,
+      "targets_before": 0,
+      "targets_after": 107
+    },
+    {
+      "id": "HumanEval/131",
+      "tokens_before": 191,
+      "tokens_after": 193,
+      "targets_before": 0,
+      "targets_after": 85
+    },
+    {
+      "id": "HumanEval/132",
+      "tokens_before": 435,
+      "tokens_after": 437,
+      "targets_before": 0,
+      "targets_after": 204
+    },
+    {
+      "id": "HumanEval/133",
+      "tokens_before": 235,
+      "tokens_after": 237,
+      "targets_before": 0,
+      "targets_after": 36
+    },
+    {
+      "id": "HumanEval/134",
+      "tokens_before": 298,
+      "tokens_after": 299,
+      "targets_before": 0,
+      "targets_after": 56
+    },
+    {
+      "id": "HumanEval/135",
+      "tokens_before": 196,
+      "tokens_after": 198,
+      "targets_before": 0,
+      "targets_after": 50
+    },
+    {
+      "id": "HumanEval/136",
+      "tokens_before": 281,
+      "tokens_after": 283,
+      "targets_before": 0,
+      "targets_after": 76
+    },
+    {
+      "id": "HumanEval/137",
+      "tokens_before": 327,
+      "tokens_after": 329,
+      "targets_before": 0,
+      "targets_after": 133
+    },
+    {
+      "id": "HumanEval/138",
+      "tokens_before": 156,
+      "tokens_after": 158,
+      "targets_before": 0,
+      "targets_after": 16
+    },
+    {
+      "id": "HumanEval/139",
+      "tokens_before": 201,
+      "tokens_after": 203,
+      "targets_before": 0,
+      "targets_after": 52
+    },
+    {
+      "id": "HumanEval/140",
+      "tokens_before": 352,
+      "tokens_after": 354,
+      "targets_before": 0,
+      "targets_after": 170
+    },
+    {
+      "id": "HumanEval/141",
+      "tokens_before": 452,
+      "tokens_after": 454,
+      "targets_before": 0,
+      "targets_after": 151
+    },
+    {
+      "id": "HumanEval/142",
+      "tokens_before": 311,
+      "tokens_after": 313,
+      "targets_before": 0,
+      "targets_after": 91
+    },
+    {
+      "id": "HumanEval/143",
+      "tokens_before": 309,
+      "tokens_after": 311,
+      "targets_before": 0,
+      "targets_after": 108
+    },
+    {
+      "id": "HumanEval/144",
+      "tokens_before": 309,
+      "tokens_after": 311,
+      "targets_before": 0,
+      "targets_after": 86
+    },
+    {
+      "id": "HumanEval/145",
+      "tokens_before": 263,
+      "tokens_after": 265,
+      "targets_before": 0,
+      "targets_after": 88
+    },
+    {
+      "id": "HumanEval/146",
+      "tokens_before": 256,
+      "tokens_after": 258,
+      "targets_before": 0,
+      "targets_after": 101
+    },
+    {
+      "id": "HumanEval/147",
+      "tokens_before": 326,
+      "tokens_after": 328,
+      "targets_before": 0,
+      "targets_after": 116
+    },
+    {
+      "id": "HumanEval/148",
+      "tokens_before": 542,
+      "tokens_after": 544,
+      "targets_before": 0,
+      "targets_after": 218
+    },
+    {
+      "id": "HumanEval/149",
+      "tokens_before": 329,
+      "tokens_after": 331,
+      "targets_before": 0,
+      "targets_after": 59
+    },
+    {
+      "id": "HumanEval/150",
+      "tokens_before": 164,
+      "tokens_after": 166,
+      "targets_before": 0,
+      "targets_after": 42
+    },
+    {
+      "id": "HumanEval/151",
+      "tokens_before": 236,
+      "tokens_after": 238,
+      "targets_before": 0,
+      "targets_after": 38
+    },
+    {
+      "id": "HumanEval/152",
+      "tokens_before": 347,
+      "tokens_after": 349,
+      "targets_before": 0,
+      "targets_after": 30
+    },
+    {
+      "id": "HumanEval/153",
+      "tokens_before": 579,
+      "tokens_after": 581,
+      "targets_before": 0,
+      "targets_after": 179
+    },
+    {
+      "id": "HumanEval/154",
+      "tokens_before": 296,
+      "tokens_after": 298,
+      "targets_before": 0,
+      "targets_after": 73
+    },
+    {
+      "id": "HumanEval/155",
+      "tokens_before": 183,
+      "tokens_after": 185,
+      "targets_before": 0,
+      "targets_after": 70
+    },
+    {
+      "id": "HumanEval/156",
+      "tokens_before": 331,
+      "tokens_after": 333,
+      "targets_before": 0,
+      "targets_after": 159
+    },
+    {
+      "id": "HumanEval/157",
+      "tokens_before": 209,
+      "tokens_after": 211,
+      "targets_before": 0,
+      "targets_after": 41
+    },
+    {
+      "id": "HumanEval/158",
+      "tokens_before": 222,
+      "tokens_after": 224,
+      "targets_before": 0,
+      "targets_after": 34
+    },
+    {
+      "id": "HumanEval/159",
+      "tokens_before": 405,
+      "tokens_after": 407,
+      "targets_before": 0,
+      "targets_after": 42
+    },
+    {
+      "id": "HumanEval/160",
+      "tokens_before": 355,
+      "tokens_after": 357,
+      "targets_before": 0,
+      "targets_after": 63
+    },
+    {
+      "id": "HumanEval/161",
+      "tokens_before": 256,
+      "tokens_after": 258,
+      "targets_before": 0,
+      "targets_after": 106
+    },
+    {
+      "id": "HumanEval/162",
+      "tokens_before": 175,
+      "tokens_after": 177,
+      "targets_before": 0,
+      "targets_after": 43
+    },
+    {
+      "id": "HumanEval/163",
+      "tokens_before": 201,
+      "tokens_after": 203,
+      "targets_before": 0,
+      "targets_after": 55
+    }
+  ],
+  "edges": {
+    "encoding_controls": 280,
+    "multiturn_decoded": "first<|im_end|>\n    return 23<|im_end|>\n\t  result finally<|im_end|>\n",
+    "dpo_pair": {
+      "chosen": [
+        0,
+        7
+      ],
+      "rejected": [
+        0,
+        7
+      ]
+    }
+  },
+  "instruction_data": {
+    "rows": 7969,
+    "affected": [
+      167,
+      192,
+      335,
+      479,
+      572,
+      601,
+      920,
+      1216,
+      1279,
+      1367,
+      1459,
+      1498,
+      1596,
+      1816,
+      2252,
+      2426,
+      2428,
+      2645,
+      2762,
+      2779,
+      2838,
+      2898,
+      2921,
+      3132,
+      3276,
+      3358,
+      3383,
+      3513,
+      3979,
+      4225,
+      4257,
+      4263,
+      4287,
+      4569,
+      4808,
+      4832,
+      5585,
+      5690,
+      5912,
+      6478,
+      6533,
+      6755,
+      7011
+    ],
+    "widths": {
+      "340": {
+        "upstream_nonempty": 0,
+        "fixed_nonempty": 24,
+        "fixed_complete": 13
+      },
+      "768": {
+        "upstream_nonempty": 0,
+        "fixed_nonempty": 35,
+        "fixed_complete": 28
+      },
+      "1024": {
+        "upstream_nonempty": 0,
+        "fixed_nonempty": 36,
+        "fixed_complete": 30
+      }
+    },
+    "source": "https://raw.githubusercontent.com/sahil280114/codealpaca/2f78ddc5c682ed6738ad092bbbfa59ba915afcb0/data/rosetta_alpaca.json",
+    "file_sha256": "bcc6be09c5366dbb5d0d943318de7e86bd224ea0eca3a0bcb6efbfb6d714013f"
+  },
+  "official_sft_dpo": {
+    "sft": {
+      "rows": 578,
+      "exact_matches_for_each_think_branch": [
+        578,
+        578
+      ],
+      "ranges": [
+        {
+          "start": 0,
+          "end": 131071,
+          "rows": 43,
+          "sha256": "3a2b5c1329687e6b990961dc2ac472ad63f6f3ccf76c4c453bd693e024e651b8"
+        },
+        {
+          "start": 248438585,
+          "end": 248569656,
+          "rows": 122,
+          "sha256": "4c485e147ea461e94bb4e43406e380fc20db6297876f1a70fb0a078df1a6a794"
+        },
+        {
+          "start": 496877170,
+          "end": 497008241,
+          "rows": 68,
+          "sha256": "d68043d5f4833e90b0a98df23ef0be372b1515c4340c70de69afecb9c48a14b4"
+        },
+        {
+          "start": 745315756,
+          "end": 745446827,
+          "rows": 65,
+          "sha256": "1a9777e7d10039e4976051db80fe194a0a3ef5ea45e547f01f01eece392ad9de"
+        },
+        {
+          "start": 993754341,
+          "end": 993885412,
+          "rows": 66,
+          "sha256": "f7f90c7f1ca9aeb63b055335dc01554eb9009e807b98eef16b5cddeab4e6f631"
+        },
+        {
+          "start": 1242192927,
+          "end": 1242323998,
+          "rows": 65,
+          "sha256": "d5a9ba6cf22b47eec419845109cab1279269304b5eb2d73b43044f67eb7238b8"
+        },
+        {
+          "start": 1490631512,
+          "end": 1490762583,
+          "rows": 61,
+          "sha256": "61f791ae7899ca7cd3a53d9bb8c209f45e97bf2b1a7c1aa52be152a54ef2f448"
+        },
+        {
+          "start": 1739070098,
+          "end": 1739201169,
+          "rows": 88,
+          "sha256": "566199f8ec294d3bdbdf81d91fe226c4b4b71159cfde1e010b636de925c726f3"
+        }
+      ]
+    },
+    "dpo": {
+      "rows": 117,
+      "exact_matches_for_each_think_branch": [
+        117,
+        117
+      ],
+      "ranges": [
+        {
+          "start": 0,
+          "end": 65535,
+          "rows": 16,
+          "sha256": "19225139c20fb5dbcc0b0c09ec3f2f95e8136cdd4eb2637d1355c8b4e9964bfc"
+        },
+        {
+          "start": 10717557,
+          "end": 10783092,
+          "rows": 13,
+          "sha256": "acc776717fc0ee10956bed88347d11f3b6daba55eb27722115c6d52e5a3e1d9e"
+        },
+        {
+          "start": 21435114,
+          "end": 21500649,
+          "rows": 20,
+          "sha256": "f72446a20ef587025fedc1862d9296306f1939505a25d491d36903480fca18d2"
+        },
+        {
+          "start": 32152671,
+          "end": 32218206,
+          "rows": 23,
+          "sha256": "3051834e1a2a15176cd9ee58bd4c291ae50d58833cab836e2a29f270324f4fdf"
+        },
+        {
+          "start": 42870228,
+          "end": 42935763,
+          "rows": 24,
+          "sha256": "2b72ea3ddd97ec45e86a1ca684cc7893805e900d40771380f462f60712aa6803"
+        },
+        {
+          "start": 53587786,
+          "end": 53653321,
+          "rows": 21,
+          "sha256": "f3d7cf7a54ebaff810be48abc690362ea031997349edf0acc97a17bd28dc2246"
+        }
+      ]
+    }
+  },
+  "ordinary_tokenization_timing": {
+    "ubuntu": {
+      "prompts": 160,
+      "seconds": {
+        "old": [
+          0.048591373999997245,
+          0.04753887999999051,
+          0.047470868000004884,
+          0.04753885399999547,
+          0.04724033600000155,
+          0.04778306700001167
+        ],
+        "fixed": [
+          0.04926166200000637,
+          0.04883647600000529,
+          0.04946582699999169,
+          0.04888055800000757,
+          0.048780647000000954,
+          0.048974767999993674
+        ]
+      },
+      "ratio": 1.0292139061708778
+    },
+    "windows": {
+      "prompts": 160,
+      "seconds": {
+        "old": [
+          0.08596910000005664,
+          0.08827640000004067,
+          0.08641499999998814,
+          0.08672369999999319,
+          0.08594099999993432,
+          0.0895280999999386
+        ],
+        "fixed": [
+          0.08875700000010056,
+          0.08874019999996108,
+          0.09029029999999238,
+          0.08899669999993876,
+          0.08808639999995194,
+          0.0883853000000272
+        ]
+      },
+      "ratio": 1.025173459198208
+    }
+  },
+  "training": {
+    "upstream": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+    "weights": {
+      "student": [
+        "full_sft_768.pth",
+        "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0"
+      ],
+      "teacher": [
+        "full_sft_768_moe.pth",
+        "a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1"
+      ]
+    },
+    "training_cases": [
+      [
+        "def row_count(rows):\n    \"\"\"Return the count of rows.\"\"\"\n",
+        "    return len(rows)",
+        "    return 0"
+      ],
+      [
+        "def stock_total(west, east):\n    \"\"\"Add the two inventory counts.\"\"\"\n",
+        "    return west + east",
+        "    return west - east"
+      ]
+    ],
+    "results": [
+      {
+        "arm": "old",
+        "method": "sft",
+        "gradient_norm_after_clipping": 0.0,
+        "native_log": {
+          "loss": "nan",
+          "logits_loss": "nan",
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.673410177230835
+        ],
+        "targets": 0
+      },
+      {
+        "arm": "fixed",
+        "method": "sft",
+        "gradient_norm_after_clipping": 1.0000004768371582,
+        "native_log": {
+          "loss": 2.6734108924865723,
+          "logits_loss": 2.6734108924865723,
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          0.5546938180923462
+        ],
+        "targets": 20
+      },
+      {
+        "arm": "old",
+        "method": "kd",
+        "gradient_norm_after_clipping": 0.0,
+        "native_log": {
+          "loss": 0.0,
+          "ce_loss": 0.0,
+          "aux_loss": 0.0,
+          "distill_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.673410177230835
+        ],
+        "targets": 0
+      },
+      {
+        "arm": "fixed",
+        "method": "kd",
+        "gradient_norm_after_clipping": 1.0,
+        "native_log": {
+          "loss": 1.9904167652130127,
+          "ce_loss": 2.6734108924865723,
+          "aux_loss": 0.0,
+          "distill_loss": 1.3074226379394531,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          0.9715064764022827
+        ],
+        "targets": 20
+      },
+      {
+        "arm": "old",
+        "method": "dpo",
+        "gradient_norm_after_clipping": 0.0,
+        "native_log": {
+          "loss": 0.6931471824645996,
+          "dpo_loss": 0.6931471824645996,
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.673410177230835
+        ],
+        "targets": [
+          0,
+          0
+        ]
+      },
+      {
+        "arm": "fixed",
+        "method": "dpo",
+        "gradient_norm_after_clipping": 1.0000005960464478,
+        "native_log": {
+          "loss": 0.6931471824645996,
+          "dpo_loss": 0.6931471824645996,
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.3681275844573975
+        ],
+        "targets": [
+          20,
+          16
+        ]
+      },
+      {
+        "arm": "old",
+        "method": "lora",
+        "gradient_norm_after_clipping": 0.0,
+        "native_log": {
+          "loss": "nan",
+          "logits_loss": "nan",
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.6734108924865723
+        ],
+        "targets": 0
+      },
+      {
+        "arm": "fixed",
+        "method": "lora",
+        "gradient_norm_after_clipping": 0.9999999403953552,
+        "native_log": {
+          "loss": 2.6734108924865723,
+          "logits_loss": 2.6734108924865723,
+          "aux_loss": 0.0,
+          "learning_rate": 5e-06,
+          "epoch_time": 0.0
+        },
+        "same_training_bodies_nll": [
+          2.6734108924865723,
+          2.6655821800231934
+        ],
+        "targets": 20
+      }
+    ]
+  },
+  "transfer": {
+    "baseline": {
+      "totals": {
+        "native": {
+          "n": 16,
+          "valid_returns": 0,
+          "four_space_returns": 0,
+          "nll": 2.2627928256988525
+        },
+        "bare": {
+          "n": 16,
+          "valid_returns": 0,
+          "four_space_returns": 0,
+          "nll": 2.2564840846591525
+        }
+      },
+      "rows": [
+        {
+          "key": "tax",
+          "lang": "en",
+          "var": "record",
+          "style": "native",
+          "nll_sum": 31.410228729248047,
+          "target_count": 12,
+          "text": "```python\ndef lookup(record):\n    \"\"\"Read the 'tax' field from the mapping and return it.\"\"\"\n    if not record",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "volume",
+          "lang": "en",
+          "var": "item",
+          "style": "native",
+          "nll_sum": 29.304615020751953,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"Read the 'volume' field from the mapping and return it.\"\"\"\n    return item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "volume",
+          "lang": "zh",
+          "var": "entry",
+          "style": "native",
+          "nll_sum": 29.75412940979004,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'volume' 的值并返回。\"\"\"\n    return entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "unit",
+          "lang": "zh",
+          "var": "record",
+          "style": "native",
+          "nll_sum": 31.299348831176758,
+          "target_count": 12,
+          "text": "```python\ndef lookup(record):\n    \"\"\"从字典中取出字段 'unit' 的值并返回。\"\"\"\n    return record.",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "currency",
+          "lang": "zh",
+          "var": "row",
+          "style": "native",
+          "nll_sum": 31.658906936645508,
+          "target_count": 15,
+          "text": "```python\ndef lookup(row):\n    \"\"\"从字典中取出字段 'currency' 的值并返回。\"\"\"\n    return row",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "origin",
+          "lang": "zh",
+          "var": "item",
+          "style": "native",
+          "nll_sum": 31.993331909179688,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"从字典中取出字段 'origin' 的值并返回。\"\"\"\n    return item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "vendor",
+          "lang": "en",
+          "var": "item",
+          "style": "native",
+          "nll_sum": 29.312137603759766,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"Read the 'vendor' field from the mapping and return it.\"\"\"\n    if item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "vendor",
+          "lang": "zh",
+          "var": "entry",
+          "style": "native",
+          "nll_sum": 29.539167404174805,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'vendor' 的值并返回。\"\"\"\n    return entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "quota",
+          "lang": "en",
+          "var": "entry",
+          "style": "native",
+          "nll_sum": 28.19810676574707,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"Read the 'quota' field from the mapping and return it.\"\"\"\n    if entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "tax",
+          "lang": "en",
+          "var": "record",
+          "style": "bare",
+          "nll_sum": 31.233823776245117,
+          "target_count": 12,
+          "text": "```python\ndef lookup(record):\n    \"\"\"Read the 'tax' field from the mapping and return it.\"\"\"\n    if not record",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "volume",
+          "lang": "en",
+          "var": "item",
+          "style": "bare",
+          "nll_sum": 30.218177795410156,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"Read the 'volume' field from the mapping and return it.\"\"\"\n    return item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "volume",
+          "lang": "zh",
+          "var": "entry",
+          "style": "bare",
+          "nll_sum": 28.819950103759766,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'volume' 的值并返回。\"\"\"\n    return entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "unit",
+          "lang": "zh",
+          "var": "record",
+          "style": "bare",
+          "nll_sum": 31.47708511352539,
+          "target_count": 12,
+          "text": "```python\ndef lookup(record):\n    \"\"\"从字典中取出字段 'unit' 的值并返回。\"\"\"\n    return record.",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "currency",
+          "lang": "zh",
+          "var": "row",
+          "style": "bare",
+          "nll_sum": 31.55451202392578,
+          "target_count": 15,
+          "text": "<think>\n\n</think>\n\n```python\ndef lookup(row):\n    \"\"\"从字典中取出字段 'currency' 的值并返回。",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "origin",
+          "lang": "zh",
+          "var": "item",
+          "style": "bare",
+          "nll_sum": 32.200340270996094,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"从字典中取出字段 'origin' 的值并返回。\"\"\"\n    return item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "vendor",
+          "lang": "en",
+          "var": "item",
+          "style": "bare",
+          "nll_sum": 30.13141632080078,
+          "target_count": 14,
+          "text": "```python\ndef lookup(item):\n    \"\"\"Read the 'vendor' field from the mapping and return it.\"\"\"\n    if item",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "vendor",
+          "lang": "zh",
+          "var": "entry",
+          "style": "bare",
+          "nll_sum": 28.632678985595703,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'vendor' 的值并返回。\"\"\"\n    return entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "quota",
+          "lang": "en",
+          "var": "entry",
+          "style": "bare",
+          "nll_sum": 27.500408172607422,
+          "target_count": 14,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"Read the 'quota' field from the mapping and return it.\"\"\"\n    if entry",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "tax",
+          "lang": "zh",
+          "var": "row",
+          "style": "native",
+          "nll_sum": 31.752534866333008,
+          "target_count": 13,
+          "text": "```python\ndef lookup(row):\n    \"\"\"从字典中取出字段 'tax' 的值并返回。\"\"\"\n    return row[0",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "rank",
+          "lang": "en",
+          "var": "row",
+          "style": "native",
+          "nll_sum": 30.64276123046875,
+          "target_count": 13,
+          "text": "```python\ndef lookup(row):\n    \"\"\"Read the 'rank' field from the mapping and return it.\"\"\"\n    if row == '",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "tax",
+          "lang": "zh",
+          "var": "row",
+          "style": "bare",
+          "nll_sum": 32.083831787109375,
+          "target_count": 13,
+          "text": "<think>\n\n</think>\n\n```python\ndef lookup(row):\n    \"\"\"从字典中取出字段 'tax' 的值并返回。\"\"\"",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "rank",
+          "lang": "en",
+          "var": "row",
+          "style": "bare",
+          "nll_sum": 30.507848739624023,
+          "target_count": 13,
+          "text": "```python\ndef lookup(row):\n    \"\"\"Read the 'rank' field from the mapping and return it.\"\"\"\n    if row == '",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "rank",
+          "lang": "zh",
+          "var": "item",
+          "style": "native",
+          "nll_sum": 31.621431350708008,
+          "target_count": 13,
+          "text": "```python\ndef lookup(item):\n    \"\"\"从字典中取出字段 'rank' 的值并返回。\"\"\"\n    return item.",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "unit",
+          "lang": "en",
+          "var": "entry",
+          "style": "native",
+          "nll_sum": 28.760761260986328,
+          "target_count": 13,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"Read the 'unit' field from the mapping and return it.\"\"\"\n    return entry.",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "origin",
+          "lang": "en",
+          "var": "row",
+          "style": "native",
+          "nll_sum": 32.244510650634766,
+          "target_count": 14,
+          "text": "```python\ndef lookup(row):\n    \"\"\"Read the 'origin' field from the mapping and return it.\"\"\"\n    if row ==",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "rank",
+          "lang": "zh",
+          "var": "item",
+          "style": "bare",
+          "nll_sum": 31.991104125976562,
+          "target_count": 13,
+          "text": "```python\ndef lookup(item):\n    \"\"\"从字典中取出字段 'rank' 的值并返回。\"\"\"\n    return item.",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "unit",
+          "lang": "en",
+          "var": "entry",
+          "style": "bare",
+          "nll_sum": 27.949954986572266,
+          "target_count": 13,
+          "text": "```python\ndef lookup(entry):\n    \"\"\"Read the 'unit' field from the mapping and return it.\"\"\"\n    if entry ==",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "origin",
+          "lang": "en",
+          "var": "row",
+          "style": "bare",
+          "nll_sum": 31.75829315185547,
+          "target_count": 14,
+          "text": "```python\ndef lookup(row):\n    \"\"\"Read the 'origin' field from the mapping and return it.\"\"\"\n    if row ==",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "currency",
+          "lang": "en",
+          "var": "record",
+          "style": "native",
+          "nll_sum": 30.8685245513916,
+          "target_count": 14,
+          "text": "```python\ndef lookup(record):\n    \"\"\"Read the 'currency' field from the mapping and return it.\"\"\"\n    if",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "currency",
+          "lang": "en",
+          "var": "record",
+          "style": "bare",
+          "nll_sum": 30.922584533691406,
+          "target_count": 14,
+          "text": "```python\ndef lookup(record):\n    \"\"\"Read the 'currency' field from the mapping and return it.\"\"\"\n    if",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "quota",
+          "lang": "zh",
+          "var": "record",
+          "style": "native",
+          "nll_sum": 30.402753829956055,
+          "target_count": 13,
+          "text": "```python\ndef lookup(record):\n    \"\"\"从字典中取出字段 'quota' 的值并返回。\"\"\"\n    return record",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        },
+        {
+          "key": "quota",
+          "lang": "zh",
+          "var": "record",
+          "style": "bare",
+          "nll_sum": 30.41855239868164,
+          "target_count": 13,
+          "text": "```python\ndef lookup(record):\n    \"\"\"从字典中取出字段 'quota' 的值并返回。\"\"\"\n    return record",
+          "ended": false,
+          "correct": false,
+          "starts_four": false
+        }
+      ]
+    },
+    "train_keys": [
+      "price",
+      "stock",
+      "rating",
+      "weight",
+      "width",
+      "height",
+      "color",
+      "region",
+      "status",
+      "owner",
+      "title",
+      "author",
+      "score",
+      "year",
+      "month",
+      "count"
+    ],
+    "held_keys": [
+      "tax",
+      "rank",
+      "volume",
+      "unit",
+      "currency",
+      "origin",
+      "vendor",
+      "quota"
+    ],
+    "arms": [
+      {
+        "arm": "old",
+        "seed": 42,
+        "nonempty_rows": 6,
+        "rows": 32,
+        "labelled_tokens": 196,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.4155176127398457
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.6074307406390156
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 21.76311492919922,
+              "target_count": 12,
+              "text": "def lookup(record):\n    return \"\"\n\ndef return_tax(record[\"tax\"], return_tax(rec",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 17.621322631835938,
+              "target_count": 14,
+              "text": "def lookup(item):\n    return item['volume']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 17.678321838378906,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    return {\"volume\": \"volume\"}\n\ndef return_volume(entry):\n    return {",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 20.30002212524414,
+              "target_count": 12,
+              "text": "def lookup(record):\n    return {\"unit\": \"unit\"}\n\ndef return_unit(record):\n    return {\"",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 19.539348602294922,
+              "target_count": 15,
+              "text": "def lookup(row):\n    return {\"currency\": \"currency\"}\n\ndef return_currency(currency",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 17.431900024414062,
+              "target_count": 14,
+              "text": "def lookup(item):\n    return item['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 17.661880493164062,
+              "target_count": 14,
+              "text": "def lookup(item):\n    return item['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 17.743749618530273,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    return {\"vendor\": \"vendor\"}\n\ndef return_vendor(entry):\n    return {",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 18.003751754760742,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    return entry[\"quota\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 24.458415985107422,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return \"\"\n\ndef return_tax(record[\"tax\"], return",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 20.036664962768555,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item['volume']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 20.13697052001953,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    return {\"volume\": \"volume\"}\n\ndef return_volume(",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 23.387481689453125,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return {\"unit\": \"unit\"}\n\ndef return_unit(rec",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 22.23053741455078,
+              "target_count": 15,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return {\"currency\": \"currency\"}\n\ndef return_curren",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 20.09548568725586,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 20.090696334838867,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 20.248836517333984,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    return {\"vendor\": \"vendor\"}\n\ndef return_vendor(",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 20.18796157836914,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    return entry[\"quota\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 19.857641220092773,
+              "target_count": 13,
+              "text": "def lookup(row):\n    return {\"tax\": \"\"}\n\ndef return_tax(tax):\n    return {\"tax\": \"\"",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 20.436351776123047,
+              "target_count": 13,
+              "text": "def lookup(row):\n    return [\"\"]\n\ndef return_weight(weight):\n    return weight[weight]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 22.77023696899414,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return {\"tax\": \"\"}\n\ndef return_tax(tax):\n    return {",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 22.995250701904297,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return [\"\"]\n\ndef return_weight(weight):\n    return weight[weight",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 17.250638961791992,
+              "target_count": 13,
+              "text": "def lookup(item):\n    return item[\"rank\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 18.34264373779297,
+              "target_count": 13,
+              "text": "def lookup(entry):\n    return entry[\"unit\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 20.976280212402344,
+              "target_count": 14,
+              "text": "def lookup(row):\n    return ['origin'], \n    return ['origin'], \n    return ['origin'],\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 19.889789581298828,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item[\"rank\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 20.511442184448242,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    return entry[\"unit\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 23.278331756591797,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return ['origin'], \n    return ['origin'], \n    return ['",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 21.36058807373047,
+              "target_count": 14,
+              "text": "def lookup(record):\n    return \"currency\"\n\ndef return_currency(record[\"currency\"",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 23.996601104736328,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return \"currency\"\n\ndef return_currency(record[",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 19.78424835205078,
+              "target_count": 13,
+              "text": "def lookup(record):\n    return {\"quota\": \"quota\"}\n\ndef return_quota(record):\n   ",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 22.890336990356445,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return {\"quota\": \"quota\"}\n\ndef return_quota",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            }
+          ]
+        }
+      },
+      {
+        "arm": "fixed",
+        "seed": 42,
+        "nonempty_rows": 32,
+        "rows": 32,
+        "labelled_tokens": 868,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 16,
+              "four_space_returns": 16,
+              "nll": 0.33385774934733353
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 16,
+              "four_space_returns": 16,
+              "nll": 0.29236564481699906
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 5.201240062713623,
+              "target_count": 12,
+              "text": "    return record[\"tax\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.7410688400268555,
+              "target_count": 14,
+              "text": "    return item['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.157958984375,
+              "target_count": 14,
+              "text": "    return entry[\"volume\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.900219678878784,
+              "target_count": 12,
+              "text": "    return record[\"unit\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 3.8506298065185547,
+              "target_count": 15,
+              "text": "    return row[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.596312522888184,
+              "target_count": 14,
+              "text": "    return item['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.981087684631348,
+              "target_count": 14,
+              "text": "    return item['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.479773044586182,
+              "target_count": 14,
+              "text": "    return entry[\"vendor\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.712075710296631,
+              "target_count": 14,
+              "text": "    return entry[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.699596881866455,
+              "target_count": 12,
+              "text": "    return record[\"tax\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.251633167266846,
+              "target_count": 14,
+              "text": "    return item['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 3.3938915729522705,
+              "target_count": 14,
+              "text": "    return entry[\"volume\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.5130512714385986,
+              "target_count": 12,
+              "text": "    return record['unit']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 3.201563835144043,
+              "target_count": 15,
+              "text": "    return row[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.04771614074707,
+              "target_count": 14,
+              "text": "    return item['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.527576446533203,
+              "target_count": 14,
+              "text": "    return item['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 3.708580732345581,
+              "target_count": 14,
+              "text": "    return entry[\"vendor\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.014047622680664,
+              "target_count": 14,
+              "text": "    return entry[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 4.027779579162598,
+              "target_count": 13,
+              "text": "    return row[\"tax\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 4.709321022033691,
+              "target_count": 13,
+              "text": "    return row[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 3.581667900085449,
+              "target_count": 13,
+              "text": "    return row[\"tax\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.23129415512085,
+              "target_count": 13,
+              "text": "    return row[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.199162483215332,
+              "target_count": 13,
+              "text": "    return item[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 5.051431655883789,
+              "target_count": 13,
+              "text": "    return entry[\"unit\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 5.022045612335205,
+              "target_count": 14,
+              "text": "    return row[\"origin\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 3.698197841644287,
+              "target_count": 13,
+              "text": "    return item[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.381984233856201,
+              "target_count": 13,
+              "text": "    return entry[\"unit\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.371160507202148,
+              "target_count": 14,
+              "text": "    return row[\"origin\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 4.868107318878174,
+              "target_count": 14,
+              "text": "    return record[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.304894924163818,
+              "target_count": 14,
+              "text": "    return record[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.6150598526000977,
+              "target_count": 13,
+              "text": "    return record[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.2241220474243164,
+              "target_count": 13,
+              "text": "    return record[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            }
+          ]
+        }
+      },
+      {
+        "arm": "old",
+        "seed": 73,
+        "nonempty_rows": 7,
+        "rows": 32,
+        "labelled_tokens": 226,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.485251506169637
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.6793425701282643
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 21.463966369628906,
+              "target_count": 12,
+              "text": "def lookup(record):\n    return \"tax\"\n\ndef lookup(record):\n    return \"tax\"\n\ndef lookup(",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 18.237674713134766,
+              "target_count": 14,
+              "text": "def lookup(item):\n    \"\"\"Read the 'volume' field from the mapping and return it.\"\"\"\n    return item['v",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 19.76659393310547,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    \"\"\"从字典中取出字段 'volume' 的值并返回。\"\"\"\n    return entry['v",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 19.860172271728516,
+              "target_count": 12,
+              "text": "def lookup(record):\n    return {'unit': 'unit'}\n\ndef return_unit(record):\n    return {'",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 20.963685989379883,
+              "target_count": 15,
+              "text": "def lookup(row):\n    return ro[\"currency\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 18.613391876220703,
+              "target_count": 14,
+              "text": "def lookup(item):\n    return item['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 18.259490966796875,
+              "target_count": 14,
+              "text": "def lookup(item):\n    return item['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 19.776142120361328,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    \"\"\"从字典中取出字段 'vendor' 的值并返回。\"\"\"\n    return entry['v",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 20.14154815673828,
+              "target_count": 14,
+              "text": "def lookup(entry):\n    \"\"\"Read the 'quota' field from the mapping and return it.\"\"\"\n\ndef lookup(ent",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 23.737926483154297,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n    return {\"record\"}\n\nThe function returns the 'tax' field from the mapping and return it.\n\nThe",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 20.440122604370117,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item['volume']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 22.724822998046875,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'volume' 的值并返回。\"\"\"\n   ",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 23.387609481811523,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return {'unit': 'unit'}\n\ndef return_unit(rec",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.218791961669922,
+              "target_count": 15,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return ro[\"currency\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 21.628612518310547,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 20.394914627075195,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 22.665267944335938,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\ndef lookup(entry):\n    \"\"\"从字典中取出字段 'vendor' 的值并返回。\"\"\"\n   ",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 21.97693634033203,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return entry['quota']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 21.365110397338867,
+              "target_count": 13,
+              "text": "def lookup(row):\n    return ro[\"tax\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 21.932605743408203,
+              "target_count": 13,
+              "text": "def lookup(row):\n    \"\"\"Read the 'rank' field from the mapping and return it.\"\"\"\n    return rot[\"rank\"",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.798194885253906,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(row):\n    return ro[\"tax\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.07556915283203,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return roank\n\ndef lookup(row):\n    return roank\n\ndef lookup(row):\n    return roank\n\ndef look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 18.091110229492188,
+              "target_count": 13,
+              "text": "def lookup(item):\n    return item['rank']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 20.41409683227539,
+              "target_count": 13,
+              "text": "def lookup(entry):\n    \"\"\"Read the 'unit' field from the mapping and return it.\"\"\"\n\ndef lookup(entry",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 21.95992660522461,
+              "target_count": 14,
+              "text": "def lookup(row):\n    return ro[\"origin\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 21.042402267456055,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(item):\n    return item['rank']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 22.212425231933594,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return entry['unit']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 23.869510650634766,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return rot\n\ndef lookup(row):\n    return rot\n\ndef lookup(row):\n    return rot\n\ndef look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 20.835716247558594,
+              "target_count": 14,
+              "text": "def lookup(record):\n    return \"currency\"\n\ndef return_currency(record):\n    return \"curren",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 22.994125366210938,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return {\"currency\": \"currency\"}",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 19.133092880249023,
+              "target_count": 13,
+              "text": "def lookup(record):\n    return {'quota': 'quota'}\n\ndef return_quota(record):\n   ",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 22.570762634277344,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\ndef lookup(record):\n    return {'quota': 'quota'}\n\ndef return_quota",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            }
+          ]
+        }
+      },
+      {
+        "arm": "fixed",
+        "seed": 73,
+        "nonempty_rows": 32,
+        "rows": 32,
+        "labelled_tokens": 874,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 16,
+              "four_space_returns": 16,
+              "nll": 0.3344053206620393
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 0.32183972663349575
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 5.06315803527832,
+              "target_count": 12,
+              "text": "    return record['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.942726135253906,
+              "target_count": 14,
+              "text": "    return item['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 3.9173450469970703,
+              "target_count": 14,
+              "text": "    return entry['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.7398681640625,
+              "target_count": 12,
+              "text": "    return record['unit']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 3.796989917755127,
+              "target_count": 15,
+              "text": "    return row[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.596231937408447,
+              "target_count": 14,
+              "text": "    return item['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 5.20451021194458,
+              "target_count": 14,
+              "text": "    return item['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.235340118408203,
+              "target_count": 14,
+              "text": "    return entry['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.722259521484375,
+              "target_count": 14,
+              "text": "    return entry['quota']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.751914024353027,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n    return record['tax']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.702132701873779,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item['volume']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 3.7470741271972656,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return entry['volume']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.8325493335723877,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n    return record['unit']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 3.7451326847076416,
+              "target_count": 15,
+              "text": "<think>\n\n</think>\n\n    return row[\"currency\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.553663730621338,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.980729579925537,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.073742866516113,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return entry['vendor']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.327762126922607,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return entry['quota']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 3.952834129333496,
+              "target_count": 13,
+              "text": "    return row['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 5.1639533042907715,
+              "target_count": 13,
+              "text": "    return row[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.0373454093933105,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return row['tax']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.959778785705566,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return row[\"rank\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.04732084274292,
+              "target_count": 13,
+              "text": "    return item['rank']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.940648078918457,
+              "target_count": 13,
+              "text": "    return entry['unit']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 5.729270935058594,
+              "target_count": 14,
+              "text": "    return row['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.007933139801025,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return item['rank']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.566516399383545,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return entry['unit']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 5.318050384521484,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return row['origin']",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 4.755730628967285,
+              "target_count": 14,
+              "text": "    return record[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.4141669273376465,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return record[\"currency\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.4233622550964355,
+              "target_count": 13,
+              "text": "    return record[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.4988887310028076,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return record[\"quota\"]",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            }
+          ]
+        }
+      },
+      {
+        "arm": "old",
+        "seed": 107,
+        "nonempty_rows": 5,
+        "rows": 32,
+        "labelled_tokens": 160,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.6527971338342737
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 0,
+              "four_space_returns": 0,
+              "nll": 1.8273058555744313
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 24.35663604736328,
+              "target_count": 12,
+              "text": "The function `lookup(record)` is a function that takes a reference to a mapping and returns a string that represents the 't",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 22.19936752319336,
+              "target_count": 14,
+              "text": "The function `lookup(item)` is a function that takes a list of items and returns the volume of the mapping. The returned value is return",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 21.609683990478516,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\nThe function `lookup(entry)` is a function that returns the volume",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 23.59622573852539,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 20.795719146728516,
+              "target_count": 15,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\nThe function `lookup(row)` is a function that returns the value of",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 22.421958923339844,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 21.86712646484375,
+              "target_count": 14,
+              "text": "The function `lookup(item)` is a function that takes a list of items and returns the value of the 'vendor' field.\n\nHere is",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 21.433244705200195,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 21.877193450927734,
+              "target_count": 14,
+              "text": "The function `lookup(entry)` is a function that takes an entry as an argument and returns the entry as a string.\n\nHere is a",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 26.365184783935547,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n    return ['tax']\n\nThis function returns the 'tax' field from the mapping and return it.\n\nHere is",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 24.086318969726562,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 24.275665283203125,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\nThe function `lookup(entry)` is a",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 26.917083740234375,
+              "target_count": 12,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 23.8433837890625,
+              "target_count": 15,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\nThe function `lookup(row)` is a",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 25.084196090698242,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 23.669981002807617,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return item",
+              "ended": true,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 24.063373565673828,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 23.390758514404297,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return entry['quota']\n\nThis function returns the entry['quota'] from the mapping and return it",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 21.429580688476562,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 22.08932113647461,
+              "target_count": 13,
+              "text": "The function `lookup(row)` is a function that takes a row `row` as an argument and returns the value of the `row` field.",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.744855880737305,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.042694091796875,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return row['rank']\n\nThis function returns the row['rank'] from the mapping and return it.\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 22.091218948364258,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 22.393095016479492,
+              "target_count": 13,
+              "text": "The function `lookup(entry)` is used to return the entry of the entry. This is a simple function that returns the entry of the entry",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 22.676166534423828,
+              "target_count": 14,
+              "text": "The function `lookup(row)` is a function that takes a row `row` as an argument and returns the value of the 'origin'",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 24.70047378540039,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 23.76202392578125,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n    return entry['unit']\n\nThis function returns the entry['unit'] from the mapping and return it.\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 24.343711853027344,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return row['origin']\n\nThis function returns the 'origin' field from the mapping and return it.\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 23.676340103149414,
+              "target_count": 14,
+              "text": "The function `lookup(record)` is a function that takes a string `record` as input and returns a string that represents the \"",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 25.624622344970703,
+              "target_count": 14,
+              "text": "<think>\n\n</think>\n\n    return \"currency\"\n\nThis function returns the current value of the 'currency' field from the mapping and return",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 22.491302490234375,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n\nThe function `look",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 25.783737182617188,
+              "target_count": 13,
+              "text": "<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n<think>\n\n</think>\n\n",
+              "ended": false,
+              "correct": false,
+              "starts_four": false
+            }
+          ]
+        }
+      },
+      {
+        "arm": "fixed",
+        "seed": 107,
+        "nonempty_rows": 32,
+        "rows": 32,
+        "labelled_tokens": 862,
+        "padded_positions": 10240,
+        "optimizer_steps": 16,
+        "held": {
+          "totals": {
+            "native": {
+              "n": 16,
+              "valid_returns": 16,
+              "four_space_returns": 16,
+              "nll": 0.3152077584354966
+            },
+            "bare": {
+              "n": 16,
+              "valid_returns": 16,
+              "four_space_returns": 16,
+              "nll": 0.29468926125102574
+            }
+          },
+          "rows": [
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 4.9949140548706055,
+              "target_count": 12,
+              "text": "    return record['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.441952705383301,
+              "target_count": 14,
+              "text": "    return item['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 3.874997615814209,
+              "target_count": 14,
+              "text": "    return entry[\"volume\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.559122085571289,
+              "target_count": 12,
+              "text": "    return record['unit']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 3.589541435241699,
+              "target_count": 15,
+              "text": "    return row[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.238620281219482,
+              "target_count": 14,
+              "text": "    return item['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 4.619342803955078,
+              "target_count": 14,
+              "text": "    return item['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.132412433624268,
+              "target_count": 14,
+              "text": "    return entry['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.501479148864746,
+              "target_count": 14,
+              "text": "    return entry[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.709381103515625,
+              "target_count": 12,
+              "text": "    return record['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.195357322692871,
+              "target_count": 14,
+              "text": "    return item['volume']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "volume",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 3.473543882369995,
+              "target_count": 14,
+              "text": "    return entry[\"volume\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.3856120109558105,
+              "target_count": 12,
+              "text": "    return record['unit']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 3.2949705123901367,
+              "target_count": 15,
+              "text": "    return row[\"currency\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 3.9769065380096436,
+              "target_count": 14,
+              "text": "    return item['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "en",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 4.397586345672607,
+              "target_count": 14,
+              "text": "    return item['vendor']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "vendor",
+              "lang": "zh",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 3.7149252891540527,
+              "target_count": 14,
+              "text": "    return entry[\"vendor\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.133305549621582,
+              "target_count": 14,
+              "text": "    return entry[\"quota\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 3.7752935886383057,
+              "target_count": 13,
+              "text": "    return row['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 4.841416358947754,
+              "target_count": 13,
+              "text": "    return row[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "tax",
+              "lang": "zh",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 3.638902187347412,
+              "target_count": 13,
+              "text": "    return row['tax']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.642019271850586,
+              "target_count": 13,
+              "text": "    return row[\"rank\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "native",
+              "nll_sum": 3.7554149627685547,
+              "target_count": 13,
+              "text": "    return item['rank']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "native",
+              "nll_sum": 4.725094318389893,
+              "target_count": 13,
+              "text": "    return entry[\"unit\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "native",
+              "nll_sum": 5.113113880157471,
+              "target_count": 14,
+              "text": "    return row['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "rank",
+              "lang": "zh",
+              "var": "item",
+              "style": "bare",
+              "nll_sum": 3.539019823074341,
+              "target_count": 13,
+              "text": "    return item['rank']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "unit",
+              "lang": "en",
+              "var": "entry",
+              "style": "bare",
+              "nll_sum": 4.396202087402344,
+              "target_count": 13,
+              "text": "    return entry[\"unit\"]",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "origin",
+              "lang": "en",
+              "var": "row",
+              "style": "bare",
+              "nll_sum": 4.726485252380371,
+              "target_count": 14,
+              "text": "    return row['origin']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 4.609675407409668,
+              "target_count": 14,
+              "text": "    return record['currency']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "currency",
+              "lang": "en",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 4.2948503494262695,
+              "target_count": 14,
+              "text": "    return record['currency']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "native",
+              "nll_sum": 3.3124847412109375,
+              "target_count": 13,
+              "text": "    return record['quota']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            },
+            {
+              "key": "quota",
+              "lang": "zh",
+              "var": "record",
+              "style": "bare",
+              "nll_sum": 3.13381290435791,
+              "target_count": 13,
+              "text": "    return record['quota']",
+              "ended": true,
+              "correct": true,
+              "starts_four": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "raw_artifact_sha256": {
+    "ubuntu-24.04-census/census.json": "0f5535feb13ed64ce19ea60fb80e886241744d0ba4197874473904153b461649",
+    "ubuntu-24.04-training/train.json": "a9c3b32dfbce009728894845c1107da53bbec9b8421f14daddc1ca65ac2966ce",
+    "ubuntu-24.04-transfer/transfer.json": "77cc09e5c816fc09b3343847ab4ad2114eddc66a6d0d0a47a4865e6ee4be97ae",
+    "windows-2022-census/census.json": "89791ac3910938d2d6c8019c4d1daa878f3a18684fdf8ea431043a1e733e3bad"
+  }
+}
