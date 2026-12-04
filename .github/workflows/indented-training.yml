@@ -1,0 +1,54 @@
+name: Check native training on indented assistant answers
+on:
+  push:
+    branches: [verify/indented-assistant-supervision]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, mode: census}
+          - {os: windows-2022, mode: census}
+          - {os: ubuntu-24.04, mode: training}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    env:
+      HF_DATASETS_DISABLE_PROGRESS_BARS: '1'
+      HF_HUB_OFFLINE: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '2'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the native CPU training runtime
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'numpy==1.26.4' 'datasets==3.6.0' 'pyarrow>=15,<26' 'transformers==4.57.6'
+      - name: Compare gold code boundaries, public SFT and DPO rows
+        if: matrix.mode == 'census'
+        run: python verification/indented_training/census.py census.json
+      - name: Fetch the official student and teacher
+        if: matrix.mode == 'training'
+        shell: bash
+        run: |
+          for weight in full_sft_768.pth full_sft_768_moe.pth; do
+            curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/$weight" "https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/$weight?download=true"
+          done
+      - name: Measure gradients in the three upstream training loops
+        if: matrix.mode == 'training'
+        shell: bash
+        run: python verification/indented_training/train.py "$RUNNER_TEMP" train.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.os }}-${{ matrix.mode }}
+          path: |
+            census.json
+            train.json
