@@ -23,14 +23,24 @@ jobs:
       - name: Install native CPU and HTTP runtime
         run: |
           python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install 'numpy==1.26.4' 'transformers==4.57.6' 'fastapi==0.120.1' 'pydantic==2.11.5' 'uvicorn==0.38.0' 'openai==1.59.6' 'httpx==0.28.1'
+          python -m pip install 'numpy==1.26.4' 'transformers==4.57.6' 'fastapi==0.120.1' 'pydantic==2.11.5' 'uvicorn==0.38.0' 'openai==1.59.6' 'httpx==0.28.1' psutil
       - name: Deliver parallel tool results to the main, previous PR and candidate servers
         run: |
           git show 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98:scripts/serve_openai_api.py > "$RUNNER_TEMP/main_api.py"
           git show 50d48194976fe44c77359432ae617eeb2d3240e7:scripts/serve_openai_api.py > "$RUNNER_TEMP/pr_previous_api.py"
           curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/weights.pth" 'https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/full_sft_768.pth?download=true'
           python verification/parallel_results/api_replay.py "$RUNNER_TEMP/weights.pth" "$RUNNER_TEMP/main_api.py" "$RUNNER_TEMP/pr_previous_api.py" "$RUNNER_TEMP/parallel-http.json"
+      - name: Re-run the original long-document and exact-boundary acceptance suite
+        run: |
+          git fetch --no-tags --depth=1 origin 70c094bab93f40379ead468b07a40d50c6334450
+          git show 70c094bab93f40379ead468b07a40d50c6334450:verification/api_context.py > "$RUNNER_TEMP/api_context.py"
+          git show 70c094bab93f40379ead468b07a40d50c6334450:verification/verify_context.py > "$RUNNER_TEMP/verify_context.py"
+          python "$RUNNER_TEMP/api_context.py" upstream "$RUNNER_TEMP/main_api.py" . "$RUNNER_TEMP/context" --weights "$RUNNER_TEMP/weights.pth"
+          python "$RUNNER_TEMP/api_context.py" candidate scripts/serve_openai_api.py . "$RUNNER_TEMP/context" --weights "$RUNNER_TEMP/weights.pth"
+          python "$RUNNER_TEMP/verify_context.py" "$RUNNER_TEMP/context"
       - uses: actions/upload-artifact@v4
         with:
           name: parallel-http
-          path: ${{ runner.temp }}/parallel-http.json
+          path: |
+            ${{ runner.temp }}/parallel-http.json
+            ${{ runner.temp }}/context/summary.json
