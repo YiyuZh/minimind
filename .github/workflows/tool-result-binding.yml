@@ -1,0 +1,43 @@
+name: Tool result attribution
+on:
+  push:
+    branches: [verify/tool-result-binding]
+permissions:
+  contents: read
+jobs:
+  released-weights:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: student
+            file: full_sft_768.pth
+          - role: teacher
+            file: full_sft_768_moe.pth
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU runtime
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'numpy==1.26.4' 'transformers==4.57.6'
+      - name: Replay the released weights on structured tool results
+        env:
+          MODEL_FILE: ${{ matrix.file }}
+          ROLE: ${{ matrix.role }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/weights.pth" "https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/$MODEL_FILE?download=true"
+          python verification/tool_binding/replay.py "$ROLE" "$RUNNER_TEMP/weights.pth" "$RUNNER_TEMP/$ROLE.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tool-binding-${{ matrix.role }}
+          path: ${{ runner.temp }}/${{ matrix.role }}.json
