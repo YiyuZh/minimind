@@ -99,6 +99,7 @@ for mode in ("plain", "stream"):
         if k == "tokenizer-input-limit":
             assert orig["http"] == 200 and orig["calls"][0]["size"] == n - 1
     orig, fixed = before["sdk-overlong-" + mode], after["sdk-overlong-" + mode]
+    assert orig["prompt_tokens"] == fixed["prompt_tokens"] == totals["prompt_documents"]["Chinese-readme"]
     assert (
         fixed["exception"] == "BadRequestError"
         and fixed["code"] == "context_length_exceeded"

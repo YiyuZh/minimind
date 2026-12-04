@@ -270,8 +270,9 @@ def probe(server_path, label, tok, readmes, out):
                 direct("tokenizer-input-limit", normal, stream, max_tokens=1)
         finally:
             tok.model_max_length = original_limit
-        # Measure the actual SDK's built-in 5xx retries on a normal request with a tight test window.
-        install(tiny(N - 1))
+        # Use the repository's full README and the native default position window for SDK retries.
+        install(tiny(32768))
+        sdk_messages = ask(readmes["Chinese-readme"])
         with openai.OpenAI(
             base_url=url, api_key="offline", http_client=httpx.Client(trust_env=False)
         ) as sdk:
@@ -280,7 +281,7 @@ def probe(server_path, label, tok, readmes, out):
                 try:
                     v = sdk.chat.completions.create(
                         model="minimind",
-                        messages=normal,
+                        messages=sdk_messages,
                         max_tokens=1,
                         stream=stream,
                         temperature=0,
@@ -296,6 +297,7 @@ def probe(server_path, label, tok, readmes, out):
                 else:
                     raise AssertionError("overlong prompt unexpectedly completed")
                 record["counts"] = {k: totals[k] - n for k, n in before.items()}
+                record["prompt_tokens"] = len(render(sdk_messages))
                 out["sdk-overlong-" + ("stream" if stream else "plain")] = record
         scripted.clear()
         if args.weights:
