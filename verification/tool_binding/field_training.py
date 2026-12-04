@@ -175,6 +175,18 @@ def train(arm,seed,root):
     tok=AutoTokenizer.from_pretrained(replay.ROOT/"model",local_files_only=True)
     with tempfile.TemporaryDirectory() as scratch:
         data=encode_train(tok,Path(scratch))
+    if arm=="final_only":
+        masked=[]
+        for inputs,labels in data["balanced"]:
+            active=labels.ne(-100)
+            previous=torch.cat((active.new_zeros(1),active[:-1]))
+            starts=(active & ~previous).nonzero().flatten().tolist()
+            assert len(starts)==2
+            final=labels.clone()
+            final[:starts[-1]]=-100
+            assert torch.equal(final[starts[-1]:],labels[starts[-1]:])
+            masked.append((inputs,final))
+        data[arm]=masked
     native.setup_seed(seed)
     model=model_for("student",root).train()
     teacher=model_for("teacher",root).eval().requires_grad_(False)

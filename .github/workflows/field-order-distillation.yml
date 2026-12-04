@@ -1,7 +1,7 @@
-name: Held-out field attribution after native distillation
+name: Isolate final-answer labels and check first calls on public questions
 on:
   push:
-    branches: [verify/field-order-distillation]
+    branches: [verify/tool-answer-supervision]
 permissions:
   contents: read
 jobs:
@@ -39,12 +39,12 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/field-results"
           if [ "$SEED" = 42 ]; then
-            python verification/tool_binding/field_training.py released "$SEED" "$RUNNER_TEMP" "$RUNNER_TEMP/field-results/released.json"
+            python verification/tool_binding/first_call_retention.py released "$SEED" "$RUNNER_TEMP" "$RUNNER_TEMP/field-results/released.json"
           fi
-          for arm in fixed balanced; do
-            python verification/tool_binding/field_training.py "$arm" "$SEED" "$RUNNER_TEMP" "$RUNNER_TEMP/field-results/$arm-$SEED.json"
+          for arm in balanced final_only; do
+            python verification/tool_binding/first_call_retention.py "$arm" "$SEED" "$RUNNER_TEMP" "$RUNNER_TEMP/field-results/$arm-$SEED.json"
           done
       - uses: actions/upload-artifact@v4
         with:
-          name: field-students-${{ matrix.seed }}
+          name: tool-turn-labels-${{ matrix.seed }}
           path: ${{ runner.temp }}/field-results/*.json
