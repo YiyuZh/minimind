@@ -1,0 +1,51 @@
+{
+  "ubuntu_run": "https://github.com/YiyuZh/minimind/actions/runs/47343388801",
+  "ubuntu_scenarios": 93,
+  "windows_scenarios": 93,
+  "tasks": {
+    "pretrain": {
+      "midpoint_sha256": "f94829d4daf0c53acfcf2b07511d402634231b55576344f92142e978abf0a64e",
+      "from_step": 2,
+      "to_step": 4,
+      "all_input_state_matches": true,
+      "windows_native_control_matches": true,
+      "windows_final_model": "745b58776112eed933f0760e8d60855601110f0b397513498fba7b4230ffc2e7",
+      "windows_final_adamw": "856442769b8ac15190d3fb3dbc49d40d3f02035aeaecd6461a400931b6ed0b3d",
+      "final_model_matches_ubuntu": false,
+      "final_adam_matches_ubuntu": false
+    },
+    "full_sft": {
+      "midpoint_sha256": "e51d9b444f447d100019772f14ff61ca2c82720dc540c963a6f33e232a810365",
+      "from_step": 2,
+      "to_step": 4,
+      "all_input_state_matches": true,
+      "windows_native_control_matches": true,
+      "windows_final_model": "c7899ec7148fb7ccea712414b6fc11c2ba46db0a82238ba4862daf83e5141f6c",
+      "windows_final_adamw": "d5f67dafffb03a35160eef6dc38414ea6675c0d54eed06bfe3df9499d63e488a",
+      "final_model_matches_ubuntu": false,
+      "final_adam_matches_ubuntu": false
+    },
+    "lora": {
+      "midpoint_sha256": "748d301374b8cbcf3216d1f68af0ac81257f96a4e00e72f9c3062b0e8983888f",
+      "from_step": 2,
+      "to_step": 4,
+      "all_input_state_matches": true,
+      "windows_native_control_matches": true,
+      "windows_final_model": "cea1aeb902cc3a30cca8f41cafb8247920a8bf54af939188d027554172cabb4c",
+      "windows_final_adamw": "11bc932e5cca157721ed0713fe08899dff28b406f948bc775ff48d66c356787e",
+      "final_model_matches_ubuntu": false,
+      "final_adam_matches_ubuntu": false
+    },
+    "distillation": {
+      "midpoint_sha256": "2cf39edef0f8ba7d798c474502fdf37c60be0dbafff37a615f770abc3985ac52",
+      "from_step": 2,
+      "to_step": 4,
+      "all_input_state_matches": true,
+      "windows_native_control_matches": true,
+      "windows_final_model": "e5244a579815d440b768b6d5bb798c4b3caaea02093367ffa54cbba566d364ca",
+      "windows_final_adamw": "9f89d2152bdc00235aa3fae4fa99939b20c8738bfc71d5d7c6d9aaa49c0daae8",
+      "final_model_matches_ubuntu": false,
+      "final_adam_matches_ubuntu": false
+    }
+  }
+}
