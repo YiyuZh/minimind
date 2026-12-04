@@ -1,0 +1,36 @@
+name: Portable training checkpoints
+on:
+  push:
+    branches: [verify/portable-training-resume]
+permissions:
+  contents: read
+jobs:
+  native-trainers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the native CPU training dependencies
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'numpy==1.26.4' 'pyarrow>=15,<26' 'datasets==3.6.0' 'transformers==4.57.6'
+      - name: Train, move the real step-two checkpoint, and resume
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/main" 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98
+          git worktree add --detach "$RUNNER_TEMP/pr980" 01e901b59ddb9f7dad6f30be9e958ad10602ad15
+          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/main" main --out "$RUNNER_TEMP/results"
+          python verification/checkpoint_move/migration.py "$RUNNER_TEMP/pr980" pr980 --out "$RUNNER_TEMP/results"
+          python verification/checkpoint_move/migration.py . candidate --out "$RUNNER_TEMP/results"
+          python verification/checkpoint_move/check_migration.py "$RUNNER_TEMP/results"
+      - name: Save the file reads and full-state hashes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portable-checkpoints
+          path: ${{ runner.temp }}/results/*.json
+          if-no-files-found: ignore
