@@ -41,7 +41,7 @@ def post_processing_chat(prompt_content, empty_think_ratio=0.2, remove_empty_thi
 def _encode_chat(tokenizer, prompt, **kwargs):
     # Keep the role newline in the prompt when BPE could merge it with answer indentation.
     header = re.escape(f'{tokenizer.bos_token}assistant\n')
-    parts = re.split(rf'(?<={header})(?=\s)', prompt)
+    parts = re.split(rf'({header})(?=\s)', prompt)
     if len(parts) == 1:
         return tokenizer(prompt, **kwargs)
     chunks = tokenizer(parts, add_special_tokens=False).input_ids

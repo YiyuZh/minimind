@@ -135,6 +135,43 @@ def public_rows(tmp,filename,size,width,windows):
     return all_rows,receipt
 
 
+def instruction_data(tok,tmp):
+    revision="2f78ddc5c682ed6738ad092bbbfa59ba915afcb0"
+    source=f"https://raw.githubusercontent.com/sahil280114/codealpaca/{revision}/data/rosetta_alpaca.json"
+    raw=download(source,tmp/"rosetta.json")
+    digest=hashlib.sha256(raw).hexdigest()
+    assert digest=="bcc6be09c5366dbb5d0d943318de7e86bd224ea0eca3a0bcb6efbfb6d714013f"
+    rows=json.loads(raw)
+    header=tok.bos_token+"assistant\n"
+    end=tok.eos_token+"\n"
+    role=tok(header,add_special_tokens=False).input_ids
+    affected=[]
+    for i,row in enumerate(rows):
+        body=row["output"].lstrip("\n")
+        if not body or not body[0].isspace():continue
+        if tok(header+body+end,add_special_tokens=False).input_ids[:len(role)]==role:continue
+        prompt=row["instruction"]+("\n"+row["input"] if row.get("input") else "")
+        affected.append((i,[{"role":"user","content":prompt},{"role":"assistant","content":row["output"]}]))
+    assert len(rows)==7969 and len(affected)==43
+    path=rows_file(tmp/"instruction-sft.jsonl",[{"conversations":messages} for _,messages in affected])
+    widths={}
+    for width in (340,768,1024):
+        before,after=[sized(m,path,tok,"sft",width) for m in (original,fixed)]
+        count=Counter()
+        for i,(_,messages) in enumerate(affected):
+            x0,y0=sample(before,i,False)
+            x1,y1=sample(after,i,False)
+            targets=tok(messages[-1]["content"].lstrip("\n")+end,add_special_tokens=False).input_ids
+            actual=y1[y1.ne(-100)].tolist()
+            count["upstream_nonempty"]+=bool(y0.ne(-100).any())
+            count["fixed_nonempty"]+=bool(actual)
+            count["fixed_complete"]+=actual==targets
+            assert actual==targets[:len(actual)]
+        assert count["upstream_nonempty"]==0 and count["fixed_complete"]>0
+        widths[width]=dict(count)
+    return dict(rows=len(rows),affected=[i for i,_ in affected],widths=widths,source=source,file_sha256=digest)
+
+
 def public_controls(tok,tmp):
     stats={}
     for kind,filename,size,width,windows in [
@@ -212,7 +249,8 @@ if __name__=="__main__":
     with tempfile.TemporaryDirectory() as scratch:
         root=Path(scratch)
         result=dict(upstream=BASE,dataset=DATA,edges=boundaries(tok,root),
-                    body_labels=check_human(tok,root),public_controls=public_controls(tok,root))
+                    body_labels=check_human(tok,root),public_controls=public_controls(tok,root),
+                    public_instruction_data=instruction_data(tok,root))
     args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print("PASS",result["body_labels"]["rows"],"bodies,",result["edges"]["encoding_controls"],"boundary controls",
           [(k,v["rows"]) for k,v in result["public_controls"].items() if "rows" in v],flush=True)

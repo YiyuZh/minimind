@@ -14,7 +14,8 @@ import datasets
 import torch
 from transformers import AutoTokenizer
 from model.model_minimind import MiniMindConfig,MiniMindForCausalLM
-from trainer import train_full_sft,train_distillation,train_dpo
+from model.model_lora import apply_lora
+from trainer import train_full_sft,train_distillation,train_dpo,train_lora
 
 WEIGHTS={"student":("full_sft_768.pth","5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0"),
          "teacher":("full_sft_768_moe.pth","a050020ea6d1b9e824693d0db525b1a0a8b40f36a934ea8d89da161368f20cc1")}
@@ -56,11 +57,16 @@ class Recorder:
 
 
 def evaluate(method,arm,data,gold,model_root):
-    native={"sft":train_full_sft,"kd":train_distillation,"dpo":train_dpo}[method]
+    native={"sft":train_full_sft,"kd":train_distillation,"dpo":train_dpo,"lora":train_lora}[method]
     native.setup_seed(42)
     model=model_for("student",model_root).train()
+    if method=="lora":
+        apply_lora(model,rank=16)
+        for name,param in model.named_parameters():
+            param.requires_grad_("lora" in name)
+    params=[p for p in model.parameters() if p.requires_grad]
     native.model=model
-    native.optimizer=torch.optim.AdamW(model.parameters(),lr=5e-5)
+    native.optimizer=torch.optim.AdamW(params,lr=5e-5)
     native.autocast_ctx=nullcontext()
     native.scaler=torch.amp.GradScaler("cpu",enabled=False)
     native.is_main_process=lambda:False
@@ -76,6 +82,8 @@ def evaluate(method,arm,data,gold,model_root):
     sf,dp=data
     if method=="sft":
         native.train_epoch(0,[sf],1,wandb=log)
+    elif method=="lora":
+        native.train_epoch(0,[sf],1,params,wandb=log)
     elif method=="kd":
         teacher=model_for("teacher",model_root).eval().requires_grad_(False)
         native.train_epoch(0,[sf],1,teacher,model.config,wandb=log,alpha=0.5,temperature=1.5)
@@ -89,7 +97,7 @@ def evaluate(method,arm,data,gold,model_root):
     assert len(counts)==len(log.rows)==1
     assert math.isfinite(counts[0]) and (counts[0]==0 if arm=="old" else counts[0]>0)
     event=log.rows[0]
-    if method=="sft":
+    if method in ("sft","lora"):
         assert (event["loss"]=="nan" if arm=="old" else math.isfinite(event["loss"]))
     if method=="kd":
         assert (event["loss"]==0 if arm=="old" else event["loss"]>0)
@@ -120,5 +128,5 @@ if __name__=="__main__":
     with tempfile.TemporaryDirectory() as temp:
         root=Path(temp)
         batches={arm:load_batches(mod,tok,root) for arm,mod in (("old",checks.original),("fixed",checks.fixed))}
-        results=[evaluate(method,arm,batches[arm],batches["fixed"][0],args.weights) for method in ("sft","kd","dpo") for arm in ("old","fixed")]
+        results=[evaluate(method,arm,batches[arm],batches["fixed"][0],args.weights) for method in ("sft","kd","dpo","lora") for arm in ("old","fixed")]
     args.output.write_text(json.dumps(dict(upstream=checks.BASE,weights=WEIGHTS,training_cases=CASES,results=results),ensure_ascii=False,indent=2)+"\n",encoding="utf8")

@@ -13,6 +13,7 @@ jobs:
           - {os: ubuntu-24.04, mode: census}
           - {os: windows-2022, mode: census}
           - {os: ubuntu-24.04, mode: training}
+          - {os: ubuntu-24.04, mode: transfer}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     env:
@@ -36,19 +37,24 @@ jobs:
         if: matrix.mode == 'census'
         run: python verification/indented_training/census.py census.json
       - name: Fetch the official student and teacher
-        if: matrix.mode == 'training'
+        if: matrix.mode != 'census'
         shell: bash
         run: |
           for weight in full_sft_768.pth full_sft_768_moe.pth; do
             curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/$weight" "https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/$weight?download=true"
           done
-      - name: Measure gradients in the three upstream training loops
+      - name: Measure gradients in the four upstream training loops
         if: matrix.mode == 'training'
         shell: bash
         run: python verification/indented_training/train.py "$RUNNER_TEMP" train.json
+      - name: Check held-out function bodies after paired native distillation
+        if: matrix.mode == 'transfer'
+        shell: bash
+        run: python verification/indented_training/transfer.py "$RUNNER_TEMP" transfer.json
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.os }}-${{ matrix.mode }}
           path: |
             census.json
             train.json
+            transfer.json
