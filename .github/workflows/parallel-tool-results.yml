@@ -1,0 +1,36 @@
+name: Native API parallel tool responses
+on:
+  push:
+    branches: [verify/native-parallel-tool-results]
+permissions:
+  contents: read
+jobs:
+  loopback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install native CPU and HTTP runtime
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'numpy==1.26.4' 'transformers==4.57.6' 'fastapi==0.120.1' 'pydantic==2.11.5' 'uvicorn==0.38.0' 'openai==1.59.6' 'httpx==0.28.1'
+      - name: Deliver parallel tool results to the main, previous PR and candidate servers
+        run: |
+          git show 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98:scripts/serve_openai_api.py > "$RUNNER_TEMP/main_api.py"
+          git show 50d48194976fe44c77359432ae617eeb2d3240e7:scripts/serve_openai_api.py > "$RUNNER_TEMP/pr_previous_api.py"
+          curl --fail --location --silent --show-error --retry 2 -o "$RUNNER_TEMP/weights.pth" 'https://huggingface.co/jingyaogong/minimind-3-pytorch/resolve/edba70ec15e06bc4280fbb96ac3383d73a7eab91/full_sft_768.pth?download=true'
+          python verification/parallel_results/api_replay.py "$RUNNER_TEMP/weights.pth" "$RUNNER_TEMP/main_api.py" "$RUNNER_TEMP/pr_previous_api.py" "$RUNNER_TEMP/parallel-http.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-http
+          path: ${{ runner.temp }}/parallel-http.json
