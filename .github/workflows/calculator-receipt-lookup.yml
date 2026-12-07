@@ -1,5 +1,6 @@
 name: Verify question order and corrected answers on released weights
 on:
+  workflow_dispatch:
   push:
     branches: [verify/calculator-answer-order]
 permissions:
